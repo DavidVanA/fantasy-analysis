@@ -10,7 +10,8 @@ pip install -r requirements.txt
 
 Create a `.env` file:
 
-```
+```dotenv
+YAHOO_FANTASY_APP_ID="..."
 YAHOO_FANTASY_CLIENT_ID="..."
 YAHOO_FANTASY_CLIENT_SECRET="..."
 ```
