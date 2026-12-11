@@ -11,7 +11,7 @@ Usage:
     python main.py roster ["Team name"]       # a fantasy roster (default: yours)
     python main.py changes [--days 7]         # recent adds, drops and trades
     python main.py standings
-    python main.py trades [--playoffs] [--xlsx]
+    python main.py trades [--shape 1x1 --shape 3x1] [--playoffs] [--xlsx]
     python main.py free-agents
     python main.py playoffs                   # playoff schedule workbook
     python main.py api-stats                  # Yahoo request counts / rate-limit events
@@ -142,9 +142,11 @@ def cmd_standings(con, args):
 def cmd_trades(con, args):
     from fantasy.analysis import trades
     avail = dict(a.rsplit("=", 1) for a in args.availability)
-    out = trades.find_trades(con, tolerance=args.tolerance, give=args.give, availability=avail,
+    out = trades.find_trades(con, shapes=trades.parse_shapes(args.shape or ["2x1"]),
+                             tolerance=args.tolerance, give=args.give, get=args.get, availability=avail,
                              playoffs=args.playoffs, matchup_weight=args.matchup_weight,
-                             max_rs_loss=args.max_rs_loss, keep_all=args.all)
+                             max_rs_loss=args.max_rs_loss, keep_all=args.all,
+                             allow_throw_ins=args.allow_throw_ins)
     trades.print_report(out, args.top)
     path = out_path("trades.json")
     trades.save_json(out, path)
@@ -254,18 +256,24 @@ def main():
     s.set_defaults(fn=cmd_changes)
     sub.add_parser("standings").set_defaults(fn=cmd_standings)
 
-    s = sub.add_parser("trades", help="even 2-for-1 trade targets")
+    s = sub.add_parser("trades", help="value-even trade targets (any shape, default 2-for-1)")
+    s.add_argument("--shape", action="append", metavar="GIVExGET",
+                   help="players you give x players you get, e.g. 1x1, 2x1, 3x2 (repeatable; default 2x1)")
     s.add_argument("--playoffs", action="store_true", help="rank by fantasy-playoff points")
     s.add_argument("--tolerance", type=float, default=0.15, help="max VOR gap, fraction (default 0.15)")
     s.add_argument("--top", type=int, default=20)
     s.add_argument("--give", action="append", default=[], metavar="NAME",
                    help="only trades that include this player of yours (repeatable)")
+    s.add_argument("--get", action="append", default=[], metavar="NAME",
+                   help="only trades that bring back this player (repeatable)")
     s.add_argument("--availability", action="append", default=[], metavar="NAME=FRACTION",
                    help='override expected share of remaining games, e.g. "Mikhail Sergachev=0.85"')
     s.add_argument("--matchup-weight", type=float, default=0.15)
     s.add_argument("--max-rs-loss", type=float, default=0.4,
                    help="with --playoffs: most regular-season FP/day you'll give up")
     s.add_argument("--all", action="store_true", help="keep value-even trades that don't help you")
+    s.add_argument("--allow-throw-ins", action="store_true",
+                   help="keep trades where a side would drop a player it just received")
     s.add_argument("--xlsx", action="store_true", help="also write output/trades.xlsx")
     s.set_defaults(fn=cmd_trades)
 

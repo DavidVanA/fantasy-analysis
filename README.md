@@ -11,7 +11,6 @@ pip install -r requirements.txt
 Create a `.env` file:
 
 ```dotenv
-YAHOO_FANTASY_APP_ID="..."
 YAHOO_FANTASY_CLIENT_ID="..."
 YAHOO_FANTASY_CLIENT_SECRET="..."
 ```
@@ -26,7 +25,8 @@ python main.py player "Quinn Hughes"         # game log, last 30 days, past seas
 python main.py roster                        # your roster (or: roster "Book hockey", roster --all)
 python main.py changes [--days 7]            # recent adds, drops and trades
 python main.py standings
-python main.py trades --playoffs --xlsx      # even 2-for-1 trades ranked by playoff points
+python main.py trades --playoffs --xlsx      # value-even trades ranked by playoff points
+python main.py trades --shape 1x1 --shape 3x2 --get "Martin Necas"   # any shape: GIVExGET (default 2x1)
 python main.py free-agents                   # hot / bounce-back / returning pickups
 python main.py playoffs                      # Daily Faceoff playoff schedule workbook
 python main.py api-stats                     # Yahoo request rates and rate-limit events
