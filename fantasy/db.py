@@ -116,6 +116,33 @@ CREATE TABLE IF NOT EXISTS dfo_weeks (
     data TEXT,                 -- JSON {games_per_day, teams}
     fetched_on TEXT
 );
+CREATE TABLE IF NOT EXISTS nhl_games (
+    game_id INTEGER PRIMARY KEY,
+    date TEXT,                 -- local game date, YYYY-MM-DD
+    away TEXT,                 -- Yahoo team abbreviations
+    home TEXT,
+    state TEXT,                -- NHL gameScheduleState, e.g. OK, PPD
+    fetched_on TEXT
+);
+CREATE INDEX IF NOT EXISTS nhl_games_date ON nhl_games(date);
+CREATE TABLE IF NOT EXISTS nhl_skater_seasons (
+    nhl_id INTEGER,
+    season INTEGER,            -- start year, e.g. 2025 for 2025-26
+    name TEXT,
+    position TEXT,             -- C, L, R or D
+    teams TEXT,                -- NHL abbreviations, comma separated, last = latest
+    gp INTEGER,
+    PRIMARY KEY (nhl_id, season)
+);
+CREATE TABLE IF NOT EXISTS popularity (
+    season INTEGER,
+    rank INTEGER,              -- Daily Faceoff consensus rank (preseason)
+    name TEXT,
+    team TEXT,                 -- Daily Faceoff abbreviation
+    positions TEXT,            -- e.g. C,LW
+    adp REAL,                  -- average draft position across platforms
+    PRIMARY KEY (season, rank)
+);
 CREATE TABLE IF NOT EXISTS fetch_log (
     source TEXT,
     fetched_at TEXT,

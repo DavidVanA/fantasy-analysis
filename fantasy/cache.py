@@ -15,9 +15,11 @@ transaction, and today's free-agent lists. A player who has been off every
 roster and every list for UNTRACK_DAYS stops being tracked (his history stays).
 """
 import datetime as dt
+import html
 import json
 import re
 import sys
+import time
 from collections import defaultdict
 
 import requests
@@ -25,7 +27,8 @@ import requests
 from . import config, db
 from .yahoo import Yahoo, flatten, iter_players
 
-SOURCES = ["setup", "rosters", "transactions", "standings", "fa_daily", "fa_weekly", "seasons", "games", "dfo"]
+SOURCES = ["setup", "rosters", "transactions", "standings", "fa_daily", "fa_weekly", "seasons", "games", "dfo",
+           "schedule", "nhl_history", "popularity"]
 UNTRACK_DAYS = 14
 # Free-agent lists: name -> (Yahoo sort, refreshed by source)
 FA_LISTS = {"lastmonth": ("sort_type=lastmonth", "fa_daily"),
@@ -33,6 +36,17 @@ FA_LISTS = {"lastmonth": ("sort_type=lastmonth", "fa_daily"),
             "prev_season": ("sort_type=season;sort_season={prev}", "fa_weekly")}
 REFETCH_DAYS = 7      # with --force games: re-ask Yahoo about the last week (stat corrections)
 DFO_URL = "https://www.dailyfaceoff.com/nhl-strength-of-schedule/{week}"
+# The NHL API is used only for the schedule of future games; Yahoo has none.
+NHL_SCHEDULE_URL = "https://api-web.nhle.com/v1/schedule/{date}"
+NHL_TO_YAHOO = {"LAK": "LA", "NJD": "NJ", "SJS": "SJ", "TBL": "TB"}   # Daily Faceoff uses NHL ones too
+YAHOO_TO_NHL = {v: k for k, v in NHL_TO_YAHOO.items()}
+# ...and for skaters' games played by season (durability). 100 rows a request.
+NHL_SKATERS_URL = ("https://api.nhle.com/stats/rest/en/skater/summary?start={start}&limit=100"
+                   "&sort=playerId&cayenneExp=seasonId={season}%20and%20gameTypeId=2")
+# Preseason consensus top 250 with average draft position: how well known players are.
+POPULARITY_URL = "https://www.dailyfaceoff.com/news/{start}-{end}-fantasy-hockey-rankings-top-250-consensus"
+HISTORY_SEASONS = 5      # seasons the durability estimate uses
+CONTEXT_SEASONS = 2      # earlier ones, only to tell veterans from newcomers
 POSITION_GROUP = {"C": "F", "LW": "F", "RW": "F", "F": "F", "D": "D", "G": "G"}
 
 
@@ -420,6 +434,84 @@ def fetch_dfo(con):
     con.commit()
 
 
+def nhl_json(url, pause):
+    """GET an NHL API page as JSON, waiting a moment first unless it's the first request."""
+    if pause:
+        time.sleep(0.5)
+    resp = requests.get(url, headers={"User-Agent": "fantasy-analysis"}, timeout=30)
+    resp.raise_for_status()
+    return resp.json()
+
+
+def fetch_nhl_schedule(con):
+    """Every regular-season NHL game from today on (one request per week)."""
+    start = today().isoformat()
+    date, end, calls, rows = start, None, 0, []
+    while date and (end is None or date <= end):
+        page = nhl_json(NHL_SCHEDULE_URL.format(date=date), calls)
+        calls += 1
+        end = end or page["regularSeasonEndDate"]
+        for day in page["gameWeek"]:
+            for g in day["games"]:
+                if g["gameType"] == 2 and start <= day["date"] <= end:
+                    team = lambda side: NHL_TO_YAHOO.get(g[side]["abbrev"], g[side]["abbrev"])
+                    rows.append((g["id"], day["date"], team("awayTeam"), team("homeTeam"),
+                                 g.get("gameScheduleState"), start))
+        date = page.get("nextStartDate")
+    with con:
+        con.execute("DELETE FROM nhl_games WHERE date >= ?", (start,))
+        con.executemany("INSERT OR REPLACE INTO nhl_games VALUES (?, ?, ?, ?, ?, ?)", rows)
+    print(f"NHL schedule: {len(rows)} games through {end} ({calls} NHL API requests)", file=sys.stderr)
+
+
+def fetch_nhl_history(con, refetch=False):
+    """Games played by every NHL skater in the last HISTORY_SEASONS seasons (each
+    fetched once) and this season (refetched; used to match players by team)."""
+    year, calls = season_year(), 0
+    for season in range(year - HISTORY_SEASONS - CONTEXT_SEASONS, year + 1):
+        have = con.execute("SELECT 1 FROM nhl_skater_seasons WHERE season=? LIMIT 1", (season,)).fetchone()
+        if have and season < year and not refetch:
+            continue
+        rows, start, total = [], 0, None
+        while total is None or start < total:
+            page = nhl_json(NHL_SKATERS_URL.format(start=start, season=f"{season}{season + 1}"), calls)
+            calls += 1
+            total = page["total"]
+            if not page["data"]:
+                break
+            rows += [(r["playerId"], season, r["skaterFullName"], r["positionCode"], r["teamAbbrevs"],
+                      r["gamesPlayed"]) for r in page["data"]]
+            start += len(page["data"])
+        with con:
+            con.execute("DELETE FROM nhl_skater_seasons WHERE season=?", (season,))
+            con.executemany("INSERT OR REPLACE INTO nhl_skater_seasons VALUES (?, ?, ?, ?, ?, ?)", rows)
+    print(f"NHL skater history: {calls} NHL API requests", file=sys.stderr)
+
+
+def fetch_popularity(con):
+    """Daily Faceoff's preseason consensus rankings and ADP (one web page)."""
+    year = season_year()
+    resp = requests.get(POPULARITY_URL.format(start=year, end=str(year + 1)[2:]),
+                        headers={"User-Agent": "Mozilla/5.0"}, timeout=30)
+    resp.raise_for_status()
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', resp.text, re.S)
+    if not m:
+        raise RuntimeError("No page data on the Daily Faceoff rankings page")
+    page = html.unescape(json.dumps(json.loads(m.group(1))).encode().decode("unicode_escape", errors="ignore"))
+    rows = []
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S):
+        cells = [re.sub(r"<[^>]+>", "", c).strip() for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, re.S)]
+        if len(cells) >= 10 and cells[0].isdigit():
+            adp = float(cells[9]) if re.fullmatch(r"[\d.]+", cells[9]) else None
+            rows.append((year, int(cells[0]), cells[1], cells[2], cells[3], adp))
+    if len(rows) < 100:
+        raise RuntimeError(f"Only {len(rows)} ranked players found on the Daily Faceoff rankings page")
+    with con:
+        con.execute("DELETE FROM popularity WHERE season=?", (year,))
+        con.executemany("INSERT INTO popularity VALUES (?, ?, ?, ?, ?, ?)", rows)
+    print(f"Popularity: {len(rows)} ranked players from Daily Faceoff", file=sys.stderr)
+
+
 # ---------------------------------------------------------------- driver
 def ensure_fresh(con, force=(), max_rpm=None, offline=False):
     """Bring the cache up to date. force: source names, or 'all'."""
@@ -455,6 +547,12 @@ def ensure_fresh(con, force=(), max_rpm=None, offline=False):
     last = con.execute("SELECT MAX(fetched_on) AS d FROM dfo_weeks").fetchone()["d"]
     dfo_due = not last or (today() - dt.date.fromisoformat(last)).days >= 7
     run("dfo", lambda: fetch_dfo(con), dfo_due)
+    # Weekly, to pick up postponed and rescheduled games.
+    run("schedule", lambda: fetch_nhl_schedule(con), not fresh_within(con, "schedule", 7))
+    run("nhl_history", lambda: fetch_nhl_history(con, refetch="nhl_history" in force),
+        not fresh_within(con, "nhl_history", 7))
+    have = con.execute("SELECT 1 FROM popularity WHERE season=? LIMIT 1", (season_year(),)).fetchone()
+    run("popularity", lambda: fetch_popularity(con), not have)
     if y.calls:
         m1, m10, m60 = y.counts()
         print(f"Cache updated: {y.calls} Yahoo calls ({m1} in the last minute, {m60} in the last hour)",
