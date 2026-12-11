@@ -6,3 +6,8 @@ oauth2.json
 .env
 .env.local
 *.env
+
+# Player cache and generated reports
+data/
+output/
+__pycache__/

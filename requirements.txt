@@ -1,0 +1,4 @@
+yahoo_oauth
+python-dotenv
+requests
+openpyxl
