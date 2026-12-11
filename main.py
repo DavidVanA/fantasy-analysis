@@ -25,6 +25,7 @@ import sys
 import time
 
 from fantasy import cache, config, db, players as P
+from fantasy.term import style
 
 SOURCES_HELP = f"one or more of {', '.join(cache.SOURCES)}, or all"
 
@@ -77,11 +78,34 @@ def cmd_player(con, args):
     print(line("last 30 days", w["last30"]))
     print(line(f"{year - 1}-{str(year)[2:]}", w["prev1"]))
     print(line(f"{year - 2}-{str(year - 1)[2:]}", w["prev2"]))
+    goalie = p["position"] == "G"
+    if not goalie:
+        dur, league = P.durability(con)
+        d = dur.get(k)
+        if d:
+            hist = ", ".join(f"{s}-{str(s + 1)[2:]} {gp}" for s, gp in d["all_seasons"].items())
+            print(f"  durability     expects {d['share']:.0%} of games played (league-relevant avg "
+                  f"{league:.0%}); NHL GP: {hist or 'none'}")
+    missed = P.missed_games(con, k, p["nhl_team"])
+    mmss = lambda s: f"{s // 60}:{s % 60:02d}" if s is not None else "-"
     if log:
+        label = "no start" if goalie else "missed"
+        print(f"  {label + ':':<14} {len(missed)} of {len(log) + len(missed)} team games"
+              + (f" ({', '.join(d[5:] for d in missed[-10:])}{', ...' if len(missed) > 10 else ''})" if missed else ""))
+        tois = [g["toi"] for g in log if g["toi"] is not None]
+        recent = [g["toi"] for g in log[-10:] if g["toi"] is not None]
+        if tois and not goalie:
+            print(f"  {'TOI':<14} {mmss(sum(tois) // len(tois))} per game this season, "
+                  f"{mmss(sum(recent) // len(recent))} over the last {len(recent)}")
         cats = list(log[0]["stats"])
-        print("\n  " + f"{'date':<11}{'FP':>6}  " + " ".join(f"{c:>4}" for c in cats))
-        for g in log[-args.games:] if args.games else log:
-            print(f"  {g['date']:<11}{g['fpts']:>6.2f}  " + " ".join(f"{g['stats'][c]:>4}" for c in cats))
+        print("\n  " + f"{'date':<11}{'FP':>6}{'TOI':>7}  " + " ".join(f"{c:>4}" for c in cats))
+        rows = sorted([(g["date"], g) for g in log] + [(d, None) for d in missed], key=lambda x: x[0])
+        for date, g in rows[-args.games:] if args.games else rows:
+            if g is None:
+                print(style(f"  {date:<11}{'-':>6}{'-':>7}  {label} (team played)", "yellow"))
+            else:
+                print(f"  {date:<11}{g['fpts']:>6.2f}{mmss(g['toi']):>7}  "
+                      + " ".join(f"{g['stats'][c]:>4}" for c in cats))
 
 
 def cmd_roster(con, args):
@@ -146,7 +170,9 @@ def cmd_trades(con, args):
                              tolerance=args.tolerance, give=args.give, get=args.get, availability=avail,
                              playoffs=args.playoffs, matchup_weight=args.matchup_weight,
                              max_rs_loss=args.max_rs_loss, keep_all=args.all,
-                             allow_throw_ins=args.allow_throw_ins)
+                             allow_throw_ins=args.allow_throw_ins, they_improve=args.they_improve,
+                             name_weight=args.name_weight, explain=args.top if args.explain else 0,
+                             partner_view=args.partner_view)
     trades.print_report(out, args.top)
     path = out_path("trades.json")
     trades.save_json(out, path)
@@ -164,6 +190,55 @@ def cmd_free_agents(con, args):
     path = out_path("free-agents.json")
     free_agents.save_json(out, path)
     print(f"\nWrote {path}", file=sys.stderr)
+
+
+def cmd_schedule(con, args):
+    """Teams ranked by their NHL schedule for the rest of the regular season."""
+    from fantasy.analysis.playoffs import LIGHT_NIGHT_MAX, dfo_team, schedule_days
+    today = cache.today()
+    rs = P.regular_season_days(con, today.isoformat())
+    rs_end = rs[-1][0]
+    po_end = dt.date.fromisoformat(config.PLAYOFF_WEEKS[-1]) + dt.timedelta(days=6)
+    po = P.future_days(con, config.PLAYOFF_WEEKS[0], po_end.isoformat())
+    light = lambda teams: len(teams) // 2 <= LIGHT_NIGHT_MAX
+    teams = sorted({t for _, d in rs + po for t in d})
+    po_days, _ = schedule_days(con)
+    rows = []
+    for t in teams:
+        dates = [d for d, ts in rs if t in ts]
+        b2b = sum(1 for d in dates if (dt.date.fromisoformat(d) - dt.timedelta(days=1)).isoformat() in dates)
+        ratings = [d[dfo_team(t)] for d in po_days if dfo_team(t) in d]
+        rows.append({"team": t, "games": len(dates), "light": sum(1 for d, ts in rs if t in ts and light(ts)),
+                     "b2b": b2b, "po_games": sum(1 for _, ts in po if t in ts),
+                     "po_light": sum(1 for _, ts in po if t in ts and light(ts)),
+                     "po_rating": sum(ratings) / len(ratings) if ratings else None})
+    key = {"games": lambda r: (r["games"], r["light"]), "light": lambda r: (r["light"], r["games"]),
+           "playoffs": lambda r: (r["po_games"], r["po_light"], r["po_rating"] or 0)}[args.sort]
+    rows.sort(key=key, reverse=True)
+    print(f"Schedule {today.isoformat()} to {rs_end} (regular season), then fantasy playoffs "
+          f"{config.PLAYOFF_WEEKS[0]} to {po_end.isoformat()}. Sorted by {args.sort}.")
+    print(style(f"Light night = {LIGHT_NIGHT_MAX} or fewer NHL games (fewer of your players compete for "
+                "lineup slots). Playoff matchup: Daily Faceoff rating, higher = easier opponents.", "dim"))
+    print(style(f"\n  {'#':>2}  {'Team':<5}{'Games':>6}{'Light':>7}{'B2B':>5}   {'PO games':>8}{'PO light':>9}"
+                f"{'PO matchup':>11}", "bold"))
+    top, bottom = rows[0]["games"], rows[-1]["games"]
+    for i, r in enumerate(rows, 1):
+        g = f"{r['games']:>6}"
+        g = style(g, "green") if r["games"] == top else style(g, "red") if r["games"] == bottom else g
+        po_r = f"{r['po_rating']:.1f}" if r["po_rating"] is not None else "-"
+        print(f"  {i:>2}  {r['team']:<5}{g}{r['light']:>7}{r['b2b']:>5}   {r['po_games']:>8}{r['po_light']:>9}{po_r:>11}")
+    if args.weeks:
+        monday = today - dt.timedelta(days=today.weekday())
+        weeks = [monday + dt.timedelta(weeks=i) for i in range(args.weeks)]
+        days = dict(P.future_days(con, weeks[0].isoformat(), (weeks[-1] + dt.timedelta(days=6)).isoformat()))
+        print(style(f"\n  Games per week (week of; this week counts only games from today)\n  {'Team':<5}"
+                    + "".join(f"{w.strftime('%m-%d'):>7}" for w in weeks), "bold"))
+        for r in rows:
+            counts = [sum(1 for i in range(7) if r["team"] in days.get((w + dt.timedelta(days=i)).isoformat(), ()))
+                      for w in weeks]
+            print(f"  {r['team']:<5}" + "".join(
+                style(f"{c:>7}", "green") if c >= 4 else style(f"{c:>7}", "red") if c <= 2 else f"{c:>7}"
+                for c in counts))
 
 
 def cmd_playoffs(con, args):
@@ -258,7 +333,8 @@ def main():
 
     s = sub.add_parser("trades", help="value-even trade targets (any shape, default 2-for-1)")
     s.add_argument("--shape", action="append", metavar="GIVExGET",
-                   help="players you give x players you get, e.g. 1x1, 2x1, 3x2 (repeatable; default 2x1)")
+                   help="players you give x players you get, e.g. 1x1, 2x1, 3x2 (repeatable; default 2x1). "
+                        "'any' = every shape up to 2 a side; 'any3' up to 3 (takes a few minutes)")
     s.add_argument("--playoffs", action="store_true", help="rank by fantasy-playoff points")
     s.add_argument("--tolerance", type=float, default=0.15, help="max VOR gap, fraction (default 0.15)")
     s.add_argument("--top", type=int, default=20)
@@ -269,8 +345,19 @@ def main():
     s.add_argument("--availability", action="append", default=[], metavar="NAME=FRACTION",
                    help='override expected share of remaining games, e.g. "Mikhail Sergachev=0.85"')
     s.add_argument("--matchup-weight", type=float, default=0.15)
-    s.add_argument("--max-rs-loss", type=float, default=0.4,
-                   help="with --playoffs: most regular-season FP/day you'll give up")
+    s.add_argument("--max-rs-loss", type=float, default=30,
+                   help="with --playoffs: most regular-season points you'll give up (default 30)")
+    s.add_argument("--they-improve", nargs="?", type=float, const=0.0, default=None, metavar="PTS",
+                   help="only trades that add to the partner's rest-of-regular-season points "
+                        "(by more than PTS, default 0)")
+    s.add_argument("--partner-view", choices=["surface", "schedule"], default="surface",
+                   help="judge the partner's side by projected points above replacement (surface, "
+                        "default: what he sees) or by simulating his lineup over the schedule")
+    s.add_argument("--explain", action="store_true",
+                   help="break down each listed trade player by player (what he's worth to each team)")
+    s.add_argument("--name-weight", nargs="?", type=float, const=0.10, default=0.0, metavar="W",
+                   help="value well-known players higher: + W x projected points x popularity "
+                        "(1 for the top draft pick, halving every 50 picks; default W 0.10)")
     s.add_argument("--all", action="store_true", help="keep value-even trades that don't help you")
     s.add_argument("--allow-throw-ins", action="store_true",
                    help="keep trades where a side would drop a player it just received")
@@ -280,6 +367,12 @@ def main():
     s = sub.add_parser("free-agents", help="hot / bounce-back / returning free agents")
     s.add_argument("--top", type=int, default=10)
     s.set_defaults(fn=cmd_free_agents)
+
+    s = sub.add_parser("schedule", help="NHL teams ranked by schedule for the rest of the season")
+    s.add_argument("--sort", choices=["games", "light", "playoffs"], default="games",
+                   help="games left (default), light-night games, or fantasy-playoff games")
+    s.add_argument("--weeks", type=int, default=0, metavar="N", help="also show games per week for the next N weeks")
+    s.set_defaults(fn=cmd_schedule)
 
     sub.add_parser("playoffs", help="playoff schedule workbook").set_defaults(fn=cmd_playoffs)
 

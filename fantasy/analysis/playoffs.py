@@ -11,14 +11,13 @@ from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.utils import get_column_letter
 
 from .. import config
-from ..cache import DFO_URL
+from ..cache import DFO_URL, YAHOO_TO_NHL as YAHOO_TO_DFO
+from .projection import expected_top
 
 DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
 LIGHT_NIGHT_MAX = 7   # DFO: a light night has 7 or fewer NHL games
-# Yahoo team abbreviations that differ from DFO's.
-YAHOO_TO_DFO = {"LA": "LAK", "NJ": "NJD", "SJ": "SJS", "TB": "TBL"}
-# Only long-term statuses keep a player out of the March playoffs.
-PLAYOFF_AVAILABILITY = {"IR-LT": 0.25, "NA": 0.0}
+# Injuries don't lower projections; only NA (not with an NHL team) does.
+PLAYOFF_AVAILABILITY = {"NA": 0.0}
 
 FONT = "Arial"
 HEADER_FILL = PatternFill("solid", start_color="1F3864")
@@ -52,18 +51,22 @@ def schedule_days(con):
     return days, avg
 
 
-def playoff_points(players, per_game, days, avg_rating, weight):
+def playoff_points(players, per_game, days, avg_rating, weight, chance=None):
     """Projected points over the playoff days, starting the best available
-    players at each position every day, nudged by opponent rating."""
+    players at each position every day, nudged by opponent rating. per_game is
+    points per game played; chance is the probability of playing when the team
+    does (goalie starts)."""
     total = 0.0
     for day in days:
         for pos, n in config.SLOTS.items():
-            vals = []
+            entries = []
             for p in players:
                 team = dfo_team(p["nhl_team"])
                 if p["position"] == pos and team in day:
-                    vals.append(per_game[p["player_key"]] * (1 + weight * (day[team] - avg_rating) / avg_rating))
-            total += sum(sorted(vals, reverse=True)[:n])
+                    v = per_game[p["player_key"]] * (1 + weight * (day[team] - avg_rating) / avg_rating)
+                    entries.append((v, (chance or {}).get(p["player_key"], 1.0)))
+            if entries:
+                total += expected_top(tuple(sorted(entries)), n)
     return total
 
 

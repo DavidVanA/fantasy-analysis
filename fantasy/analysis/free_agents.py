@@ -16,7 +16,7 @@ import datetime as dt
 import json
 
 from .. import config, players as P
-from .projection import SLOTS, Model, blended_rate
+from .projection import SLOTS, blended_rate, load_model
 
 OUT_STATUSES = {"IR", "IR-LT", "O", "NA", "SUSP"}
 HOT_MIN_GP = 5           # games in the last 30 days
@@ -54,7 +54,7 @@ def find_free_agents(con):
     rostered = P.rostered(con)
     fas = [p for p in P.free_agents(con) if p["position"] in SLOTS]
     schedule = P.team_schedule(con)
-    m = Model(rostered, schedule, others=fas)
+    m = load_model(con, rostered, others=fas)
     repl, proj = m.repl, m.proj
     through = P.through_date()
     cutoff = (dt.date.today() - dt.timedelta(days=RETURN_WITHIN_DAYS)).isoformat()
