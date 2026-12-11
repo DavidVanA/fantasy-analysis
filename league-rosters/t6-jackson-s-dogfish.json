@@ -1,0 +1,215 @@
+{
+  "league_key": "477.l.28370",
+  "team_key": "477.l.28370.t.6",
+  "team_name": "Jackson's Dogfish",
+  "players": [
+    {
+      "name": "Jimmy Snuggerud",
+      "team": "STL",
+      "team_full_name": "St. Louis Blues",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 73,
+      "fpts": 95.25
+    },
+    {
+      "name": "Kirill Marchenko",
+      "team": "TOR",
+      "team_full_name": "Toronto Maple Leafs",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 181,
+      "fpts": 63.5
+    },
+    {
+      "name": "Mark Scheifele",
+      "team": "WPG",
+      "team_full_name": "Winnipeg Jets",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 20,
+      "fpts": 125.25
+    },
+    {
+      "name": "Leon Draisaitl",
+      "team": "EDM",
+      "team_full_name": "Edmonton Oilers",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 2,
+      "fpts": 198.0
+    },
+    {
+      "name": "Jack Hughes",
+      "team": "NJ",
+      "team_full_name": "New Jersey Devils",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 7,
+      "fpts": 151.25
+    },
+    {
+      "name": "Bo Horvat",
+      "team": "NYI",
+      "team_full_name": "New York Islanders",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 45,
+      "fpts": 106.25
+    },
+    {
+      "name": "Seth Jones",
+      "team": "FLA",
+      "team_full_name": "Florida Panthers",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 6,
+      "fpts": 115.5
+    },
+    {
+      "name": "Shea Theodore",
+      "team": "VGK",
+      "team_full_name": "Vegas Golden Knights",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 63,
+      "fpts": 65.0
+    },
+    {
+      "name": "Tyler Kleven",
+      "team": "OTT",
+      "team_full_name": "Ottawa Senators",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 52,
+      "fpts": 70.0
+    },
+    {
+      "name": "Dougie Hamilton",
+      "team": "NJ",
+      "team_full_name": "New Jersey Devils",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 26,
+      "fpts": 87.25
+    },
+    {
+      "name": "Aleksander Barkov",
+      "team": "FLA",
+      "team_full_name": "Florida Panthers",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 428,
+      "fpts": 12.75
+    },
+    {
+      "name": "Dylan Guenther",
+      "team": "UTA",
+      "team_full_name": "Utah Mammoth",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 115,
+      "fpts": 80.0
+    },
+    {
+      "name": "Simon Edvinsson",
+      "team": "DET",
+      "team_full_name": "Detroit Red Wings",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 279,
+      "fpts": 0.0
+    },
+    {
+      "name": "Brayden McNabb",
+      "team": "VGK",
+      "team_full_name": "Vegas Golden Knights",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 41,
+      "fpts": 75.0
+    },
+    {
+      "name": "Linus Ullmark",
+      "team": "OTT",
+      "team_full_name": "Ottawa Senators",
+      "position": "G",
+      "eligible_positions": [
+        "G"
+      ],
+      "selected_position": "G",
+      "status": null,
+      "pos_rank": 8,
+      "fpts": 120.9
+    },
+    {
+      "name": "Connor Hellebuyck",
+      "team": "NJ",
+      "team_full_name": "New Jersey Devils",
+      "position": "G",
+      "eligible_positions": [
+        "G"
+      ],
+      "selected_position": "G",
+      "status": null,
+      "pos_rank": 17,
+      "fpts": 96.7
+    }
+  ]
+}

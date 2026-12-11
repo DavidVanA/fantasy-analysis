@@ -1,0 +1,215 @@
+{
+  "league_key": "477.l.28370",
+  "team_key": "477.l.28370.t.5",
+  "team_name": "Zamboni Zombies",
+  "players": [
+    {
+      "name": "Matt Boldy",
+      "team": "MIN",
+      "team_full_name": "Minnesota Wild",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 8,
+      "fpts": 144.5
+    },
+    {
+      "name": "Brock Nelson",
+      "team": "COL",
+      "team_full_name": "Colorado Avalanche",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 64,
+      "fpts": 98.75
+    },
+    {
+      "name": "Dylan Cozens",
+      "team": "OTT",
+      "team_full_name": "Ottawa Senators",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 70,
+      "fpts": 97.5
+    },
+    {
+      "name": "Adam Fantilli",
+      "team": "CBJ",
+      "team_full_name": "Columbus Blue Jackets",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 115,
+      "fpts": 80.0
+    },
+    {
+      "name": "Rickard Rakell",
+      "team": "PIT",
+      "team_full_name": "Pittsburgh Penguins",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 88,
+      "fpts": 87.5
+    },
+    {
+      "name": "Sam Bennett",
+      "team": "FLA",
+      "team_full_name": "Florida Panthers",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 56,
+      "fpts": 100.75
+    },
+    {
+      "name": "MacKenzie Weegar",
+      "team": "UTA",
+      "team_full_name": "Utah Mammoth",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 16,
+      "fpts": 97.5
+    },
+    {
+      "name": "Cale Makar",
+      "team": "COL",
+      "team_full_name": "Colorado Avalanche",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 11,
+      "fpts": 109.0
+    },
+    {
+      "name": "Owen Power",
+      "team": "BUF",
+      "team_full_name": "Buffalo Sabres",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 48,
+      "fpts": 70.75
+    },
+    {
+      "name": "Lucas Raymond",
+      "team": "DET",
+      "team_full_name": "Detroit Red Wings",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 66,
+      "fpts": 98.25
+    },
+    {
+      "name": "Alex DeBrincat",
+      "team": "DET",
+      "team_full_name": "Detroit Red Wings",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 84,
+      "fpts": 90.0
+    },
+    {
+      "name": "William Nylander",
+      "team": "TOR",
+      "team_full_name": "Toronto Maple Leafs",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 73,
+      "fpts": 95.25
+    },
+    {
+      "name": "Scott Wedgewood",
+      "team": "COL",
+      "team_full_name": "Colorado Avalanche",
+      "position": "G",
+      "eligible_positions": [
+        "G"
+      ],
+      "selected_position": "G",
+      "status": null,
+      "pos_rank": 43,
+      "fpts": 57.0
+    },
+    {
+      "name": "Dustin Wolf",
+      "team": "CGY",
+      "team_full_name": "Calgary Flames",
+      "position": "G",
+      "eligible_positions": [
+        "G"
+      ],
+      "selected_position": "G",
+      "status": null,
+      "pos_rank": 34,
+      "fpts": 68.4
+    },
+    {
+      "name": "Akira Schmid",
+      "team": "FLA",
+      "team_full_name": "Florida Panthers",
+      "position": "G",
+      "eligible_positions": [
+        "G"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 42,
+      "fpts": 57.6
+    },
+    {
+      "name": "Ilya Sorokin",
+      "team": "NYI",
+      "team_full_name": "New York Islanders",
+      "position": "G",
+      "eligible_positions": [
+        "G"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 3,
+      "fpts": 139.3
+    }
+  ]
+}

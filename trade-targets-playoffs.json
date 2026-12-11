@@ -1,0 +1,7121 @@
+{
+  "replacement_fpg": {
+    "F": 3.29,
+    "D": 2.47,
+    "G": 2.38
+  },
+  "my_roster": [
+    {
+      "name": "Juuse Saros",
+      "pos": "G",
+      "nhl_team": "NSH",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 5.5,
+      "availability": 0.7368421052631579,
+      "proj_fpg": 4.05,
+      "vor_fpg": 1.67,
+      "season": {
+        "fpts": 138.6,
+        "gp": 22
+      },
+      "last30": {
+        "fpts": 64.9,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 308.7,
+        "gp": 59
+      },
+      "prev2": {
+        "fpts": 281.5,
+        "gp": 58
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 37.5
+    },
+    {
+      "name": "Mikko Rantanen",
+      "pos": "F",
+      "nhl_team": "DAL",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 4.04,
+      "availability": 1.0,
+      "proj_fpg": 4.04,
+      "vor_fpg": 0.75,
+      "season": {
+        "fpts": 126.75,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 57.25,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 258.25,
+        "gp": 64
+      },
+      "prev2": {
+        "fpts": 316.5,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 35.6
+    },
+    {
+      "name": "Wyatt Johnston",
+      "pos": "F",
+      "nhl_team": "DAL",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.96,
+      "availability": 1.0,
+      "proj_fpg": 3.96,
+      "vor_fpg": 0.67,
+      "season": {
+        "fpts": 111.0,
+        "gp": 27
+      },
+      "last30": {
+        "fpts": 51.75,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 346.5,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 286.25,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 34.9
+    },
+    {
+      "name": "Quinn Hughes",
+      "pos": "D",
+      "nhl_team": "MIN",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.82,
+      "availability": 1.0,
+      "proj_fpg": 3.82,
+      "vor_fpg": 1.35,
+      "season": {
+        "fpts": 116.75,
+        "gp": 26
+      },
+      "last30": {
+        "fpts": 29.5,
+        "gp": 7
+      },
+      "prev1": {
+        "fpts": 269.5,
+        "gp": 74
+      },
+      "prev2": {
+        "fpts": 270.75,
+        "gp": 68
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 37.5
+    },
+    {
+      "name": "Mitch Marner",
+      "pos": "F",
+      "nhl_team": "VGK",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.72,
+      "availability": 1.0,
+      "proj_fpg": 3.72,
+      "vor_fpg": 0.43,
+      "season": {
+        "fpts": 114.75,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 54.5,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 270.75,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 332.5,
+        "gp": 81
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 34.9
+    },
+    {
+      "name": "Nico Hischier",
+      "pos": "F",
+      "nhl_team": "NJ",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.67,
+      "availability": 1.0,
+      "proj_fpg": 3.67,
+      "vor_fpg": 0.38,
+      "season": {
+        "fpts": 118.25,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 64.75,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 279.25,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 285.75,
+        "gp": 75
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 31.6
+    },
+    {
+      "name": "Andrei Svechnikov",
+      "pos": "F",
+      "nhl_team": "CAR",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.63,
+      "availability": 1.0,
+      "proj_fpg": 3.63,
+      "vor_fpg": 0.34,
+      "season": {
+        "fpts": 105.25,
+        "gp": 27
+      },
+      "last30": {
+        "fpts": 29.0,
+        "gp": 8
+      },
+      "prev1": {
+        "fpts": 288.75,
+        "gp": 79
+      },
+      "prev2": {
+        "fpts": 224.0,
+        "gp": 72
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 35.6
+    },
+    {
+      "name": "Brad Marchand",
+      "pos": "F",
+      "nhl_team": "FLA",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.5,
+      "availability": 1.0,
+      "proj_fpg": 3.5,
+      "vor_fpg": 0.21,
+      "season": {
+        "fpts": 22.5,
+        "gp": 8
+      },
+      "last30": {
+        "fpts": 17.75,
+        "gp": 6
+      },
+      "prev1": {
+        "fpts": 201.0,
+        "gp": 52
+      },
+      "prev2": {
+        "fpts": 223.25,
+        "gp": 71
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 37.9
+    },
+    {
+      "name": "Morgan Geekie",
+      "pos": "F",
+      "nhl_team": "BOS",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.46,
+      "availability": 1.0,
+      "proj_fpg": 3.46,
+      "vor_fpg": 0.17,
+      "season": {
+        "fpts": 95.25,
+        "gp": 28
+      },
+      "last30": {
+        "fpts": 46.75,
+        "gp": 11
+      },
+      "prev1": {
+        "fpts": 285.75,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 235.0,
+        "gp": 77
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 31.4
+    },
+    {
+      "name": "Artturi Lehkonen",
+      "pos": "F",
+      "nhl_team": "COL",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.31,
+      "availability": 1.0,
+      "proj_fpg": 3.31,
+      "vor_fpg": 0.02,
+      "season": {
+        "fpts": 122.75,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 52.5,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 184.5,
+        "gp": 70
+      },
+      "prev2": {
+        "fpts": 189.25,
+        "gp": 69
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 37.6
+    },
+    {
+      "name": "Devon Levi",
+      "pos": "G",
+      "nhl_team": "EDM",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 5.6,
+      "availability": 0.5774647887323944,
+      "proj_fpg": 3.23,
+      "vor_fpg": 0.85,
+      "season": {
+        "fpts": 108.5,
+        "gp": 18
+      },
+      "last30": {
+        "fpts": 61.6,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "prev2": {
+        "fpts": 31.5,
+        "gp": 9
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 32.8
+    },
+    {
+      "name": "Karel Vejmelka",
+      "pos": "G",
+      "nhl_team": "UTA",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 4.97,
+      "availability": 0.647887323943662,
+      "proj_fpg": 3.22,
+      "vor_fpg": 0.84,
+      "season": {
+        "fpts": 90.4,
+        "gp": 21
+      },
+      "last30": {
+        "fpts": 43.4,
+        "gp": 8
+      },
+      "prev1": {
+        "fpts": 330.1,
+        "gp": 64
+      },
+      "prev2": {
+        "fpts": 297.2,
+        "gp": 58
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 29.6
+    },
+    {
+      "name": "Brandon Montour",
+      "pos": "D",
+      "nhl_team": "SEA",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.19,
+      "availability": 1.0,
+      "proj_fpg": 3.19,
+      "vor_fpg": 0.73,
+      "season": {
+        "fpts": 101.25,
+        "gp": 27
+      },
+      "last30": {
+        "fpts": 49.5,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 182.75,
+        "gp": 64
+      },
+      "prev2": {
+        "fpts": 238.75,
+        "gp": 81
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 32.0
+    },
+    {
+      "name": "Shayne Gostisbehere",
+      "pos": "D",
+      "nhl_team": "CAR",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.09,
+      "availability": 1.0,
+      "proj_fpg": 3.09,
+      "vor_fpg": 0.63,
+      "season": {
+        "fpts": 85.25,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 32.5,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 193.25,
+        "gp": 55
+      },
+      "prev2": {
+        "fpts": 186.25,
+        "gp": 70
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 30.4
+    },
+    {
+      "name": "Jack Quinn",
+      "pos": "F",
+      "nhl_team": "BUF",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.04,
+      "availability": 1.0,
+      "proj_fpg": 3.04,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 116.0,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 53.5,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 204.75,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 154.5,
+        "gp": 74
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 31.0
+    },
+    {
+      "name": "Mikhail Sergachev",
+      "pos": "D",
+      "nhl_team": "UTA",
+      "fantasy_team": "David's Dazzling Team",
+      "status": "IR",
+      "rate_fpg": 3.44,
+      "availability": 0.85,
+      "proj_fpg": 2.93,
+      "vor_fpg": 0.46,
+      "season": {
+        "fpts": 112.0,
+        "gp": 28
+      },
+      "last30": {
+        "fpts": 31.5,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 257.75,
+        "gp": 78
+      },
+      "prev2": {
+        "fpts": 255.75,
+        "gp": 77
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 31.6
+    },
+    {
+      "name": "Alexander Nikishin",
+      "pos": "D",
+      "nhl_team": "CAR",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 2.69,
+      "availability": 1.0,
+      "proj_fpg": 2.69,
+      "vor_fpg": 0.22,
+      "season": {
+        "fpts": 29.5,
+        "gp": 10
+      },
+      "last30": {
+        "fpts": 23.25,
+        "gp": 9
+      },
+      "prev1": {
+        "fpts": 197.0,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 26.4
+    }
+  ],
+  "my_playoff_points": 514.1,
+  "trades": [
+    {
+      "my_playoff_gain_pts": 11.2,
+      "partner_rank": 8,
+      "partner_record": "4-6-0",
+      "partner": "Insert Creative Name",
+      "get": "Macklin Celebrini",
+      "give": [
+        "Mitch Marner",
+        "Wyatt Johnston"
+      ],
+      "give_vor": 1.1019,
+      "get_vor": 1.2763,
+      "vor_gap_pct": -13.7,
+      "my_lineup_gain_fpg": 0.34,
+      "their_lineup_gain_fpg": 0.08
+    },
+    {
+      "my_playoff_gain_pts": 10.6,
+      "partner_rank": 8,
+      "partner_record": "4-6-0",
+      "partner": "Insert Creative Name",
+      "get": "Macklin Celebrini",
+      "give": [
+        "Nico Hischier",
+        "Mikko Rantanen"
+      ],
+      "give_vor": 1.1288,
+      "get_vor": 1.2763,
+      "vor_gap_pct": -11.6,
+      "my_lineup_gain_fpg": 0.31,
+      "their_lineup_gain_fpg": 0.11
+    },
+    {
+      "my_playoff_gain_pts": 10.5,
+      "partner_rank": 8,
+      "partner_record": "4-6-0",
+      "partner": "Insert Creative Name",
+      "get": "Macklin Celebrini",
+      "give": [
+        "Mitch Marner",
+        "Mikko Rantanen"
+      ],
+      "give_vor": 1.1815,
+      "get_vor": 1.2763,
+      "vor_gap_pct": -7.4,
+      "my_lineup_gain_fpg": 0.26,
+      "their_lineup_gain_fpg": 0.16
+    },
+    {
+      "my_playoff_gain_pts": 10.5,
+      "partner_rank": 8,
+      "partner_record": "4-6-0",
+      "partner": "Insert Creative Name",
+      "get": "Macklin Celebrini",
+      "give": [
+        "Wyatt Johnston",
+        "Mikko Rantanen"
+      ],
+      "give_vor": 1.4277,
+      "get_vor": 1.2763,
+      "vor_gap_pct": 11.9,
+      "my_lineup_gain_fpg": 0.01,
+      "their_lineup_gain_fpg": 0.41
+    },
+    {
+      "my_playoff_gain_pts": 6.6,
+      "partner_rank": 8,
+      "partner_record": "4-6-0",
+      "partner": "Insert Creative Name",
+      "get": "Macklin Celebrini",
+      "give": [
+        "Andrei Svechnikov",
+        "Mikko Rantanen"
+      ],
+      "give_vor": 1.0892,
+      "get_vor": 1.2763,
+      "vor_gap_pct": -14.7,
+      "my_lineup_gain_fpg": 0.35,
+      "their_lineup_gain_fpg": 0.07
+    },
+    {
+      "my_playoff_gain_pts": 7.3,
+      "partner_rank": 10,
+      "partner_record": "4-6-0",
+      "partner": "Tony's Toe Tickling Team",
+      "get": "Logan Thompson",
+      "give": [
+        "Mikko Rantanen",
+        "Karel Vejmelka"
+      ],
+      "give_vor": 1.5931,
+      "get_vor": 1.7511,
+      "vor_gap_pct": -9.0,
+      "my_lineup_gain_fpg": 0.31,
+      "their_lineup_gain_fpg": -0.23
+    },
+    {
+      "my_playoff_gain_pts": 7.0,
+      "partner_rank": 11,
+      "partner_record": "3-7-0",
+      "partner": "Squirtle Squad",
+      "get": "Kirill Kaprizov",
+      "give": [
+        "Nico Hischier",
+        "Mikko Rantanen"
+      ],
+      "give_vor": 1.1288,
+      "get_vor": 1.277,
+      "vor_gap_pct": -11.6,
+      "my_lineup_gain_fpg": 0.31,
+      "their_lineup_gain_fpg": -0.21
+    },
+    {
+      "my_playoff_gain_pts": 8.0,
+      "partner_rank": 10,
+      "partner_record": "4-6-0",
+      "partner": "Tony's Toe Tickling Team",
+      "get": "Logan Thompson",
+      "give": [
+        "Wyatt Johnston",
+        "Karel Vejmelka"
+      ],
+      "give_vor": 1.5136,
+      "get_vor": 1.7511,
+      "vor_gap_pct": -13.6,
+      "my_lineup_gain_fpg": 0.39,
+      "their_lineup_gain_fpg": -0.31
+    },
+    {
+      "my_playoff_gain_pts": 6.1,
+      "partner_rank": 6,
+      "partner_record": "5-5-0",
+      "partner": "Colin's Sk8er Bois",
+      "get": "Alex Tuch",
+      "give": [
+        "Morgan Geekie",
+        "Mitch Marner"
+      ],
+      "give_vor": 0.5931,
+      "get_vor": 0.5448,
+      "vor_gap_pct": 8.9,
+      "my_lineup_gain_fpg": 0.12,
+      "their_lineup_gain_fpg": -0.12
+    },
+    {
+      "my_playoff_gain_pts": 6.2,
+      "partner_rank": 6,
+      "partner_record": "5-5-0",
+      "partner": "Colin's Sk8er Bois",
+      "get": "Alex Tuch",
+      "give": [
+        "Morgan Geekie",
+        "Nico Hischier"
+      ],
+      "give_vor": 0.5404,
+      "get_vor": 0.5448,
+      "vor_gap_pct": -0.8,
+      "my_lineup_gain_fpg": 0.17,
+      "their_lineup_gain_fpg": -0.17
+    },
+    {
+      "my_playoff_gain_pts": 5.0,
+      "partner_rank": 3,
+      "partner_record": "6-4-0",
+      "partner": "Toews Truthers",
+      "get": "Martin Necas",
+      "give": [
+        "Jack Quinn",
+        "Wyatt Johnston"
+      ],
+      "give_vor": 0.6741,
+      "get_vor": 0.7193,
+      "vor_gap_pct": -6.3,
+      "my_lineup_gain_fpg": 0.05,
+      "their_lineup_gain_fpg": -0.05
+    },
+    {
+      "my_playoff_gain_pts": 4.3,
+      "partner_rank": 3,
+      "partner_record": "6-4-0",
+      "partner": "Toews Truthers",
+      "get": "Martin Necas",
+      "give": [
+        "Jack Quinn",
+        "Mikko Rantanen"
+      ],
+      "give_vor": 0.7536,
+      "get_vor": 0.7193,
+      "vor_gap_pct": 4.8,
+      "my_lineup_gain_fpg": -0.03,
+      "their_lineup_gain_fpg": 0.03
+    },
+    {
+      "my_playoff_gain_pts": 4.9,
+      "partner_rank": 12,
+      "partner_record": "3-7-0",
+      "partner": "Zamboni Zombies",
+      "get": "Matt Boldy",
+      "give": [
+        "Nico Hischier",
+        "Wyatt Johnston"
+      ],
+      "give_vor": 1.0492,
+      "get_vor": 0.9896,
+      "vor_gap_pct": 6.0,
+      "my_lineup_gain_fpg": 0.11,
+      "their_lineup_gain_fpg": -0.07
+    },
+    {
+      "my_playoff_gain_pts": 4.2,
+      "partner_rank": 12,
+      "partner_record": "3-7-0",
+      "partner": "Zamboni Zombies",
+      "get": "Matt Boldy",
+      "give": [
+        "Nico Hischier",
+        "Mikko Rantanen"
+      ],
+      "give_vor": 1.1288,
+      "get_vor": 0.9896,
+      "vor_gap_pct": 14.1,
+      "my_lineup_gain_fpg": 0.03,
+      "their_lineup_gain_fpg": 0.01
+    },
+    {
+      "my_playoff_gain_pts": 3.7,
+      "partner_rank": 11,
+      "partner_record": "3-7-0",
+      "partner": "Squirtle Squad",
+      "get": "Kirill Kaprizov",
+      "give": [
+        "Wyatt Johnston",
+        "Mikko Rantanen"
+      ],
+      "give_vor": 1.4277,
+      "get_vor": 1.277,
+      "vor_gap_pct": 11.8,
+      "my_lineup_gain_fpg": 0.01,
+      "their_lineup_gain_fpg": 0.09
+    },
+    {
+      "my_playoff_gain_pts": 5.2,
+      "partner_rank": 6,
+      "partner_record": "5-5-0",
+      "partner": "Colin's Sk8er Bois",
+      "get": "Alex Tuch",
+      "give": [
+        "Morgan Geekie",
+        "Andrei Svechnikov"
+      ],
+      "give_vor": 0.5008,
+      "get_vor": 0.5448,
+      "vor_gap_pct": -8.1,
+      "my_lineup_gain_fpg": 0.21,
+      "their_lineup_gain_fpg": -0.21
+    },
+    {
+      "my_playoff_gain_pts": 3.7,
+      "partner_rank": 11,
+      "partner_record": "3-7-0",
+      "partner": "Squirtle Squad",
+      "get": "Kirill Kaprizov",
+      "give": [
+        "Mitch Marner",
+        "Mikko Rantanen"
+      ],
+      "give_vor": 1.1815,
+      "get_vor": 1.277,
+      "vor_gap_pct": -7.5,
+      "my_lineup_gain_fpg": 0.26,
+      "their_lineup_gain_fpg": -0.16
+    },
+    {
+      "my_playoff_gain_pts": 4.4,
+      "partner_rank": 11,
+      "partner_record": "3-7-0",
+      "partner": "Squirtle Squad",
+      "get": "Kirill Kaprizov",
+      "give": [
+        "Mitch Marner",
+        "Wyatt Johnston"
+      ],
+      "give_vor": 1.1019,
+      "get_vor": 1.277,
+      "vor_gap_pct": -13.7,
+      "my_lineup_gain_fpg": 0.34,
+      "their_lineup_gain_fpg": -0.24
+    },
+    {
+      "my_playoff_gain_pts": 1.6,
+      "partner_rank": 8,
+      "partner_record": "4-6-0",
+      "partner": "Insert Creative Name",
+      "get": "Macklin Celebrini",
+      "give": [
+        "Shayne Gostisbehere",
+        "Wyatt Johnston"
+      ],
+      "give_vor": 1.2995,
+      "get_vor": 1.2763,
+      "vor_gap_pct": 1.8,
+      "my_lineup_gain_fpg": 0.2,
+      "their_lineup_gain_fpg": 0.15
+    },
+    {
+      "my_playoff_gain_pts": 3.4,
+      "partner_rank": 10,
+      "partner_record": "4-6-0",
+      "partner": "Tony's Toe Tickling Team",
+      "get": "Cole Hutson",
+      "give": [
+        "Alexander Nikishin",
+        "Mikko Rantanen"
+      ],
+      "give_vor": 0.976,
+      "get_vor": 1.1021,
+      "vor_gap_pct": -11.4,
+      "my_lineup_gain_fpg": 0.05,
+      "their_lineup_gain_fpg": -0.19
+    },
+    {
+      "my_playoff_gain_pts": 1.6,
+      "partner_rank": 12,
+      "partner_record": "3-7-0",
+      "partner": "Zamboni Zombies",
+      "get": "Matt Boldy",
+      "give": [
+        "Mitch Marner",
+        "Wyatt Johnston"
+      ],
+      "give_vor": 1.1019,
+      "get_vor": 0.9896,
+      "vor_gap_pct": 11.4,
+      "my_lineup_gain_fpg": 0.05,
+      "their_lineup_gain_fpg": -0.02
+    },
+    {
+      "my_playoff_gain_pts": 1.8,
+      "partner_rank": 11,
+      "partner_record": "3-7-0",
+      "partner": "Squirtle Squad",
+      "get": "Nick Suzuki",
+      "give": [
+        "Jack Quinn",
+        "Wyatt Johnston"
+      ],
+      "give_vor": 0.6741,
+      "get_vor": 0.7173,
+      "vor_gap_pct": -6.0,
+      "my_lineup_gain_fpg": 0.04,
+      "their_lineup_gain_fpg": -0.04
+    },
+    {
+      "my_playoff_gain_pts": 1.1,
+      "partner_rank": 11,
+      "partner_record": "3-7-0",
+      "partner": "Squirtle Squad",
+      "get": "Nick Suzuki",
+      "give": [
+        "Jack Quinn",
+        "Mikko Rantanen"
+      ],
+      "give_vor": 0.7536,
+      "get_vor": 0.7173,
+      "vor_gap_pct": 5.1,
+      "my_lineup_gain_fpg": -0.04,
+      "their_lineup_gain_fpg": 0.04
+    },
+    {
+      "my_playoff_gain_pts": 0.9,
+      "partner_rank": 8,
+      "partner_record": "4-6-0",
+      "partner": "Insert Creative Name",
+      "get": "Macklin Celebrini",
+      "give": [
+        "Shayne Gostisbehere",
+        "Mikko Rantanen"
+      ],
+      "give_vor": 1.379,
+      "get_vor": 1.2763,
+      "vor_gap_pct": 8.0,
+      "my_lineup_gain_fpg": 0.12,
+      "their_lineup_gain_fpg": 0.23
+    },
+    {
+      "my_playoff_gain_pts": 3.4,
+      "partner_rank": 10,
+      "partner_record": "4-6-0",
+      "partner": "Tony's Toe Tickling Team",
+      "get": "Cole Hutson",
+      "give": [
+        "Morgan Geekie",
+        "Karel Vejmelka"
+      ],
+      "give_vor": 1.0048,
+      "get_vor": 1.1021,
+      "vor_gap_pct": -8.8,
+      "my_lineup_gain_fpg": 0.64,
+      "their_lineup_gain_fpg": -0.25
+    },
+    {
+      "my_playoff_gain_pts": 1.6,
+      "partner_rank": 2,
+      "partner_record": "8-2-0",
+      "partner": "Book hockey",
+      "get": "Spencer Knight",
+      "give": [
+        "Mikko Rantanen",
+        "Karel Vejmelka"
+      ],
+      "give_vor": 1.5931,
+      "get_vor": 1.6719,
+      "vor_gap_pct": -4.7,
+      "my_lineup_gain_fpg": 0.23,
+      "their_lineup_gain_fpg": -0.12
+    },
+    {
+      "my_playoff_gain_pts": 2.8,
+      "partner_rank": 11,
+      "partner_record": "3-7-0",
+      "partner": "Squirtle Squad",
+      "get": "Kirill Kaprizov",
+      "give": [
+        "Andrei Svechnikov",
+        "Mikko Rantanen"
+      ],
+      "give_vor": 1.0892,
+      "get_vor": 1.277,
+      "vor_gap_pct": -14.7,
+      "my_lineup_gain_fpg": 0.35,
+      "their_lineup_gain_fpg": -0.25
+    },
+    {
+      "my_playoff_gain_pts": 2.3,
+      "partner_rank": 2,
+      "partner_record": "8-2-0",
+      "partner": "Book hockey",
+      "get": "Spencer Knight",
+      "give": [
+        "Wyatt Johnston",
+        "Karel Vejmelka"
+      ],
+      "give_vor": 1.5136,
+      "get_vor": 1.6719,
+      "vor_gap_pct": -9.5,
+      "my_lineup_gain_fpg": 0.31,
+      "their_lineup_gain_fpg": -0.2
+    },
+    {
+      "my_playoff_gain_pts": 0.3,
+      "partner_rank": 8,
+      "partner_record": "4-6-0",
+      "partner": "Insert Creative Name",
+      "get": "Macklin Celebrini",
+      "give": [
+        "Wyatt Johnston",
+        "Mikhail Sergachev"
+      ],
+      "give_vor": 1.1346,
+      "get_vor": 1.2763,
+      "vor_gap_pct": -11.1,
+      "my_lineup_gain_fpg": 0.36,
+      "their_lineup_gain_fpg": -0.01
+    },
+    {
+      "my_playoff_gain_pts": 0.1,
+      "partner_rank": 10,
+      "partner_record": "4-6-0",
+      "partner": "Tony's Toe Tickling Team",
+      "get": "Cole Hutson",
+      "give": [
+        "Mitch Marner",
+        "Karel Vejmelka"
+      ],
+      "give_vor": 1.2674,
+      "get_vor": 1.1021,
+      "vor_gap_pct": 15.0,
+      "my_lineup_gain_fpg": 0.38,
+      "their_lineup_gain_fpg": 0.01
+    },
+    {
+      "my_playoff_gain_pts": 1.4,
+      "partner_rank": 11,
+      "partner_record": "3-7-0",
+      "partner": "Squirtle Squad",
+      "get": "Jesper Wallstedt",
+      "give": [
+        "Mikko Rantanen",
+        "Juuse Saros"
+      ],
+      "give_vor": 2.4231,
+      "get_vor": 2.5144,
+      "vor_gap_pct": -3.6,
+      "my_lineup_gain_fpg": 0.26,
+      "their_lineup_gain_fpg": -0.15
+    },
+    {
+      "my_playoff_gain_pts": 6.6,
+      "partner_rank": 8,
+      "partner_record": "4-6-0",
+      "partner": "Insert Creative Name",
+      "get": "Macklin Celebrini",
+      "give": [
+        "Mitch Marner",
+        "Karel Vejmelka"
+      ],
+      "give_vor": 1.2674,
+      "get_vor": 1.2763,
+      "vor_gap_pct": -0.7,
+      "my_lineup_gain_fpg": 0.85,
+      "their_lineup_gain_fpg": -0.67
+    },
+    {
+      "my_playoff_gain_pts": 0.2,
+      "partner_rank": 10,
+      "partner_record": "4-6-0",
+      "partner": "Tony's Toe Tickling Team",
+      "get": "Cole Hutson",
+      "give": [
+        "Nico Hischier",
+        "Karel Vejmelka"
+      ],
+      "give_vor": 1.2146,
+      "get_vor": 1.1021,
+      "vor_gap_pct": 10.2,
+      "my_lineup_gain_fpg": 0.43,
+      "their_lineup_gain_fpg": -0.04
+    },
+    {
+      "my_playoff_gain_pts": 2.1,
+      "partner_rank": 11,
+      "partner_record": "3-7-0",
+      "partner": "Squirtle Squad",
+      "get": "Jesper Wallstedt",
+      "give": [
+        "Wyatt Johnston",
+        "Juuse Saros"
+      ],
+      "give_vor": 2.3435,
+      "get_vor": 2.5144,
+      "vor_gap_pct": -6.8,
+      "my_lineup_gain_fpg": 0.34,
+      "their_lineup_gain_fpg": -0.23
+    },
+    {
+      "my_playoff_gain_pts": 0.0,
+      "partner_rank": 12,
+      "partner_record": "3-7-0",
+      "partner": "Zamboni Zombies",
+      "get": "Matt Boldy",
+      "give": [
+        "Andrei Svechnikov",
+        "Mikko Rantanen"
+      ],
+      "give_vor": 1.0892,
+      "get_vor": 0.9896,
+      "vor_gap_pct": 10.1,
+      "my_lineup_gain_fpg": 0.07,
+      "their_lineup_gain_fpg": -0.03
+    },
+    {
+      "my_playoff_gain_pts": 0.7,
+      "partner_rank": 12,
+      "partner_record": "3-7-0",
+      "partner": "Zamboni Zombies",
+      "get": "Matt Boldy",
+      "give": [
+        "Andrei Svechnikov",
+        "Wyatt Johnston"
+      ],
+      "give_vor": 1.0096,
+      "get_vor": 0.9896,
+      "vor_gap_pct": 2.0,
+      "my_lineup_gain_fpg": 0.15,
+      "their_lineup_gain_fpg": -0.11
+    },
+    {
+      "my_playoff_gain_pts": 2.4,
+      "partner_rank": 4,
+      "partner_record": "6-4-0",
+      "partner": "Forehead Fighters",
+      "get": "Auston Matthews",
+      "give": [
+        "Morgan Geekie",
+        "Mikko Rantanen"
+      ],
+      "give_vor": 0.9189,
+      "get_vor": 1.0417,
+      "vor_gap_pct": -11.8,
+      "my_lineup_gain_fpg": 0.29,
+      "their_lineup_gain_fpg": -0.28
+    },
+    {
+      "my_playoff_gain_pts": 6.6,
+      "partner_rank": 8,
+      "partner_record": "4-6-0",
+      "partner": "Insert Creative Name",
+      "get": "Macklin Celebrini",
+      "give": [
+        "Nico Hischier",
+        "Karel Vejmelka"
+      ],
+      "give_vor": 1.2146,
+      "get_vor": 1.2763,
+      "vor_gap_pct": -4.8,
+      "my_lineup_gain_fpg": 0.9,
+      "their_lineup_gain_fpg": -0.72
+    },
+    {
+      "my_playoff_gain_pts": 1.2,
+      "partner_rank": 12,
+      "partner_record": "3-7-0",
+      "partner": "Zamboni Zombies",
+      "get": "Matt Boldy",
+      "give": [
+        "Morgan Geekie",
+        "Mikko Rantanen"
+      ],
+      "give_vor": 0.9189,
+      "get_vor": 0.9896,
+      "vor_gap_pct": -7.1,
+      "my_lineup_gain_fpg": 0.24,
+      "their_lineup_gain_fpg": -0.2
+    },
+    {
+      "my_playoff_gain_pts": 2.6,
+      "partner_rank": 12,
+      "partner_record": "3-7-0",
+      "partner": "Zamboni Zombies",
+      "get": "Cale Makar",
+      "give": [
+        "Brandon Montour",
+        "Wyatt Johnston"
+      ],
+      "give_vor": 1.4006,
+      "get_vor": 1.6232,
+      "vor_gap_pct": -13.7,
+      "my_lineup_gain_fpg": 0.39,
+      "their_lineup_gain_fpg": -0.35
+    }
+  ],
+  "players": {
+    "Juraj Slafkovský": {
+      "name": "Juraj Slafkovský",
+      "pos": "F",
+      "nhl_team": "MTL",
+      "fantasy_team": "Toews Truthers",
+      "status": null,
+      "rate_fpg": 3.3,
+      "availability": 1.0,
+      "proj_fpg": 3.3,
+      "vor_fpg": 0.01,
+      "season": {
+        "fpts": 82.75,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 35.25,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 309.75,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 240.75,
+        "gp": 79
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 32.1
+    },
+    "Ivar Stenberg": {
+      "name": "Ivar Stenberg",
+      "pos": "F",
+      "nhl_team": "SJ",
+      "fantasy_team": "Toews Truthers",
+      "status": null,
+      "rate_fpg": 3.12,
+      "availability": 1.0,
+      "proj_fpg": 3.12,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 91.0,
+        "gp": 33
+      },
+      "last30": {
+        "fpts": 48.0,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "prev2": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 35.1
+    },
+    "Cutter Gauthier": {
+      "name": "Cutter Gauthier",
+      "pos": "F",
+      "nhl_team": "ANA",
+      "fantasy_team": "Toews Truthers",
+      "status": null,
+      "rate_fpg": 4.04,
+      "availability": 1.0,
+      "proj_fpg": 4.04,
+      "vor_fpg": 0.75,
+      "season": {
+        "fpts": 161.75,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 79.0,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 294.75,
+        "gp": 76
+      },
+      "prev2": {
+        "fpts": 203.5,
+        "gp": 82
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 41.2
+    },
+    "Martin Necas": {
+      "name": "Martin Necas",
+      "pos": "F",
+      "nhl_team": "COL",
+      "fantasy_team": "Toews Truthers",
+      "status": null,
+      "rate_fpg": 4.01,
+      "availability": 1.0,
+      "proj_fpg": 4.01,
+      "vor_fpg": 0.72,
+      "season": {
+        "fpts": 102.75,
+        "gp": 26
+      },
+      "last30": {
+        "fpts": 25.5,
+        "gp": 8
+      },
+      "prev1": {
+        "fpts": 342.75,
+        "gp": 78
+      },
+      "prev2": {
+        "fpts": 297.0,
+        "gp": 79
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 45.5
+    },
+    "Blake Coleman": {
+      "name": "Blake Coleman",
+      "pos": "F",
+      "nhl_team": "MIN",
+      "fantasy_team": "Toews Truthers",
+      "status": null,
+      "rate_fpg": 3.12,
+      "availability": 1.0,
+      "proj_fpg": 3.12,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 98.5,
+        "gp": 32
+      },
+      "last30": {
+        "fpts": 48.0,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 206.0,
+        "gp": 69
+      },
+      "prev2": {
+        "fpts": 229.0,
+        "gp": 82
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 30.7
+    },
+    "Sebastian Aho": {
+      "name": "Sebastian Aho",
+      "pos": "F",
+      "nhl_team": "CAR",
+      "fantasy_team": "Toews Truthers",
+      "status": null,
+      "rate_fpg": 3.97,
+      "availability": 1.0,
+      "proj_fpg": 3.97,
+      "vor_fpg": 0.68,
+      "season": {
+        "fpts": 137.75,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 45.75,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 290.0,
+        "gp": 79
+      },
+      "prev2": {
+        "fpts": 287.0,
+        "gp": 79
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 39.0
+    },
+    "Jackson LaCombe": {
+      "name": "Jackson LaCombe",
+      "pos": "D",
+      "nhl_team": "ANA",
+      "fantasy_team": "Toews Truthers",
+      "status": null,
+      "rate_fpg": 3.29,
+      "availability": 1.0,
+      "proj_fpg": 3.29,
+      "vor_fpg": 0.83,
+      "season": {
+        "fpts": 116.25,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 48.5,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 260.75,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 222.75,
+        "gp": 75
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 33.5
+    },
+    "Philip Broberg": {
+      "name": "Philip Broberg",
+      "pos": "D",
+      "nhl_team": "STL",
+      "fantasy_team": "Toews Truthers",
+      "status": null,
+      "rate_fpg": 2.57,
+      "availability": 1.0,
+      "proj_fpg": 2.57,
+      "vor_fpg": 0.11,
+      "season": {
+        "fpts": 95.0,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 38.75,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 159.75,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 154.5,
+        "gp": 68
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 29.5
+    },
+    "Devon Toews": {
+      "name": "Devon Toews",
+      "pos": "D",
+      "nhl_team": "COL",
+      "fantasy_team": "Toews Truthers",
+      "status": null,
+      "rate_fpg": 2.65,
+      "availability": 1.0,
+      "proj_fpg": 2.65,
+      "vor_fpg": 0.18,
+      "season": {
+        "fpts": 95.0,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 37.75,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 129.25,
+        "gp": 68
+      },
+      "prev2": {
+        "fpts": 198.0,
+        "gp": 76
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 30.0
+    },
+    "Adam Fox": {
+      "name": "Adam Fox",
+      "pos": "D",
+      "nhl_team": "NYR",
+      "fantasy_team": "Toews Truthers",
+      "status": null,
+      "rate_fpg": 3.49,
+      "availability": 1.0,
+      "proj_fpg": 3.49,
+      "vor_fpg": 1.03,
+      "season": {
+        "fpts": 111.0,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 37.0,
+        "gp": 11
+      },
+      "prev1": {
+        "fpts": 196.75,
+        "gp": 55
+      },
+      "prev2": {
+        "fpts": 244.25,
+        "gp": 74
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 33.9
+    },
+    "Roope Hintz": {
+      "name": "Roope Hintz",
+      "pos": "F",
+      "nhl_team": "DAL",
+      "fantasy_team": "Toews Truthers",
+      "status": null,
+      "rate_fpg": 3.32,
+      "availability": 1.0,
+      "proj_fpg": 3.32,
+      "vor_fpg": 0.03,
+      "season": {
+        "fpts": 92.0,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 34.0,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 171.5,
+        "gp": 53
+      },
+      "prev2": {
+        "fpts": 258.25,
+        "gp": 76
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 29.3
+    },
+    "Matthew Knies": {
+      "name": "Matthew Knies",
+      "pos": "F",
+      "nhl_team": "CBJ",
+      "fantasy_team": "Toews Truthers",
+      "status": null,
+      "rate_fpg": 3.23,
+      "availability": 1.0,
+      "proj_fpg": 3.23,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 76.5,
+        "gp": 28
+      },
+      "last30": {
+        "fpts": 45.75,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 258.0,
+        "gp": 79
+      },
+      "prev2": {
+        "fpts": 263.0,
+        "gp": 78
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 28.5
+    },
+    "Logan Cooley": {
+      "name": "Logan Cooley",
+      "pos": "F",
+      "nhl_team": "UTA",
+      "fantasy_team": "Toews Truthers",
+      "status": null,
+      "rate_fpg": 3.65,
+      "availability": 1.0,
+      "proj_fpg": 3.65,
+      "vor_fpg": 0.36,
+      "season": {
+        "fpts": 120.0,
+        "gp": 28
+      },
+      "last30": {
+        "fpts": 38.75,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 176.0,
+        "gp": 54
+      },
+      "prev2": {
+        "fpts": 240.75,
+        "gp": 75
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 33.5
+    },
+    "JJ Peterka": {
+      "name": "JJ Peterka",
+      "pos": "F",
+      "nhl_team": "BOS",
+      "fantasy_team": "Toews Truthers",
+      "status": null,
+      "rate_fpg": 2.77,
+      "availability": 1.0,
+      "proj_fpg": 2.77,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 78.0,
+        "gp": 28
+      },
+      "last30": {
+        "fpts": 33.0,
+        "gp": 11
+      },
+      "prev1": {
+        "fpts": 178.25,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 235.25,
+        "gp": 77
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 25.2
+    },
+    "Pyotr Kochetkov": {
+      "name": "Pyotr Kochetkov",
+      "pos": "G",
+      "nhl_team": "CAR",
+      "fantasy_team": "Toews Truthers",
+      "status": null,
+      "rate_fpg": 5.33,
+      "availability": 0.5793650793650794,
+      "proj_fpg": 3.09,
+      "vor_fpg": 0.71,
+      "season": {
+        "fpts": 96.9,
+        "gp": 17
+      },
+      "last30": {
+        "fpts": 20.9,
+        "gp": 5
+      },
+      "prev1": {
+        "fpts": 45.0,
+        "gp": 9
+      },
+      "prev2": {
+        "fpts": 238.3,
+        "gp": 47
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 30.3
+    },
+    "Andrei Vasilevskiy": {
+      "name": "Andrei Vasilevskiy",
+      "pos": "G",
+      "nhl_team": "TB",
+      "fantasy_team": "Toews Truthers",
+      "status": null,
+      "rate_fpg": 5.62,
+      "availability": 0.7596899224806202,
+      "proj_fpg": 4.27,
+      "vor_fpg": 1.88,
+      "season": {
+        "fpts": 107.0,
+        "gp": 22
+      },
+      "last30": {
+        "fpts": 49.6,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 342.3,
+        "gp": 58
+      },
+      "prev2": {
+        "fpts": 412.0,
+        "gp": 63
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 42.7
+    },
+    "Jake Neighbours": {
+      "name": "Jake Neighbours",
+      "pos": "F",
+      "nhl_team": "STL",
+      "fantasy_team": "Insert Creative Name",
+      "status": null,
+      "rate_fpg": 3.04,
+      "availability": 1.0,
+      "proj_fpg": 3.04,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 101.25,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 51.0,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 169.5,
+        "gp": 69
+      },
+      "prev2": {
+        "fpts": 226.25,
+        "gp": 82
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 34.9
+    },
+    "Arseny Gritsyuk": {
+      "name": "Arseny Gritsyuk",
+      "pos": "F",
+      "nhl_team": "NJ",
+      "fantasy_team": "Insert Creative Name",
+      "status": null,
+      "rate_fpg": 2.97,
+      "availability": 1.0,
+      "proj_fpg": 2.97,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 104.75,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 49.75,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 139.25,
+        "gp": 66
+      },
+      "prev2": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 25.7
+    },
+    "Travis Konecny": {
+      "name": "Travis Konecny",
+      "pos": "F",
+      "nhl_team": "PHI",
+      "fantasy_team": "Insert Creative Name",
+      "status": null,
+      "rate_fpg": 3.54,
+      "availability": 1.0,
+      "proj_fpg": 3.54,
+      "vor_fpg": 0.25,
+      "season": {
+        "fpts": 79.0,
+        "gp": 22
+      },
+      "last30": {
+        "fpts": 58.25,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 263.0,
+        "gp": 77
+      },
+      "prev2": {
+        "fpts": 285.5,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 30.9
+    },
+    "Nazem Kadri": {
+      "name": "Nazem Kadri",
+      "pos": "F",
+      "nhl_team": "COL",
+      "fantasy_team": "Insert Creative Name",
+      "status": null,
+      "rate_fpg": 3.12,
+      "availability": 1.0,
+      "proj_fpg": 3.12,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 90.75,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 36.75,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 209.75,
+        "gp": 77
+      },
+      "prev2": {
+        "fpts": 285.5,
+        "gp": 82
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 35.4
+    },
+    "Macklin Celebrini": {
+      "name": "Macklin Celebrini",
+      "pos": "F",
+      "nhl_team": "SJ",
+      "fantasy_team": "Insert Creative Name",
+      "status": null,
+      "rate_fpg": 4.57,
+      "availability": 1.0,
+      "proj_fpg": 4.57,
+      "vor_fpg": 1.28,
+      "season": {
+        "fpts": 154.75,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 70.25,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 409.5,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 262.75,
+        "gp": 70
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 51.3
+    },
+    "Jackson Blake": {
+      "name": "Jackson Blake",
+      "pos": "F",
+      "nhl_team": "CAR",
+      "fantasy_team": "Insert Creative Name",
+      "status": null,
+      "rate_fpg": 2.87,
+      "availability": 1.0,
+      "proj_fpg": 2.87,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 101.5,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 38.0,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 200.75,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 149.25,
+        "gp": 80
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 28.2
+    },
+    "Lane Hutson": {
+      "name": "Lane Hutson",
+      "pos": "D",
+      "nhl_team": "MTL",
+      "fantasy_team": "Insert Creative Name",
+      "status": null,
+      "rate_fpg": 3.3,
+      "availability": 1.0,
+      "proj_fpg": 3.3,
+      "vor_fpg": 0.84,
+      "season": {
+        "fpts": 105.0,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 44.75,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 287.75,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 245.75,
+        "gp": 82
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 32.2
+    },
+    "Jake Sanderson": {
+      "name": "Jake Sanderson",
+      "pos": "D",
+      "nhl_team": "OTT",
+      "fantasy_team": "Insert Creative Name",
+      "status": null,
+      "rate_fpg": 3.32,
+      "availability": 1.0,
+      "proj_fpg": 3.32,
+      "vor_fpg": 0.86,
+      "season": {
+        "fpts": 70.5,
+        "gp": 24
+      },
+      "last30": {
+        "fpts": 35.75,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 245.0,
+        "gp": 67
+      },
+      "prev2": {
+        "fpts": 288.25,
+        "gp": 80
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 29.5
+    },
+    "Logan Mailloux": {
+      "name": "Logan Mailloux",
+      "pos": "D",
+      "nhl_team": "STL",
+      "fantasy_team": "Insert Creative Name",
+      "status": null,
+      "rate_fpg": 2.34,
+      "availability": 1.0,
+      "proj_fpg": 2.34,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 39.0,
+        "gp": 13
+      },
+      "last30": {
+        "fpts": 39.0,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 104.0,
+        "gp": 67
+      },
+      "prev2": {
+        "fpts": 18.75,
+        "gp": 7
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 26.9
+    },
+    "Sam Malinski": {
+      "name": "Sam Malinski",
+      "pos": "D",
+      "nhl_team": "COL",
+      "fantasy_team": "Insert Creative Name",
+      "status": null,
+      "rate_fpg": 2.41,
+      "availability": 1.0,
+      "proj_fpg": 2.41,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 71.75,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 35.0,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 189.0,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 132.0,
+        "gp": 76
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 27.3
+    },
+    "Zach Benson": {
+      "name": "Zach Benson",
+      "pos": "F",
+      "nhl_team": "BUF",
+      "fantasy_team": "Insert Creative Name",
+      "status": null,
+      "rate_fpg": 2.88,
+      "availability": 1.0,
+      "proj_fpg": 2.88,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 100.5,
+        "gp": 28
+      },
+      "last30": {
+        "fpts": 45.75,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 157.0,
+        "gp": 65
+      },
+      "prev2": {
+        "fpts": 122.75,
+        "gp": 75
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 29.4
+    },
+    "Jake Guentzel": {
+      "name": "Jake Guentzel",
+      "pos": "F",
+      "nhl_team": "TB",
+      "fantasy_team": "Insert Creative Name",
+      "status": null,
+      "rate_fpg": 3.96,
+      "availability": 1.0,
+      "proj_fpg": 3.96,
+      "vor_fpg": 0.67,
+      "season": {
+        "fpts": 119.75,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 50.75,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 324.75,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 315.25,
+        "gp": 80
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 39.7
+    },
+    "Tage Thompson": {
+      "name": "Tage Thompson",
+      "pos": "F",
+      "nhl_team": "BUF",
+      "fantasy_team": "Insert Creative Name",
+      "status": null,
+      "rate_fpg": 4.03,
+      "availability": 1.0,
+      "proj_fpg": 4.03,
+      "vor_fpg": 0.74,
+      "season": {
+        "fpts": 128.25,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 51.5,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 333.75,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 296.0,
+        "gp": 76
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 41.1
+    },
+    "Connor Bedard": {
+      "name": "Connor Bedard",
+      "pos": "F",
+      "nhl_team": "CHI",
+      "fantasy_team": "Insert Creative Name",
+      "status": "IR",
+      "rate_fpg": 3.78,
+      "availability": 0.5,
+      "proj_fpg": 1.89,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 64.5,
+        "gp": 15
+      },
+      "last30": {
+        "fpts": 13.5,
+        "gp": 3
+      },
+      "prev1": {
+        "fpts": 274.25,
+        "gp": 69
+      },
+      "prev2": {
+        "fpts": 258.5,
+        "gp": 82
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 37.8
+    },
+    "Nick Schmaltz": {
+      "name": "Nick Schmaltz",
+      "pos": "F",
+      "nhl_team": "UTA",
+      "fantasy_team": "Insert Creative Name",
+      "status": "IR",
+      "rate_fpg": 3.54,
+      "availability": 0.5,
+      "proj_fpg": 1.77,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 79.5,
+        "gp": 19
+      },
+      "last30": {
+        "fpts": 0.0,
+        "gp": 1
+      },
+      "prev1": {
+        "fpts": 288.25,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 237.0,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 32.4
+    },
+    "Bowen Byram": {
+      "name": "Bowen Byram",
+      "pos": "D",
+      "nhl_team": "CHI",
+      "fantasy_team": "Insert Creative Name",
+      "status": "IR",
+      "rate_fpg": 2.42,
+      "availability": 0.5,
+      "proj_fpg": 1.21,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 8.75,
+        "gp": 6
+      },
+      "last30": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "prev1": {
+        "fpts": 188.75,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 186.25,
+        "gp": 82
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 24.2
+    },
+    "Jacob Fowler": {
+      "name": "Jacob Fowler",
+      "pos": "G",
+      "nhl_team": "MTL",
+      "fantasy_team": "Insert Creative Name",
+      "status": null,
+      "rate_fpg": 5.8,
+      "availability": 0.6159420289855072,
+      "proj_fpg": 3.57,
+      "vor_fpg": 1.19,
+      "season": {
+        "fpts": 121.6,
+        "gp": 19
+      },
+      "last30": {
+        "fpts": 40.7,
+        "gp": 9
+      },
+      "prev1": {
+        "fpts": 96.1,
+        "gp": 17
+      },
+      "prev2": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 34.8
+    },
+    "Filip Gustavsson": {
+      "name": "Filip Gustavsson",
+      "pos": "G",
+      "nhl_team": "MIN",
+      "fantasy_team": "Insert Creative Name",
+      "status": null,
+      "rate_fpg": 5.8,
+      "availability": 0.10638297872340426,
+      "proj_fpg": 0.62,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 14.1,
+        "gp": 3
+      },
+      "last30": {
+        "fpts": 14.1,
+        "gp": 3
+      },
+      "prev1": {
+        "fpts": 293.2,
+        "gp": 50
+      },
+      "prev2": {
+        "fpts": 376.1,
+        "gp": 58
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 6.1
+    },
+    "Ukko-Pekka Luukkonen": {
+      "name": "Ukko-Pekka Luukkonen",
+      "pos": "G",
+      "nhl_team": "BUF",
+      "fantasy_team": "Insert Creative Name",
+      "status": null,
+      "rate_fpg": 5.16,
+      "availability": 0.5895522388059702,
+      "proj_fpg": 3.04,
+      "vor_fpg": 0.66,
+      "season": {
+        "fpts": 84.3,
+        "gp": 18
+      },
+      "last30": {
+        "fpts": 36.7,
+        "gp": 7
+      },
+      "prev1": {
+        "fpts": 206.5,
+        "gp": 35
+      },
+      "prev2": {
+        "fpts": 257.3,
+        "gp": 55
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 31.0
+    },
+    "Logan Stankoven": {
+      "name": "Logan Stankoven",
+      "pos": "F",
+      "nhl_team": "CAR",
+      "fantasy_team": "Forehead Fighters",
+      "status": null,
+      "rate_fpg": 2.83,
+      "availability": 1.0,
+      "proj_fpg": 2.83,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 98.0,
+        "gp": 28
+      },
+      "last30": {
+        "fpts": 25.0,
+        "gp": 9
+      },
+      "prev1": {
+        "fpts": 182.0,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 174.5,
+        "gp": 78
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 27.8
+    },
+    "Kyle Connor": {
+      "name": "Kyle Connor",
+      "pos": "F",
+      "nhl_team": "WPG",
+      "fantasy_team": "Forehead Fighters",
+      "status": null,
+      "rate_fpg": 4.24,
+      "availability": 1.0,
+      "proj_fpg": 4.24,
+      "vor_fpg": 0.95,
+      "season": {
+        "fpts": 152.5,
+        "gp": 32
+      },
+      "last30": {
+        "fpts": 71.25,
+        "gp": 15
+      },
+      "prev1": {
+        "fpts": 329.5,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 356.5,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 39.2
+    },
+    "Tim Stützle": {
+      "name": "Tim Stützle",
+      "pos": "F",
+      "nhl_team": "OTT",
+      "fantasy_team": "Forehead Fighters",
+      "status": null,
+      "rate_fpg": 4.03,
+      "availability": 1.0,
+      "proj_fpg": 4.03,
+      "vor_fpg": 0.74,
+      "season": {
+        "fpts": 142.0,
+        "gp": 32
+      },
+      "last30": {
+        "fpts": 55.75,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 327.5,
+        "gp": 80
+      },
+      "prev2": {
+        "fpts": 297.5,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 35.8
+    },
+    "Mathew Barzal": {
+      "name": "Mathew Barzal",
+      "pos": "F",
+      "nhl_team": "NYI",
+      "fantasy_team": "Forehead Fighters",
+      "status": null,
+      "rate_fpg": 3.13,
+      "availability": 1.0,
+      "proj_fpg": 3.13,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 30.0,
+        "gp": 12
+      },
+      "last30": {
+        "fpts": 30.0,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 254.25,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 86.5,
+        "gp": 30
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 31.2
+    },
+    "Mika Zibanejad": {
+      "name": "Mika Zibanejad",
+      "pos": "F",
+      "nhl_team": "NYR",
+      "fantasy_team": "Forehead Fighters",
+      "status": "IR-NR",
+      "rate_fpg": 3.65,
+      "availability": 0.8,
+      "proj_fpg": 2.92,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 107.0,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 47.25,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 326.0,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 242.75,
+        "gp": 82
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 35.4
+    },
+    "Seth Jarvis": {
+      "name": "Seth Jarvis",
+      "pos": "F",
+      "nhl_team": "CAR",
+      "fantasy_team": "Forehead Fighters",
+      "status": null,
+      "rate_fpg": 3.71,
+      "availability": 1.0,
+      "proj_fpg": 3.71,
+      "vor_fpg": 0.42,
+      "season": {
+        "fpts": 56.25,
+        "gp": 18
+      },
+      "last30": {
+        "fpts": 28.25,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 280.25,
+        "gp": 71
+      },
+      "prev2": {
+        "fpts": 291.75,
+        "gp": 73
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 36.4
+    },
+    "Filip Hronek": {
+      "name": "Filip Hronek",
+      "pos": "D",
+      "nhl_team": "VAN",
+      "fantasy_team": "Forehead Fighters",
+      "status": null,
+      "rate_fpg": 3.01,
+      "availability": 1.0,
+      "proj_fpg": 3.01,
+      "vor_fpg": 0.54,
+      "season": {
+        "fpts": 107.75,
+        "gp": 33
+      },
+      "last30": {
+        "fpts": 46.5,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 238.5,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 155.0,
+        "gp": 61
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 27.5
+    },
+    "Thomas Harley": {
+      "name": "Thomas Harley",
+      "pos": "D",
+      "nhl_team": "DAL",
+      "fantasy_team": "Forehead Fighters",
+      "status": null,
+      "rate_fpg": 2.96,
+      "availability": 1.0,
+      "proj_fpg": 2.96,
+      "vor_fpg": 0.5,
+      "season": {
+        "fpts": 90.5,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 30.25,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 196.0,
+        "gp": 70
+      },
+      "prev2": {
+        "fpts": 231.5,
+        "gp": 78
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 26.1
+    },
+    "Brandt Clarke": {
+      "name": "Brandt Clarke",
+      "pos": "D",
+      "nhl_team": "LA",
+      "fantasy_team": "Forehead Fighters",
+      "status": null,
+      "rate_fpg": 2.89,
+      "availability": 1.0,
+      "proj_fpg": 2.89,
+      "vor_fpg": 0.42,
+      "season": {
+        "fpts": 86.75,
+        "gp": 27
+      },
+      "last30": {
+        "fpts": 33.75,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 236.25,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 175.5,
+        "gp": 78
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 29.6
+    },
+    "Josh Morrissey": {
+      "name": "Josh Morrissey",
+      "pos": "D",
+      "nhl_team": "WPG",
+      "fantasy_team": "Forehead Fighters",
+      "status": null,
+      "rate_fpg": 3.13,
+      "availability": 1.0,
+      "proj_fpg": 3.13,
+      "vor_fpg": 0.67,
+      "season": {
+        "fpts": 52.5,
+        "gp": 17
+      },
+      "last30": {
+        "fpts": 39.75,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 238.5,
+        "gp": 77
+      },
+      "prev2": {
+        "fpts": 263.25,
+        "gp": 80
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 28.9
+    },
+    "Timo Meier": {
+      "name": "Timo Meier",
+      "pos": "F",
+      "nhl_team": "NJ",
+      "fantasy_team": "Forehead Fighters",
+      "status": null,
+      "rate_fpg": 3.45,
+      "availability": 1.0,
+      "proj_fpg": 3.45,
+      "vor_fpg": 0.16,
+      "season": {
+        "fpts": 107.5,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 66.75,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 249.0,
+        "gp": 77
+      },
+      "prev2": {
+        "fpts": 272.0,
+        "gp": 80
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 29.8
+    },
+    "Jason Robertson": {
+      "name": "Jason Robertson",
+      "pos": "F",
+      "nhl_team": "DAL",
+      "fantasy_team": "Forehead Fighters",
+      "status": null,
+      "rate_fpg": 4.26,
+      "availability": 1.0,
+      "proj_fpg": 4.26,
+      "vor_fpg": 0.97,
+      "season": {
+        "fpts": 133.5,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 60.25,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 372.0,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 302.25,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 37.5
+    },
+    "Easton Cowan": {
+      "name": "Easton Cowan",
+      "pos": "F",
+      "nhl_team": "TOR",
+      "fantasy_team": "Forehead Fighters",
+      "status": null,
+      "rate_fpg": 2.65,
+      "availability": 1.0,
+      "proj_fpg": 2.65,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 85.25,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 30.25,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 130.5,
+        "gp": 66
+      },
+      "prev2": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 28.3
+    },
+    "Auston Matthews": {
+      "name": "Auston Matthews",
+      "pos": "F",
+      "nhl_team": "TOR",
+      "fantasy_team": "Forehead Fighters",
+      "status": null,
+      "rate_fpg": 4.33,
+      "availability": 1.0,
+      "proj_fpg": 4.33,
+      "vor_fpg": 1.04,
+      "season": {
+        "fpts": 144.0,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 47.0,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 250.75,
+        "gp": 60
+      },
+      "prev2": {
+        "fpts": 332.5,
+        "gp": 67
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 46.3
+    },
+    "Jeremy Swayman": {
+      "name": "Jeremy Swayman",
+      "pos": "G",
+      "nhl_team": "BOS",
+      "fantasy_team": "Forehead Fighters",
+      "status": null,
+      "rate_fpg": 5.5,
+      "availability": 0.7560975609756098,
+      "proj_fpg": 4.16,
+      "vor_fpg": 1.78,
+      "season": {
+        "fpts": 114.4,
+        "gp": 21
+      },
+      "last30": {
+        "fpts": 38.8,
+        "gp": 9
+      },
+      "prev1": {
+        "fpts": 331.5,
+        "gp": 55
+      },
+      "prev2": {
+        "fpts": 287.8,
+        "gp": 58
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 37.8
+    },
+    "Dylan Garand": {
+      "name": "Dylan Garand",
+      "pos": "G",
+      "nhl_team": "NYR",
+      "fantasy_team": "Forehead Fighters",
+      "status": null,
+      "rate_fpg": 4.99,
+      "availability": 0.6212121212121212,
+      "proj_fpg": 3.1,
+      "vor_fpg": 0.72,
+      "season": {
+        "fpts": 86.4,
+        "gp": 19
+      },
+      "last30": {
+        "fpts": 22.4,
+        "gp": 6
+      },
+      "prev1": {
+        "fpts": 26.3,
+        "gp": 3
+      },
+      "prev2": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 30.1
+    },
+    "Artturi Lehkonen": {
+      "name": "Artturi Lehkonen",
+      "pos": "F",
+      "nhl_team": "COL",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.31,
+      "availability": 1.0,
+      "proj_fpg": 3.31,
+      "vor_fpg": 0.02,
+      "season": {
+        "fpts": 122.75,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 52.5,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 184.5,
+        "gp": 70
+      },
+      "prev2": {
+        "fpts": 189.25,
+        "gp": 69
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 37.6
+    },
+    "Morgan Geekie": {
+      "name": "Morgan Geekie",
+      "pos": "F",
+      "nhl_team": "BOS",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.46,
+      "availability": 1.0,
+      "proj_fpg": 3.46,
+      "vor_fpg": 0.17,
+      "season": {
+        "fpts": 95.25,
+        "gp": 28
+      },
+      "last30": {
+        "fpts": 46.75,
+        "gp": 11
+      },
+      "prev1": {
+        "fpts": 285.75,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 235.0,
+        "gp": 77
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 31.4
+    },
+    "Mitch Marner": {
+      "name": "Mitch Marner",
+      "pos": "F",
+      "nhl_team": "VGK",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.72,
+      "availability": 1.0,
+      "proj_fpg": 3.72,
+      "vor_fpg": 0.43,
+      "season": {
+        "fpts": 114.75,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 54.5,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 270.75,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 332.5,
+        "gp": 81
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 34.9
+    },
+    "Brad Marchand": {
+      "name": "Brad Marchand",
+      "pos": "F",
+      "nhl_team": "FLA",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.5,
+      "availability": 1.0,
+      "proj_fpg": 3.5,
+      "vor_fpg": 0.21,
+      "season": {
+        "fpts": 22.5,
+        "gp": 8
+      },
+      "last30": {
+        "fpts": 17.75,
+        "gp": 6
+      },
+      "prev1": {
+        "fpts": 201.0,
+        "gp": 52
+      },
+      "prev2": {
+        "fpts": 223.25,
+        "gp": 71
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 37.9
+    },
+    "Jack Quinn": {
+      "name": "Jack Quinn",
+      "pos": "F",
+      "nhl_team": "BUF",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.04,
+      "availability": 1.0,
+      "proj_fpg": 3.04,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 116.0,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 53.5,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 204.75,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 154.5,
+        "gp": 74
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 31.0
+    },
+    "Andrei Svechnikov": {
+      "name": "Andrei Svechnikov",
+      "pos": "F",
+      "nhl_team": "CAR",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.63,
+      "availability": 1.0,
+      "proj_fpg": 3.63,
+      "vor_fpg": 0.34,
+      "season": {
+        "fpts": 105.25,
+        "gp": 27
+      },
+      "last30": {
+        "fpts": 29.0,
+        "gp": 8
+      },
+      "prev1": {
+        "fpts": 288.75,
+        "gp": 79
+      },
+      "prev2": {
+        "fpts": 224.0,
+        "gp": 72
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 35.6
+    },
+    "Brandon Montour": {
+      "name": "Brandon Montour",
+      "pos": "D",
+      "nhl_team": "SEA",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.19,
+      "availability": 1.0,
+      "proj_fpg": 3.19,
+      "vor_fpg": 0.73,
+      "season": {
+        "fpts": 101.25,
+        "gp": 27
+      },
+      "last30": {
+        "fpts": 49.5,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 182.75,
+        "gp": 64
+      },
+      "prev2": {
+        "fpts": 238.75,
+        "gp": 81
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 32.0
+    },
+    "Shayne Gostisbehere": {
+      "name": "Shayne Gostisbehere",
+      "pos": "D",
+      "nhl_team": "CAR",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.09,
+      "availability": 1.0,
+      "proj_fpg": 3.09,
+      "vor_fpg": 0.63,
+      "season": {
+        "fpts": 85.25,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 32.5,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 193.25,
+        "gp": 55
+      },
+      "prev2": {
+        "fpts": 186.25,
+        "gp": 70
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 30.4
+    },
+    "Alexander Nikishin": {
+      "name": "Alexander Nikishin",
+      "pos": "D",
+      "nhl_team": "CAR",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 2.69,
+      "availability": 1.0,
+      "proj_fpg": 2.69,
+      "vor_fpg": 0.22,
+      "season": {
+        "fpts": 29.5,
+        "gp": 10
+      },
+      "last30": {
+        "fpts": 23.25,
+        "gp": 9
+      },
+      "prev1": {
+        "fpts": 197.0,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 26.4
+    },
+    "Quinn Hughes": {
+      "name": "Quinn Hughes",
+      "pos": "D",
+      "nhl_team": "MIN",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.82,
+      "availability": 1.0,
+      "proj_fpg": 3.82,
+      "vor_fpg": 1.35,
+      "season": {
+        "fpts": 116.75,
+        "gp": 26
+      },
+      "last30": {
+        "fpts": 29.5,
+        "gp": 7
+      },
+      "prev1": {
+        "fpts": 269.5,
+        "gp": 74
+      },
+      "prev2": {
+        "fpts": 270.75,
+        "gp": 68
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 37.5
+    },
+    "Nico Hischier": {
+      "name": "Nico Hischier",
+      "pos": "F",
+      "nhl_team": "NJ",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.67,
+      "availability": 1.0,
+      "proj_fpg": 3.67,
+      "vor_fpg": 0.38,
+      "season": {
+        "fpts": 118.25,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 64.75,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 279.25,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 285.75,
+        "gp": 75
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 31.6
+    },
+    "Wyatt Johnston": {
+      "name": "Wyatt Johnston",
+      "pos": "F",
+      "nhl_team": "DAL",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 3.96,
+      "availability": 1.0,
+      "proj_fpg": 3.96,
+      "vor_fpg": 0.67,
+      "season": {
+        "fpts": 111.0,
+        "gp": 27
+      },
+      "last30": {
+        "fpts": 51.75,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 346.5,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 286.25,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 34.9
+    },
+    "Mikko Rantanen": {
+      "name": "Mikko Rantanen",
+      "pos": "F",
+      "nhl_team": "DAL",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 4.04,
+      "availability": 1.0,
+      "proj_fpg": 4.04,
+      "vor_fpg": 0.75,
+      "season": {
+        "fpts": 126.75,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 57.25,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 258.25,
+        "gp": 64
+      },
+      "prev2": {
+        "fpts": 316.5,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 35.6
+    },
+    "Mikhail Sergachev": {
+      "name": "Mikhail Sergachev",
+      "pos": "D",
+      "nhl_team": "UTA",
+      "fantasy_team": "David's Dazzling Team",
+      "status": "IR",
+      "rate_fpg": 3.44,
+      "availability": 0.85,
+      "proj_fpg": 2.93,
+      "vor_fpg": 0.46,
+      "season": {
+        "fpts": 112.0,
+        "gp": 28
+      },
+      "last30": {
+        "fpts": 31.5,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 257.75,
+        "gp": 78
+      },
+      "prev2": {
+        "fpts": 255.75,
+        "gp": 77
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 31.6
+    },
+    "Juuse Saros": {
+      "name": "Juuse Saros",
+      "pos": "G",
+      "nhl_team": "NSH",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 5.5,
+      "availability": 0.7368421052631579,
+      "proj_fpg": 4.05,
+      "vor_fpg": 1.67,
+      "season": {
+        "fpts": 138.6,
+        "gp": 22
+      },
+      "last30": {
+        "fpts": 64.9,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 308.7,
+        "gp": 59
+      },
+      "prev2": {
+        "fpts": 281.5,
+        "gp": 58
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 37.5
+    },
+    "Devon Levi": {
+      "name": "Devon Levi",
+      "pos": "G",
+      "nhl_team": "EDM",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 5.6,
+      "availability": 0.5774647887323944,
+      "proj_fpg": 3.23,
+      "vor_fpg": 0.85,
+      "season": {
+        "fpts": 108.5,
+        "gp": 18
+      },
+      "last30": {
+        "fpts": 61.6,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "prev2": {
+        "fpts": 31.5,
+        "gp": 9
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 32.8
+    },
+    "Karel Vejmelka": {
+      "name": "Karel Vejmelka",
+      "pos": "G",
+      "nhl_team": "UTA",
+      "fantasy_team": "David's Dazzling Team",
+      "status": null,
+      "rate_fpg": 4.97,
+      "availability": 0.647887323943662,
+      "proj_fpg": 3.22,
+      "vor_fpg": 0.84,
+      "season": {
+        "fpts": 90.4,
+        "gp": 21
+      },
+      "last30": {
+        "fpts": 43.4,
+        "gp": 8
+      },
+      "prev1": {
+        "fpts": 330.1,
+        "gp": 64
+      },
+      "prev2": {
+        "fpts": 297.2,
+        "gp": 58
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 29.6
+    },
+    "Matt Boldy": {
+      "name": "Matt Boldy",
+      "pos": "F",
+      "nhl_team": "MIN",
+      "fantasy_team": "Zamboni Zombies",
+      "status": null,
+      "rate_fpg": 4.28,
+      "availability": 1.0,
+      "proj_fpg": 4.28,
+      "vor_fpg": 0.99,
+      "season": {
+        "fpts": 144.5,
+        "gp": 32
+      },
+      "last30": {
+        "fpts": 70.5,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 349.5,
+        "gp": 76
+      },
+      "prev2": {
+        "fpts": 306.75,
+        "gp": 82
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 42.1
+    },
+    "Brock Nelson": {
+      "name": "Brock Nelson",
+      "pos": "F",
+      "nhl_team": "COL",
+      "fantasy_team": "Zamboni Zombies",
+      "status": null,
+      "rate_fpg": 3.34,
+      "availability": 1.0,
+      "proj_fpg": 3.34,
+      "vor_fpg": 0.05,
+      "season": {
+        "fpts": 98.75,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 56.0,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 271.0,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 231.0,
+        "gp": 80
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 37.9
+    },
+    "Dylan Cozens": {
+      "name": "Dylan Cozens",
+      "pos": "F",
+      "nhl_team": "OTT",
+      "fantasy_team": "Zamboni Zombies",
+      "status": null,
+      "rate_fpg": 3.29,
+      "availability": 1.0,
+      "proj_fpg": 3.29,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 97.5,
+        "gp": 32
+      },
+      "last30": {
+        "fpts": 45.5,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 285.5,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 240.25,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 29.2
+    },
+    "Adam Fantilli": {
+      "name": "Adam Fantilli",
+      "pos": "F",
+      "nhl_team": "CBJ",
+      "fantasy_team": "Zamboni Zombies",
+      "status": null,
+      "rate_fpg": 3.17,
+      "availability": 1.0,
+      "proj_fpg": 3.17,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 80.0,
+        "gp": 28
+      },
+      "last30": {
+        "fpts": 36.5,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 265.75,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 250.5,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 28.0
+    },
+    "Rickard Rakell": {
+      "name": "Rickard Rakell",
+      "pos": "F",
+      "nhl_team": "PIT",
+      "fantasy_team": "Zamboni Zombies",
+      "status": null,
+      "rate_fpg": 3.48,
+      "availability": 1.0,
+      "proj_fpg": 3.48,
+      "vor_fpg": 0.19,
+      "season": {
+        "fpts": 87.5,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 39.5,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 215.75,
+        "gp": 60
+      },
+      "prev2": {
+        "fpts": 307.75,
+        "gp": 81
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 34.1
+    },
+    "Sam Bennett": {
+      "name": "Sam Bennett",
+      "pos": "F",
+      "nhl_team": "FLA",
+      "fantasy_team": "Zamboni Zombies",
+      "status": null,
+      "rate_fpg": 3.42,
+      "availability": 1.0,
+      "proj_fpg": 3.42,
+      "vor_fpg": 0.13,
+      "season": {
+        "fpts": 100.75,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 58.25,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 249.0,
+        "gp": 76
+      },
+      "prev2": {
+        "fpts": 257.0,
+        "gp": 76
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 37.0
+    },
+    "MacKenzie Weegar": {
+      "name": "MacKenzie Weegar",
+      "pos": "D",
+      "nhl_team": "UTA",
+      "fantasy_team": "Zamboni Zombies",
+      "status": null,
+      "rate_fpg": 3.15,
+      "availability": 1.0,
+      "proj_fpg": 3.15,
+      "vor_fpg": 0.68,
+      "season": {
+        "fpts": 97.5,
+        "gp": 32
+      },
+      "last30": {
+        "fpts": 37.5,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 231.75,
+        "gp": 79
+      },
+      "prev2": {
+        "fpts": 314.25,
+        "gp": 81
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 28.9
+    },
+    "Cale Makar": {
+      "name": "Cale Makar",
+      "pos": "D",
+      "nhl_team": "COL",
+      "fantasy_team": "Zamboni Zombies",
+      "status": null,
+      "rate_fpg": 4.09,
+      "availability": 1.0,
+      "proj_fpg": 4.09,
+      "vor_fpg": 1.62,
+      "season": {
+        "fpts": 109.0,
+        "gp": 26
+      },
+      "last30": {
+        "fpts": 36.0,
+        "gp": 9
+      },
+      "prev1": {
+        "fpts": 314.0,
+        "gp": 75
+      },
+      "prev2": {
+        "fpts": 382.75,
+        "gp": 80
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 46.4
+    },
+    "Owen Power": {
+      "name": "Owen Power",
+      "pos": "D",
+      "nhl_team": "BUF",
+      "fantasy_team": "Zamboni Zombies",
+      "status": null,
+      "rate_fpg": 2.31,
+      "availability": 1.0,
+      "proj_fpg": 2.31,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 70.75,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 25.0,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 153.75,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 186.25,
+        "gp": 79
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 23.5
+    },
+    "Lucas Raymond": {
+      "name": "Lucas Raymond",
+      "pos": "F",
+      "nhl_team": "DET",
+      "fantasy_team": "Zamboni Zombies",
+      "status": null,
+      "rate_fpg": 3.43,
+      "availability": 1.0,
+      "proj_fpg": 3.43,
+      "vor_fpg": 0.14,
+      "season": {
+        "fpts": 98.25,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 35.0,
+        "gp": 11
+      },
+      "prev1": {
+        "fpts": 265.0,
+        "gp": 80
+      },
+      "prev2": {
+        "fpts": 289.5,
+        "gp": 82
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 34.9
+    },
+    "Alex DeBrincat": {
+      "name": "Alex DeBrincat",
+      "pos": "F",
+      "nhl_team": "DET",
+      "fantasy_team": "Zamboni Zombies",
+      "status": null,
+      "rate_fpg": 3.6,
+      "availability": 1.0,
+      "proj_fpg": 3.6,
+      "vor_fpg": 0.31,
+      "season": {
+        "fpts": 90.0,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 21.5,
+        "gp": 11
+      },
+      "prev1": {
+        "fpts": 333.75,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 290.25,
+        "gp": 82
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 36.6
+    },
+    "William Nylander": {
+      "name": "William Nylander",
+      "pos": "F",
+      "nhl_team": "TOR",
+      "fantasy_team": "Zamboni Zombies",
+      "status": null,
+      "rate_fpg": 3.56,
+      "availability": 1.0,
+      "proj_fpg": 3.56,
+      "vor_fpg": 0.27,
+      "season": {
+        "fpts": 95.25,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 16.5,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 259.75,
+        "gp": 65
+      },
+      "prev2": {
+        "fpts": 318.25,
+        "gp": 82
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 38.1
+    },
+    "Scott Wedgewood": {
+      "name": "Scott Wedgewood",
+      "pos": "G",
+      "nhl_team": "COL",
+      "fantasy_team": "Zamboni Zombies",
+      "status": null,
+      "rate_fpg": 5.88,
+      "availability": 0.3409090909090909,
+      "proj_fpg": 2.0,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 57.0,
+        "gp": 10
+      },
+      "last30": {
+        "fpts": 40.9,
+        "gp": 5
+      },
+      "prev1": {
+        "fpts": 284.1,
+        "gp": 45
+      },
+      "prev2": {
+        "fpts": 132.5,
+        "gp": 24
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 22.7
+    },
+    "Dustin Wolf": {
+      "name": "Dustin Wolf",
+      "pos": "G",
+      "nhl_team": "CGY",
+      "fantasy_team": "Zamboni Zombies",
+      "status": null,
+      "rate_fpg": 4.98,
+      "availability": 0.5797101449275363,
+      "proj_fpg": 2.88,
+      "vor_fpg": 0.5,
+      "season": {
+        "fpts": 68.4,
+        "gp": 18
+      },
+      "last30": {
+        "fpts": 32.0,
+        "gp": 8
+      },
+      "prev1": {
+        "fpts": 285.0,
+        "gp": 57
+      },
+      "prev2": {
+        "fpts": 333.7,
+        "gp": 53
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 27.6
+    },
+    "Akira Schmid": {
+      "name": "Akira Schmid",
+      "pos": "G",
+      "nhl_team": "FLA",
+      "fantasy_team": "Zamboni Zombies",
+      "status": null,
+      "rate_fpg": 4.75,
+      "availability": 0.42105263157894735,
+      "proj_fpg": 2.0,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 57.6,
+        "gp": 13
+      },
+      "last30": {
+        "fpts": 15.7,
+        "gp": 4
+      },
+      "prev1": {
+        "fpts": 154.8,
+        "gp": 34
+      },
+      "prev2": {
+        "fpts": 24.5,
+        "gp": 5
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 21.7
+    },
+    "Ilya Sorokin": {
+      "name": "Ilya Sorokin",
+      "pos": "G",
+      "nhl_team": "NYI",
+      "fantasy_team": "Zamboni Zombies",
+      "status": null,
+      "rate_fpg": 6.0,
+      "availability": 0.7014925373134329,
+      "proj_fpg": 4.21,
+      "vor_fpg": 1.83,
+      "season": {
+        "fpts": 139.3,
+        "gp": 21
+      },
+      "last30": {
+        "fpts": 69.7,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 326.8,
+        "gp": 55
+      },
+      "prev2": {
+        "fpts": 351.1,
+        "gp": 61
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 41.9
+    },
+    "Jimmy Snuggerud": {
+      "name": "Jimmy Snuggerud",
+      "pos": "F",
+      "nhl_team": "STL",
+      "fantasy_team": "Jackson's Dogfish",
+      "status": null,
+      "rate_fpg": 3.35,
+      "availability": 1.0,
+      "proj_fpg": 3.35,
+      "vor_fpg": 0.06,
+      "season": {
+        "fpts": 95.25,
+        "gp": 27
+      },
+      "last30": {
+        "fpts": 43.0,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 212.0,
+        "gp": 70
+      },
+      "prev2": {
+        "fpts": 15.25,
+        "gp": 7
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 38.5
+    },
+    "Mark Scheifele": {
+      "name": "Mark Scheifele",
+      "pos": "F",
+      "nhl_team": "WPG",
+      "fantasy_team": "Jackson's Dogfish",
+      "status": null,
+      "rate_fpg": 3.98,
+      "availability": 1.0,
+      "proj_fpg": 3.98,
+      "vor_fpg": 0.69,
+      "season": {
+        "fpts": 125.25,
+        "gp": 32
+      },
+      "last30": {
+        "fpts": 70.5,
+        "gp": 15
+      },
+      "prev1": {
+        "fpts": 335.75,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 330.0,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 36.7
+    },
+    "Leon Draisaitl": {
+      "name": "Leon Draisaitl",
+      "pos": "F",
+      "nhl_team": "EDM",
+      "fantasy_team": "Jackson's Dogfish",
+      "status": null,
+      "rate_fpg": 5.17,
+      "availability": 1.0,
+      "proj_fpg": 5.17,
+      "vor_fpg": 1.88,
+      "season": {
+        "fpts": 198.0,
+        "gp": 32
+      },
+      "last30": {
+        "fpts": 81.5,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 324.0,
+        "gp": 65
+      },
+      "prev2": {
+        "fpts": 373.25,
+        "gp": 71
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 52.5
+    },
+    "Jack Hughes": {
+      "name": "Jack Hughes",
+      "pos": "F",
+      "nhl_team": "NJ",
+      "fantasy_team": "Jackson's Dogfish",
+      "status": null,
+      "rate_fpg": 4.42,
+      "availability": 1.0,
+      "proj_fpg": 4.42,
+      "vor_fpg": 1.13,
+      "season": {
+        "fpts": 151.25,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 67.75,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 274.0,
+        "gp": 61
+      },
+      "prev2": {
+        "fpts": 263.5,
+        "gp": 62
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 38.2
+    },
+    "Bo Horvat": {
+      "name": "Bo Horvat",
+      "pos": "F",
+      "nhl_team": "NYI",
+      "fantasy_team": "Jackson's Dogfish",
+      "status": null,
+      "rate_fpg": 3.52,
+      "availability": 1.0,
+      "proj_fpg": 3.52,
+      "vor_fpg": 0.23,
+      "season": {
+        "fpts": 106.25,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 37.5,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 250.25,
+        "gp": 68
+      },
+      "prev2": {
+        "fpts": 260.25,
+        "gp": 81
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 35.1
+    },
+    "Aleksander Barkov": {
+      "name": "Aleksander Barkov",
+      "pos": "F",
+      "nhl_team": "FLA",
+      "fantasy_team": "Jackson's Dogfish",
+      "status": null,
+      "rate_fpg": 3.4,
+      "availability": 1.0,
+      "proj_fpg": 3.4,
+      "vor_fpg": 0.11,
+      "season": {
+        "fpts": 12.75,
+        "gp": 8
+      },
+      "last30": {
+        "fpts": 11.0,
+        "gp": 6
+      },
+      "prev1": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "prev2": {
+        "fpts": 273.5,
+        "gp": 67
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 36.8
+    },
+    "Seth Jones": {
+      "name": "Seth Jones",
+      "pos": "D",
+      "nhl_team": "FLA",
+      "fantasy_team": "Jackson's Dogfish",
+      "status": null,
+      "rate_fpg": 3.28,
+      "availability": 1.0,
+      "proj_fpg": 3.28,
+      "vor_fpg": 0.82,
+      "season": {
+        "fpts": 115.5,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 42.0,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 145.75,
+        "gp": 52
+      },
+      "prev2": {
+        "fpts": 204.75,
+        "gp": 63
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 35.5
+    },
+    "Shea Theodore": {
+      "name": "Shea Theodore",
+      "pos": "D",
+      "nhl_team": "VGK",
+      "fantasy_team": "Jackson's Dogfish",
+      "status": null,
+      "rate_fpg": 2.56,
+      "availability": 1.0,
+      "proj_fpg": 2.56,
+      "vor_fpg": 0.09,
+      "season": {
+        "fpts": 65.0,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 31.25,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 169.5,
+        "gp": 70
+      },
+      "prev2": {
+        "fpts": 207.0,
+        "gp": 67
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 24.0
+    },
+    "Tyler Kleven": {
+      "name": "Tyler Kleven",
+      "pos": "D",
+      "nhl_team": "OTT",
+      "fantasy_team": "Jackson's Dogfish",
+      "status": null,
+      "rate_fpg": 2.18,
+      "availability": 1.0,
+      "proj_fpg": 2.18,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 70.0,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 24.25,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 142.0,
+        "gp": 70
+      },
+      "prev2": {
+        "fpts": 119.25,
+        "gp": 79
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 19.4
+    },
+    "Brayden McNabb": {
+      "name": "Brayden McNabb",
+      "pos": "D",
+      "nhl_team": "VGK",
+      "fantasy_team": "Jackson's Dogfish",
+      "status": null,
+      "rate_fpg": 2.52,
+      "availability": 1.0,
+      "proj_fpg": 2.52,
+      "vor_fpg": 0.05,
+      "season": {
+        "fpts": 75.0,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 36.75,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 148.25,
+        "gp": 63
+      },
+      "prev2": {
+        "fpts": 188.5,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 23.6
+    },
+    "Kirill Marchenko": {
+      "name": "Kirill Marchenko",
+      "pos": "F",
+      "nhl_team": "TOR",
+      "fantasy_team": "Jackson's Dogfish",
+      "status": null,
+      "rate_fpg": 3.5,
+      "availability": 1.0,
+      "proj_fpg": 3.5,
+      "vor_fpg": 0.21,
+      "season": {
+        "fpts": 63.5,
+        "gp": 19
+      },
+      "last30": {
+        "fpts": 7.25,
+        "gp": 5
+      },
+      "prev1": {
+        "fpts": 270.75,
+        "gp": 76
+      },
+      "prev2": {
+        "fpts": 275.0,
+        "gp": 79
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 37.4
+    },
+    "Dougie Hamilton": {
+      "name": "Dougie Hamilton",
+      "pos": "D",
+      "nhl_team": "NJ",
+      "fantasy_team": "Jackson's Dogfish",
+      "status": null,
+      "rate_fpg": 2.9,
+      "availability": 1.0,
+      "proj_fpg": 2.9,
+      "vor_fpg": 0.44,
+      "season": {
+        "fpts": 87.25,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 39.25,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 211.5,
+        "gp": 77
+      },
+      "prev2": {
+        "fpts": 208.0,
+        "gp": 64
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 25.1
+    },
+    "Dylan Guenther": {
+      "name": "Dylan Guenther",
+      "pos": "F",
+      "nhl_team": "UTA",
+      "fantasy_team": "Jackson's Dogfish",
+      "status": null,
+      "rate_fpg": 3.54,
+      "availability": 1.0,
+      "proj_fpg": 3.54,
+      "vor_fpg": 0.25,
+      "season": {
+        "fpts": 80.0,
+        "gp": 26
+      },
+      "last30": {
+        "fpts": 23.75,
+        "gp": 8
+      },
+      "prev1": {
+        "fpts": 296.5,
+        "gp": 79
+      },
+      "prev2": {
+        "fpts": 257.25,
+        "gp": 70
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 32.5
+    },
+    "Simon Edvinsson": {
+      "name": "Simon Edvinsson",
+      "pos": "D",
+      "nhl_team": "DET",
+      "fantasy_team": "Jackson's Dogfish",
+      "status": null,
+      "rate_fpg": 2.63,
+      "availability": 1.0,
+      "proj_fpg": 2.63,
+      "vor_fpg": 0.17,
+      "season": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "last30": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "prev1": {
+        "fpts": 181.0,
+        "gp": 72
+      },
+      "prev2": {
+        "fpts": 186.5,
+        "gp": 78
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 26.8
+    },
+    "Linus Ullmark": {
+      "name": "Linus Ullmark",
+      "pos": "G",
+      "nhl_team": "OTT",
+      "fantasy_team": "Jackson's Dogfish",
+      "status": null,
+      "rate_fpg": 5.72,
+      "availability": 0.5774647887323944,
+      "proj_fpg": 3.3,
+      "vor_fpg": 0.92,
+      "season": {
+        "fpts": 120.9,
+        "gp": 18
+      },
+      "last30": {
+        "fpts": 66.3,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 242.1,
+        "gp": 49
+      },
+      "prev2": {
+        "fpts": 271.1,
+        "gp": 44
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 29.3
+    },
+    "Connor Hellebuyck": {
+      "name": "Connor Hellebuyck",
+      "pos": "G",
+      "nhl_team": "NJ",
+      "fantasy_team": "Jackson's Dogfish",
+      "status": null,
+      "rate_fpg": 5.76,
+      "availability": 0.5144927536231884,
+      "proj_fpg": 2.97,
+      "vor_fpg": 0.58,
+      "season": {
+        "fpts": 96.7,
+        "gp": 15
+      },
+      "last30": {
+        "fpts": 74.1,
+        "gp": 11
+      },
+      "prev1": {
+        "fpts": 276.5,
+        "gp": 57
+      },
+      "prev2": {
+        "fpts": 442.7,
+        "gp": 63
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 25.6
+    },
+    "Matthew Tkachuk": {
+      "name": "Matthew Tkachuk",
+      "pos": "F",
+      "nhl_team": "FLA",
+      "fantasy_team": "Book hockey",
+      "status": null,
+      "rate_fpg": 4.02,
+      "availability": 1.0,
+      "proj_fpg": 4.02,
+      "vor_fpg": 0.73,
+      "season": {
+        "fpts": 127.0,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 48.25,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 122.75,
+        "gp": 31
+      },
+      "prev2": {
+        "fpts": 220.0,
+        "gp": 52
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 43.5
+    },
+    "Filip Forsberg": {
+      "name": "Filip Forsberg",
+      "pos": "F",
+      "nhl_team": "NSH",
+      "fantasy_team": "Book hockey",
+      "status": null,
+      "rate_fpg": 4.01,
+      "availability": 1.0,
+      "proj_fpg": 4.01,
+      "vor_fpg": 0.72,
+      "season": {
+        "fpts": 129.0,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 58.0,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 319.0,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 336.5,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 37.2
+    },
+    "Sidney Crosby": {
+      "name": "Sidney Crosby",
+      "pos": "F",
+      "nhl_team": "PIT",
+      "fantasy_team": "Book hockey",
+      "status": null,
+      "rate_fpg": 3.52,
+      "availability": 1.0,
+      "proj_fpg": 3.52,
+      "vor_fpg": 0.23,
+      "season": {
+        "fpts": 79.25,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 34.5,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 265.5,
+        "gp": 68
+      },
+      "prev2": {
+        "fpts": 332.5,
+        "gp": 80
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 34.5
+    },
+    "Leo Carlsson": {
+      "name": "Leo Carlsson",
+      "pos": "F",
+      "nhl_team": "ANA",
+      "fantasy_team": "Book hockey",
+      "status": null,
+      "rate_fpg": 3.33,
+      "availability": 1.0,
+      "proj_fpg": 3.33,
+      "vor_fpg": 0.04,
+      "season": {
+        "fpts": 96.25,
+        "gp": 26
+      },
+      "last30": {
+        "fpts": 15.75,
+        "gp": 9
+      },
+      "prev1": {
+        "fpts": 246.75,
+        "gp": 70
+      },
+      "prev2": {
+        "fpts": 173.5,
+        "gp": 76
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 33.9
+    },
+    "Robert Thomas": {
+      "name": "Robert Thomas",
+      "pos": "F",
+      "nhl_team": "STL",
+      "fantasy_team": "Book hockey",
+      "status": null,
+      "rate_fpg": 3.51,
+      "availability": 1.0,
+      "proj_fpg": 3.51,
+      "vor_fpg": 0.22,
+      "season": {
+        "fpts": 99.75,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 53.75,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 216.5,
+        "gp": 64
+      },
+      "prev2": {
+        "fpts": 262.0,
+        "gp": 70
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 40.3
+    },
+    "Carter Verhaeghe": {
+      "name": "Carter Verhaeghe",
+      "pos": "F",
+      "nhl_team": "FLA",
+      "fantasy_team": "Book hockey",
+      "status": null,
+      "rate_fpg": 3.09,
+      "availability": 1.0,
+      "proj_fpg": 3.09,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 94.5,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 33.75,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 220.25,
+        "gp": 77
+      },
+      "prev2": {
+        "fpts": 237.25,
+        "gp": 81
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 33.4
+    },
+    "Luke Hughes": {
+      "name": "Luke Hughes",
+      "pos": "D",
+      "nhl_team": "NJ",
+      "fantasy_team": "Book hockey",
+      "status": null,
+      "rate_fpg": 2.61,
+      "availability": 1.0,
+      "proj_fpg": 2.61,
+      "vor_fpg": 0.15,
+      "season": {
+        "fpts": 87.25,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 42.0,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 152.25,
+        "gp": 68
+      },
+      "prev2": {
+        "fpts": 168.5,
+        "gp": 71
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 22.6
+    },
+    "Zach Werenski": {
+      "name": "Zach Werenski",
+      "pos": "D",
+      "nhl_team": "CBJ",
+      "fantasy_team": "Book hockey",
+      "status": null,
+      "rate_fpg": 4.03,
+      "availability": 1.0,
+      "proj_fpg": 4.03,
+      "vor_fpg": 1.56,
+      "season": {
+        "fpts": 116.75,
+        "gp": 28
+      },
+      "last30": {
+        "fpts": 54.25,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 318.0,
+        "gp": 75
+      },
+      "prev2": {
+        "fpts": 353.25,
+        "gp": 81
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 35.6
+    },
+    "Evan Bouchard": {
+      "name": "Evan Bouchard",
+      "pos": "D",
+      "nhl_team": "EDM",
+      "fantasy_team": "Book hockey",
+      "status": null,
+      "rate_fpg": 4.14,
+      "availability": 1.0,
+      "proj_fpg": 4.14,
+      "vor_fpg": 1.68,
+      "season": {
+        "fpts": 163.0,
+        "gp": 32
+      },
+      "last30": {
+        "fpts": 59.5,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 348.5,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 284.0,
+        "gp": 82
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 42.1
+    },
+    "Tristan Luneau": {
+      "name": "Tristan Luneau",
+      "pos": "D",
+      "nhl_team": "ANA",
+      "fantasy_team": "Book hockey",
+      "status": null,
+      "rate_fpg": 2.73,
+      "availability": 1.0,
+      "proj_fpg": 2.73,
+      "vor_fpg": 0.27,
+      "season": {
+        "fpts": 80.0,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 35.0,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 4.25,
+        "gp": 1
+      },
+      "prev2": {
+        "fpts": 7.25,
+        "gp": 6
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 27.8
+    },
+    "Brayden Point": {
+      "name": "Brayden Point",
+      "pos": "F",
+      "nhl_team": "TB",
+      "fantasy_team": "Book hockey",
+      "status": null,
+      "rate_fpg": 3.11,
+      "availability": 1.0,
+      "proj_fpg": 3.11,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 67.75,
+        "gp": 26
+      },
+      "last30": {
+        "fpts": 15.25,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 172.25,
+        "gp": 63
+      },
+      "prev2": {
+        "fpts": 309.25,
+        "gp": 77
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 31.1
+    },
+    "Vincent Trocheck": {
+      "name": "Vincent Trocheck",
+      "pos": "F",
+      "nhl_team": "UTA",
+      "fantasy_team": "Book hockey",
+      "status": null,
+      "rate_fpg": 3.54,
+      "availability": 1.0,
+      "proj_fpg": 3.54,
+      "vor_fpg": 0.25,
+      "season": {
+        "fpts": 104.0,
+        "gp": 32
+      },
+      "last30": {
+        "fpts": 54.5,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 236.75,
+        "gp": 67
+      },
+      "prev2": {
+        "fpts": 312.0,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 32.5
+    },
+    "Joel Farabee": {
+      "name": "Joel Farabee",
+      "pos": "F",
+      "nhl_team": "CGY",
+      "fantasy_team": "Book hockey",
+      "status": null,
+      "rate_fpg": 2.73,
+      "availability": 1.0,
+      "proj_fpg": 2.73,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 104.5,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 39.75,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 181.75,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 149.75,
+        "gp": 81
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 26.1
+    },
+    "Jakob Chychrun": {
+      "name": "Jakob Chychrun",
+      "pos": "D",
+      "nhl_team": "WSH",
+      "fantasy_team": "Book hockey",
+      "status": "IR",
+      "rate_fpg": 3.36,
+      "availability": 0.5,
+      "proj_fpg": 1.68,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 81.25,
+        "gp": 24
+      },
+      "last30": {
+        "fpts": 25.75,
+        "gp": 9
+      },
+      "prev1": {
+        "fpts": 289.75,
+        "gp": 80
+      },
+      "prev2": {
+        "fpts": 230.0,
+        "gp": 74
+      },
+      "playoff_games": 12,
+      "playoff_pts_alone": 40.2
+    },
+    "Mattias Samuelsson": {
+      "name": "Mattias Samuelsson",
+      "pos": "D",
+      "nhl_team": "BUF",
+      "fantasy_team": "Book hockey",
+      "status": "IR",
+      "rate_fpg": 2.86,
+      "availability": 0.5,
+      "proj_fpg": 1.43,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 82.5,
+        "gp": 28
+      },
+      "last30": {
+        "fpts": 36.75,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 237.75,
+        "gp": 78
+      },
+      "prev2": {
+        "fpts": 118.75,
+        "gp": 62
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 29.2
+    },
+    "Elias Pettersson": {
+      "name": "Elias Pettersson",
+      "pos": "F",
+      "nhl_team": "VAN",
+      "fantasy_team": "Book hockey",
+      "status": "IR",
+      "rate_fpg": 3.45,
+      "availability": 0.5,
+      "proj_fpg": 1.72,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 92.75,
+        "gp": 24
+      },
+      "last30": {
+        "fpts": 17.5,
+        "gp": 5
+      },
+      "prev1": {
+        "fpts": 235.75,
+        "gp": 74
+      },
+      "prev2": {
+        "fpts": 201.25,
+        "gp": 64
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 31.5
+    },
+    "Jacob Markstrom": {
+      "name": "Jacob Markstrom",
+      "pos": "G",
+      "nhl_team": "FLA",
+      "fantasy_team": "Book hockey",
+      "status": null,
+      "rate_fpg": 5.05,
+      "availability": 0.5789473684210527,
+      "proj_fpg": 2.92,
+      "vor_fpg": 0.54,
+      "season": {
+        "fpts": 90.7,
+        "gp": 17
+      },
+      "last30": {
+        "fpts": 56.9,
+        "gp": 9
+      },
+      "prev1": {
+        "fpts": 194.9,
+        "gp": 44
+      },
+      "prev2": {
+        "fpts": 254.9,
+        "gp": 49
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 31.6
+    },
+    "Spencer Knight": {
+      "name": "Spencer Knight",
+      "pos": "G",
+      "nhl_team": "CHI",
+      "fantasy_team": "Book hockey",
+      "status": null,
+      "rate_fpg": 5.24,
+      "availability": 0.7737226277372263,
+      "proj_fpg": 4.05,
+      "vor_fpg": 1.67,
+      "season": {
+        "fpts": 119.4,
+        "gp": 24
+      },
+      "last30": {
+        "fpts": 61.2,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 295.4,
+        "gp": 55
+      },
+      "prev2": {
+        "fpts": 197.3,
+        "gp": 38
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 40.5
+    },
+    "Ilya Nabokov": {
+      "name": "Ilya Nabokov",
+      "pos": "G",
+      "nhl_team": "COL",
+      "fantasy_team": "Book hockey",
+      "status": null,
+      "rate_fpg": 5.6,
+      "availability": 0.03787878787878788,
+      "proj_fpg": 0.21,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 9.1,
+        "gp": 1
+      },
+      "last30": {
+        "fpts": 9.1,
+        "gp": 1
+      },
+      "prev1": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "prev2": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 2.4
+    },
+    "Joel Eriksson Ek": {
+      "name": "Joel Eriksson Ek",
+      "pos": "F",
+      "nhl_team": "MIN",
+      "fantasy_team": "Tony's Toe Tickling Team",
+      "status": null,
+      "rate_fpg": 3.51,
+      "availability": 1.0,
+      "proj_fpg": 3.51,
+      "vor_fpg": 0.22,
+      "season": {
+        "fpts": 119.75,
+        "gp": 32
+      },
+      "last30": {
+        "fpts": 50.25,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 226.0,
+        "gp": 70
+      },
+      "prev2": {
+        "fpts": 153.5,
+        "gp": 46
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 34.5
+    },
+    "David Pastrnak": {
+      "name": "David Pastrnak",
+      "pos": "F",
+      "nhl_team": "BOS",
+      "fantasy_team": "Tony's Toe Tickling Team",
+      "status": null,
+      "rate_fpg": 4.42,
+      "availability": 1.0,
+      "proj_fpg": 4.42,
+      "vor_fpg": 1.13,
+      "season": {
+        "fpts": 118.5,
+        "gp": 26
+      },
+      "last30": {
+        "fpts": 38.0,
+        "gp": 9
+      },
+      "prev1": {
+        "fpts": 355.25,
+        "gp": 77
+      },
+      "prev2": {
+        "fpts": 379.25,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 40.1
+    },
+    "T.J. Hughes": {
+      "name": "T.J. Hughes",
+      "pos": "F",
+      "nhl_team": "COL",
+      "fantasy_team": "Tony's Toe Tickling Team",
+      "status": null,
+      "rate_fpg": 3.07,
+      "availability": 1.0,
+      "proj_fpg": 3.07,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 78.75,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 42.25,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "prev2": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 34.8
+    },
+    "Cole Caufield": {
+      "name": "Cole Caufield",
+      "pos": "F",
+      "nhl_team": "MTL",
+      "fantasy_team": "Tony's Toe Tickling Team",
+      "status": null,
+      "rate_fpg": 3.54,
+      "availability": 1.0,
+      "proj_fpg": 3.54,
+      "vor_fpg": 0.25,
+      "season": {
+        "fpts": 88.0,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 21.75,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 340.5,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 286.5,
+        "gp": 82
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 34.5
+    },
+    "Victor Olofsson": {
+      "name": "Victor Olofsson",
+      "pos": "F",
+      "nhl_team": "VGK",
+      "fantasy_team": "Tony's Toe Tickling Team",
+      "status": null,
+      "rate_fpg": 2.59,
+      "availability": 1.0,
+      "proj_fpg": 2.59,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 62.75,
+        "gp": 18
+      },
+      "last30": {
+        "fpts": 41.25,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 133.25,
+        "gp": 78
+      },
+      "prev2": {
+        "fpts": 125.25,
+        "gp": 56
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 24.3
+    },
+    "Taylor Hall": {
+      "name": "Taylor Hall",
+      "pos": "F",
+      "nhl_team": "CAR",
+      "fantasy_team": "Tony's Toe Tickling Team",
+      "status": null,
+      "rate_fpg": 2.72,
+      "availability": 1.0,
+      "proj_fpg": 2.72,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 59.25,
+        "gp": 20
+      },
+      "last30": {
+        "fpts": 33.5,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 182.0,
+        "gp": 80
+      },
+      "prev2": {
+        "fpts": 178.25,
+        "gp": 77
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 26.7
+    },
+    "Stian Solberg": {
+      "name": "Stian Solberg",
+      "pos": "D",
+      "nhl_team": "ANA",
+      "fantasy_team": "Tony's Toe Tickling Team",
+      "status": null,
+      "rate_fpg": 3.57,
+      "availability": 1.0,
+      "proj_fpg": 3.57,
+      "vor_fpg": 1.1,
+      "season": {
+        "fpts": 39.75,
+        "gp": 9
+      },
+      "last30": {
+        "fpts": 39.75,
+        "gp": 9
+      },
+      "prev1": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "prev2": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 36.3
+    },
+    "Cole Hutson": {
+      "name": "Cole Hutson",
+      "pos": "D",
+      "nhl_team": "WSH",
+      "fantasy_team": "Tony's Toe Tickling Team",
+      "status": null,
+      "rate_fpg": 3.57,
+      "availability": 1.0,
+      "proj_fpg": 3.57,
+      "vor_fpg": 1.1,
+      "season": {
+        "fpts": 109.25,
+        "gp": 28
+      },
+      "last30": {
+        "fpts": 69.25,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 39.0,
+        "gp": 14
+      },
+      "prev2": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "playoff_games": 12,
+      "playoff_pts_alone": 42.7
+    },
+    "John Carlson": {
+      "name": "John Carlson",
+      "pos": "D",
+      "nhl_team": "TB",
+      "fantasy_team": "Tony's Toe Tickling Team",
+      "status": null,
+      "rate_fpg": 3.23,
+      "availability": 1.0,
+      "proj_fpg": 3.23,
+      "vor_fpg": 0.76,
+      "season": {
+        "fpts": 94.75,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 47.0,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 240.25,
+        "gp": 71
+      },
+      "prev2": {
+        "fpts": 234.0,
+        "gp": 79
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 32.3
+    },
+    "Sean Walker": {
+      "name": "Sean Walker",
+      "pos": "D",
+      "nhl_team": "CAR",
+      "fantasy_team": "Tony's Toe Tickling Team",
+      "status": null,
+      "rate_fpg": 2.71,
+      "availability": 1.0,
+      "proj_fpg": 2.71,
+      "vor_fpg": 0.25,
+      "season": {
+        "fpts": 92.5,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 29.25,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 216.5,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 140.75,
+        "gp": 82
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 26.6
+    },
+    "Connor Brown": {
+      "name": "Connor Brown",
+      "pos": "F",
+      "nhl_team": "NJ",
+      "fantasy_team": "Tony's Toe Tickling Team",
+      "status": null,
+      "rate_fpg": 2.77,
+      "availability": 1.0,
+      "proj_fpg": 2.77,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 83.25,
+        "gp": 23
+      },
+      "last30": {
+        "fpts": 61.25,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 168.25,
+        "gp": 75
+      },
+      "prev2": {
+        "fpts": 132.0,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 23.9
+    },
+    "Ryan Leonard": {
+      "name": "Ryan Leonard",
+      "pos": "F",
+      "nhl_team": "WSH",
+      "fantasy_team": "Tony's Toe Tickling Team",
+      "status": null,
+      "rate_fpg": 3.36,
+      "availability": 1.0,
+      "proj_fpg": 3.36,
+      "vor_fpg": 0.07,
+      "season": {
+        "fpts": 112.0,
+        "gp": 28
+      },
+      "last30": {
+        "fpts": 63.0,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 202.25,
+        "gp": 75
+      },
+      "prev2": {
+        "fpts": 13.75,
+        "gp": 9
+      },
+      "playoff_games": 12,
+      "playoff_pts_alone": 40.1
+    },
+    "Brock Boeser": {
+      "name": "Brock Boeser",
+      "pos": "F",
+      "nhl_team": "VAN",
+      "fantasy_team": "Tony's Toe Tickling Team",
+      "status": null,
+      "rate_fpg": 3.11,
+      "availability": 1.0,
+      "proj_fpg": 3.11,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 111.0,
+        "gp": 33
+      },
+      "last30": {
+        "fpts": 48.0,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 202.0,
+        "gp": 75
+      },
+      "prev2": {
+        "fpts": 213.25,
+        "gp": 75
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 28.4
+    },
+    "Clayton Keller": {
+      "name": "Clayton Keller",
+      "pos": "F",
+      "nhl_team": "UTA",
+      "fantasy_team": "Tony's Toe Tickling Team",
+      "status": null,
+      "rate_fpg": 3.62,
+      "availability": 1.0,
+      "proj_fpg": 3.62,
+      "vor_fpg": 0.33,
+      "season": {
+        "fpts": 112.75,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 32.0,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 294.25,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 308.25,
+        "gp": 81
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 33.2
+    },
+    "Jack Roslovic": {
+      "name": "Jack Roslovic",
+      "pos": "F",
+      "nhl_team": "TOR",
+      "fantasy_team": "Tony's Toe Tickling Team",
+      "status": null,
+      "rate_fpg": 2.7,
+      "availability": 1.0,
+      "proj_fpg": 2.7,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 86.25,
+        "gp": 28
+      },
+      "last30": {
+        "fpts": 23.25,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 160.75,
+        "gp": 69
+      },
+      "prev2": {
+        "fpts": 152.25,
+        "gp": 81
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 28.8
+    },
+    "Mark Stone": {
+      "name": "Mark Stone",
+      "pos": "F",
+      "nhl_team": "VGK",
+      "fantasy_team": "Tony's Toe Tickling Team",
+      "status": null,
+      "rate_fpg": 3.82,
+      "availability": 1.0,
+      "proj_fpg": 3.82,
+      "vor_fpg": 0.53,
+      "season": {
+        "fpts": 99.75,
+        "gp": 27
+      },
+      "last30": {
+        "fpts": 18.0,
+        "gp": 9
+      },
+      "prev1": {
+        "fpts": 260.75,
+        "gp": 60
+      },
+      "prev2": {
+        "fpts": 232.75,
+        "gp": 66
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 35.9
+    },
+    "Logan Thompson": {
+      "name": "Logan Thompson",
+      "pos": "G",
+      "nhl_team": "WSH",
+      "fantasy_team": "Tony's Toe Tickling Team",
+      "status": null,
+      "rate_fpg": 5.5,
+      "availability": 0.752,
+      "proj_fpg": 4.13,
+      "vor_fpg": 1.75,
+      "season": {
+        "fpts": 96.8,
+        "gp": 21
+      },
+      "last30": {
+        "fpts": 43.5,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 347.1,
+        "gp": 58
+      },
+      "prev2": {
+        "fpts": 277.1,
+        "gp": 43
+      },
+      "playoff_games": 12,
+      "playoff_pts_alone": 49.4
+    },
+    "Connor McDavid": {
+      "name": "Connor McDavid",
+      "pos": "F",
+      "nhl_team": "EDM",
+      "fantasy_team": "Matthews’ Hairline",
+      "status": null,
+      "rate_fpg": 5.43,
+      "availability": 1.0,
+      "proj_fpg": 5.43,
+      "vor_fpg": 2.13,
+      "season": {
+        "fpts": 212.0,
+        "gp": 32
+      },
+      "last30": {
+        "fpts": 73.0,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 464.0,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 315.5,
+        "gp": 67
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 55.1
+    },
+    "Tomas Hertl": {
+      "name": "Tomas Hertl",
+      "pos": "F",
+      "nhl_team": "VGK",
+      "fantasy_team": "Matthews’ Hairline",
+      "status": null,
+      "rate_fpg": 3.52,
+      "availability": 1.0,
+      "proj_fpg": 3.52,
+      "vor_fpg": 0.23,
+      "season": {
+        "fpts": 115.0,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 49.5,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 262.5,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 271.0,
+        "gp": 73
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 33.1
+    },
+    "Steven Stamkos": {
+      "name": "Steven Stamkos",
+      "pos": "F",
+      "nhl_team": "NSH",
+      "fantasy_team": "Matthews’ Hairline",
+      "status": null,
+      "rate_fpg": 3.58,
+      "availability": 1.0,
+      "proj_fpg": 3.58,
+      "vor_fpg": 0.29,
+      "season": {
+        "fpts": 121.75,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 47.25,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 290.75,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 236.5,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 33.2
+    },
+    "Will Cuylle": {
+      "name": "Will Cuylle",
+      "pos": "F",
+      "nhl_team": "NYR",
+      "fantasy_team": "Matthews’ Hairline",
+      "status": null,
+      "rate_fpg": 3.28,
+      "availability": 1.0,
+      "proj_fpg": 3.28,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 101.25,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 44.75,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 251.25,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 257.25,
+        "gp": 82
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 31.8
+    },
+    "Mikael Granlund": {
+      "name": "Mikael Granlund",
+      "pos": "F",
+      "nhl_team": "ANA",
+      "fantasy_team": "Matthews’ Hairline",
+      "status": null,
+      "rate_fpg": 3.5,
+      "availability": 1.0,
+      "proj_fpg": 3.5,
+      "vor_fpg": 0.21,
+      "season": {
+        "fpts": 122.75,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 66.5,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 169.75,
+        "gp": 58
+      },
+      "prev2": {
+        "fpts": 256.5,
+        "gp": 83
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 35.6
+    },
+    "Jack Eichel": {
+      "name": "Jack Eichel",
+      "pos": "F",
+      "nhl_team": "VGK",
+      "fantasy_team": "Matthews’ Hairline",
+      "status": null,
+      "rate_fpg": 4.27,
+      "availability": 1.0,
+      "proj_fpg": 4.27,
+      "vor_fpg": 0.98,
+      "season": {
+        "fpts": 139.25,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 61.25,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 322.25,
+        "gp": 74
+      },
+      "prev2": {
+        "fpts": 331.25,
+        "gp": 77
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 40.1
+    },
+    "Darren Raddysh": {
+      "name": "Darren Raddysh",
+      "pos": "D",
+      "nhl_team": "TOR",
+      "fantasy_team": "Matthews’ Hairline",
+      "status": null,
+      "rate_fpg": 3.24,
+      "availability": 1.0,
+      "proj_fpg": 3.24,
+      "vor_fpg": 0.77,
+      "season": {
+        "fpts": 96.25,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 48.5,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 287.25,
+        "gp": 73
+      },
+      "prev2": {
+        "fpts": 156.0,
+        "gp": 73
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 34.6
+    },
+    "Jacob Trouba": {
+      "name": "Jacob Trouba",
+      "pos": "D",
+      "nhl_team": "SJ",
+      "fantasy_team": "Matthews’ Hairline",
+      "status": null,
+      "rate_fpg": 2.75,
+      "availability": 1.0,
+      "proj_fpg": 2.75,
+      "vor_fpg": 0.28,
+      "season": {
+        "fpts": 72.75,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 15.75,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 233.75,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 201.75,
+        "gp": 77
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 30.9
+    },
+    "Kris Letang": {
+      "name": "Kris Letang",
+      "pos": "D",
+      "nhl_team": "PIT",
+      "fantasy_team": "Matthews’ Hairline",
+      "status": null,
+      "rate_fpg": 2.6,
+      "availability": 1.0,
+      "proj_fpg": 2.6,
+      "vor_fpg": 0.13,
+      "season": {
+        "fpts": 74.5,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 36.5,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 174.25,
+        "gp": 74
+      },
+      "prev2": {
+        "fpts": 200.0,
+        "gp": 74
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 25.5
+    },
+    "Matthew Schaefer": {
+      "name": "Matthew Schaefer",
+      "pos": "D",
+      "nhl_team": "NYI",
+      "fantasy_team": "Matthews’ Hairline",
+      "status": null,
+      "rate_fpg": 3.45,
+      "availability": 1.0,
+      "proj_fpg": 3.45,
+      "vor_fpg": 0.99,
+      "season": {
+        "fpts": 113.5,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 49.75,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 277.0,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 34.4
+    },
+    "Pavel Zacha": {
+      "name": "Pavel Zacha",
+      "pos": "F",
+      "nhl_team": "BOS",
+      "fantasy_team": "Matthews’ Hairline",
+      "status": null,
+      "rate_fpg": 2.94,
+      "availability": 1.0,
+      "proj_fpg": 2.94,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 74.5,
+        "gp": 27
+      },
+      "last30": {
+        "fpts": 29.25,
+        "gp": 11
+      },
+      "prev1": {
+        "fpts": 240.25,
+        "gp": 78
+      },
+      "prev2": {
+        "fpts": 181.75,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 26.6
+    },
+    "Alex Laferriere": {
+      "name": "Alex Laferriere",
+      "pos": "F",
+      "nhl_team": "LA",
+      "fantasy_team": "Matthews’ Hairline",
+      "status": null,
+      "rate_fpg": 3.43,
+      "availability": 1.0,
+      "proj_fpg": 3.43,
+      "vor_fpg": 0.14,
+      "season": {
+        "fpts": 109.5,
+        "gp": 27
+      },
+      "last30": {
+        "fpts": 54.75,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 259.0,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 208.75,
+        "gp": 77
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 35.2
+    },
+    "Justin Faulk": {
+      "name": "Justin Faulk",
+      "pos": "D",
+      "nhl_team": "DET",
+      "fantasy_team": "Matthews’ Hairline",
+      "status": null,
+      "rate_fpg": 2.62,
+      "availability": 1.0,
+      "proj_fpg": 2.62,
+      "vor_fpg": 0.16,
+      "season": {
+        "fpts": 65.0,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 19.5,
+        "gp": 11
+      },
+      "prev1": {
+        "fpts": 224.5,
+        "gp": 78
+      },
+      "prev2": {
+        "fpts": 180.5,
+        "gp": 78
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 26.6
+    },
+    "Viktor Arvidsson": {
+      "name": "Viktor Arvidsson",
+      "pos": "F",
+      "nhl_team": "DET",
+      "fantasy_team": "Matthews’ Hairline",
+      "status": null,
+      "rate_fpg": 2.93,
+      "availability": 1.0,
+      "proj_fpg": 2.93,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 85.0,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 23.0,
+        "gp": 11
+      },
+      "prev1": {
+        "fpts": 210.25,
+        "gp": 69
+      },
+      "prev2": {
+        "fpts": 131.0,
+        "gp": 67
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 29.8
+    },
+    "Jake DeBrusk": {
+      "name": "Jake DeBrusk",
+      "pos": "F",
+      "nhl_team": "VAN",
+      "fantasy_team": "Matthews’ Hairline",
+      "status": "DTD",
+      "rate_fpg": 2.91,
+      "availability": 0.9,
+      "proj_fpg": 2.62,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 79.5,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 35.5,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 217.25,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 233.25,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 26.6
+    },
+    "Yaroslav Askarov": {
+      "name": "Yaroslav Askarov",
+      "pos": "G",
+      "nhl_team": "SJ",
+      "fantasy_team": "Matthews’ Hairline",
+      "status": null,
+      "rate_fpg": 4.89,
+      "availability": 0.6712328767123288,
+      "proj_fpg": 3.28,
+      "vor_fpg": 0.9,
+      "season": {
+        "fpts": 105.5,
+        "gp": 22
+      },
+      "last30": {
+        "fpts": 53.4,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 220.2,
+        "gp": 47
+      },
+      "prev2": {
+        "fpts": 61.0,
+        "gp": 13
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 36.9
+    },
+    "Darcy Kuemper": {
+      "name": "Darcy Kuemper",
+      "pos": "G",
+      "nhl_team": "LA",
+      "fantasy_team": "Matthews’ Hairline",
+      "status": null,
+      "rate_fpg": 5.22,
+      "availability": 0.625,
+      "proj_fpg": 3.26,
+      "vor_fpg": 0.88,
+      "season": {
+        "fpts": 88.1,
+        "gp": 17
+      },
+      "last30": {
+        "fpts": 43.7,
+        "gp": 7
+      },
+      "prev1": {
+        "fpts": 229.0,
+        "gp": 50
+      },
+      "prev2": {
+        "fpts": 316.1,
+        "gp": 50
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 33.5
+    },
+    "Philipp Grubauer": {
+      "name": "Philipp Grubauer",
+      "pos": "G",
+      "nhl_team": "SEA",
+      "fantasy_team": "Matthews’ Hairline",
+      "status": "IR",
+      "rate_fpg": 4.84,
+      "availability": 0.2620967741935484,
+      "proj_fpg": 1.27,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 66.4,
+        "gp": 15
+      },
+      "last30": {
+        "fpts": 21.0,
+        "gp": 5
+      },
+      "prev1": {
+        "fpts": 171.1,
+        "gp": 32
+      },
+      "prev2": {
+        "fpts": 92.8,
+        "gp": 26
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 25.4
+    },
+    "Drake Batherson": {
+      "name": "Drake Batherson",
+      "pos": "F",
+      "nhl_team": "OTT",
+      "fantasy_team": "Squirtle Squad",
+      "status": null,
+      "rate_fpg": 3.4,
+      "availability": 1.0,
+      "proj_fpg": 3.4,
+      "vor_fpg": 0.11,
+      "season": {
+        "fpts": 99.75,
+        "gp": 32
+      },
+      "last30": {
+        "fpts": 30.5,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 282.25,
+        "gp": 79
+      },
+      "prev2": {
+        "fpts": 285.75,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 30.2
+    },
+    "Ryan O'Reilly": {
+      "name": "Ryan O'Reilly",
+      "pos": "F",
+      "nhl_team": "NSH",
+      "fantasy_team": "Squirtle Squad",
+      "status": null,
+      "rate_fpg": 3.35,
+      "availability": 1.0,
+      "proj_fpg": 3.35,
+      "vor_fpg": 0.06,
+      "season": {
+        "fpts": 107.25,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 38.25,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 270.25,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 220.25,
+        "gp": 79
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 31.0
+    },
+    "Kirill Kaprizov": {
+      "name": "Kirill Kaprizov",
+      "pos": "F",
+      "nhl_team": "MIN",
+      "fantasy_team": "Squirtle Squad",
+      "status": null,
+      "rate_fpg": 4.57,
+      "availability": 1.0,
+      "proj_fpg": 4.57,
+      "vor_fpg": 1.28,
+      "season": {
+        "fpts": 167.0,
+        "gp": 32
+      },
+      "last30": {
+        "fpts": 59.25,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 345.75,
+        "gp": 78
+      },
+      "prev2": {
+        "fpts": 197.25,
+        "gp": 41
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 44.9
+    },
+    "Shane Pinto": {
+      "name": "Shane Pinto",
+      "pos": "F",
+      "nhl_team": "OTT",
+      "fantasy_team": "Squirtle Squad",
+      "status": null,
+      "rate_fpg": 3.09,
+      "availability": 1.0,
+      "proj_fpg": 3.09,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 99.5,
+        "gp": 32
+      },
+      "last30": {
+        "fpts": 40.25,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 214.75,
+        "gp": 72
+      },
+      "prev2": {
+        "fpts": 185.0,
+        "gp": 70
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 27.4
+    },
+    "Nick Suzuki": {
+      "name": "Nick Suzuki",
+      "pos": "F",
+      "nhl_team": "MTL",
+      "fantasy_team": "Squirtle Squad",
+      "status": null,
+      "rate_fpg": 4.01,
+      "availability": 1.0,
+      "proj_fpg": 4.01,
+      "vor_fpg": 0.72,
+      "season": {
+        "fpts": 98.25,
+        "gp": 25
+      },
+      "last30": {
+        "fpts": 44.5,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 353.25,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 326.25,
+        "gp": 82
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 39.1
+    },
+    "Dylan Larkin": {
+      "name": "Dylan Larkin",
+      "pos": "F",
+      "nhl_team": "MTL",
+      "fantasy_team": "Squirtle Squad",
+      "status": null,
+      "rate_fpg": 3.39,
+      "availability": 1.0,
+      "proj_fpg": 3.39,
+      "vor_fpg": 0.1,
+      "season": {
+        "fpts": 41.0,
+        "gp": 17
+      },
+      "last30": {
+        "fpts": 13.25,
+        "gp": 7
+      },
+      "prev1": {
+        "fpts": 278.75,
+        "gp": 74
+      },
+      "prev2": {
+        "fpts": 277.5,
+        "gp": 82
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 33.1
+    },
+    "Thomas Chabot": {
+      "name": "Thomas Chabot",
+      "pos": "D",
+      "nhl_team": "OTT",
+      "fantasy_team": "Squirtle Squad",
+      "status": null,
+      "rate_fpg": 2.82,
+      "availability": 1.0,
+      "proj_fpg": 2.82,
+      "vor_fpg": 0.35,
+      "season": {
+        "fpts": 71.25,
+        "gp": 28
+      },
+      "last30": {
+        "fpts": 27.75,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 165.75,
+        "gp": 57
+      },
+      "prev2": {
+        "fpts": 235.75,
+        "gp": 80
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 25.0
+    },
+    "Erik Karlsson": {
+      "name": "Erik Karlsson",
+      "pos": "D",
+      "nhl_team": "PIT",
+      "fantasy_team": "Squirtle Squad",
+      "status": null,
+      "rate_fpg": 3.03,
+      "availability": 1.0,
+      "proj_fpg": 3.03,
+      "vor_fpg": 0.57,
+      "season": {
+        "fpts": 88.5,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 35.25,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 243.0,
+        "gp": 75
+      },
+      "prev2": {
+        "fpts": 228.0,
+        "gp": 82
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 29.8
+    },
+    "Vince Dunn": {
+      "name": "Vince Dunn",
+      "pos": "D",
+      "nhl_team": "SEA",
+      "fantasy_team": "Squirtle Squad",
+      "status": null,
+      "rate_fpg": 2.69,
+      "availability": 1.0,
+      "proj_fpg": 2.69,
+      "vor_fpg": 0.23,
+      "season": {
+        "fpts": 72.0,
+        "gp": 28
+      },
+      "last30": {
+        "fpts": 25.5,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 206.5,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 178.5,
+        "gp": 62
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 27.0
+    },
+    "Travis Sanheim": {
+      "name": "Travis Sanheim",
+      "pos": "D",
+      "nhl_team": "PHI",
+      "fantasy_team": "Squirtle Squad",
+      "status": null,
+      "rate_fpg": 2.58,
+      "availability": 1.0,
+      "proj_fpg": 2.58,
+      "vor_fpg": 0.11,
+      "season": {
+        "fpts": 76.75,
+        "gp": 32
+      },
+      "last30": {
+        "fpts": 29.75,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 202.75,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 211.75,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 22.5
+    },
+    "Miro Heiskanen": {
+      "name": "Miro Heiskanen",
+      "pos": "D",
+      "nhl_team": "DAL",
+      "fantasy_team": "Squirtle Squad",
+      "status": null,
+      "rate_fpg": 3.19,
+      "availability": 1.0,
+      "proj_fpg": 3.19,
+      "vor_fpg": 0.73,
+      "season": {
+        "fpts": 76.5,
+        "gp": 24
+      },
+      "last30": {
+        "fpts": 33.5,
+        "gp": 9
+      },
+      "prev1": {
+        "fpts": 261.75,
+        "gp": 77
+      },
+      "prev2": {
+        "fpts": 132.25,
+        "gp": 50
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 28.1
+    },
+    "Matvei Michkov": {
+      "name": "Matvei Michkov",
+      "pos": "F",
+      "nhl_team": "PHI",
+      "fantasy_team": "Squirtle Squad",
+      "status": null,
+      "rate_fpg": 2.83,
+      "availability": 1.0,
+      "proj_fpg": 2.83,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 85.75,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 31.75,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 190.0,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 234.75,
+        "gp": 80
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 24.7
+    },
+    "Adrian Kempe": {
+      "name": "Adrian Kempe",
+      "pos": "F",
+      "nhl_team": "LA",
+      "fantasy_team": "Squirtle Squad",
+      "status": null,
+      "rate_fpg": 3.55,
+      "availability": 1.0,
+      "proj_fpg": 3.55,
+      "vor_fpg": 0.26,
+      "season": {
+        "fpts": 82.0,
+        "gp": 26
+      },
+      "last30": {
+        "fpts": 27.75,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 303.75,
+        "gp": 81
+      },
+      "prev2": {
+        "fpts": 300.25,
+        "gp": 81
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 36.4
+    },
+    "Jesper Bratt": {
+      "name": "Jesper Bratt",
+      "pos": "F",
+      "nhl_team": "NJ",
+      "fantasy_team": "Squirtle Squad",
+      "status": "IR",
+      "rate_fpg": 3.28,
+      "availability": 0.5,
+      "proj_fpg": 1.64,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 81.25,
+        "gp": 28
+      },
+      "last30": {
+        "fpts": 26.5,
+        "gp": 11
+      },
+      "prev1": {
+        "fpts": 256.5,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 313.0,
+        "gp": 81
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 28.3
+    },
+    "Stuart Skinner": {
+      "name": "Stuart Skinner",
+      "pos": "G",
+      "nhl_team": "WPG",
+      "fantasy_team": "Squirtle Squad",
+      "status": null,
+      "rate_fpg": 4.82,
+      "availability": 0.6853146853146853,
+      "proj_fpg": 3.3,
+      "vor_fpg": 0.92,
+      "season": {
+        "fpts": 100.6,
+        "gp": 22
+      },
+      "last30": {
+        "fpts": 46.1,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 230.5,
+        "gp": 50
+      },
+      "prev2": {
+        "fpts": 261.1,
+        "gp": 51
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 30.5
+    },
+    "Jesper Wallstedt": {
+      "name": "Jesper Wallstedt",
+      "pos": "G",
+      "nhl_team": "MIN",
+      "fantasy_team": "Squirtle Squad",
+      "status": null,
+      "rate_fpg": 6.06,
+      "availability": 0.8085106382978723,
+      "proj_fpg": 4.9,
+      "vor_fpg": 2.51,
+      "season": {
+        "fpts": 161.3,
+        "gp": 26
+      },
+      "last30": {
+        "fpts": 59.6,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 231.9,
+        "gp": 35
+      },
+      "prev2": {
+        "fpts": 2.9,
+        "gp": 2
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 48.1
+    },
+    "Leevi Meriläinen": {
+      "name": "Leevi Meriläinen",
+      "pos": "G",
+      "nhl_team": "VAN",
+      "fantasy_team": "Squirtle Squad",
+      "status": null,
+      "rate_fpg": 4.21,
+      "availability": 0.6986301369863014,
+      "proj_fpg": 2.94,
+      "vor_fpg": 0.56,
+      "season": {
+        "fpts": 87.2,
+        "gp": 23
+      },
+      "last30": {
+        "fpts": 32.5,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 59.9,
+        "gp": 20
+      },
+      "prev2": {
+        "fpts": 81.9,
+        "gp": 12
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 26.9
+    },
+    "Roman Kantserov": {
+      "name": "Roman Kantserov",
+      "pos": "F",
+      "nhl_team": "CHI",
+      "fantasy_team": "Hash Slinging Slashers",
+      "status": null,
+      "rate_fpg": 3.29,
+      "availability": 1.0,
+      "proj_fpg": 3.29,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 93.5,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 47.5,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "prev2": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 32.9
+    },
+    "Cole Perfetti": {
+      "name": "Cole Perfetti",
+      "pos": "F",
+      "nhl_team": "WPG",
+      "fantasy_team": "Hash Slinging Slashers",
+      "status": null,
+      "rate_fpg": 2.9,
+      "availability": 1.0,
+      "proj_fpg": 2.9,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 108.75,
+        "gp": 32
+      },
+      "last30": {
+        "fpts": 52.0,
+        "gp": 15
+      },
+      "prev1": {
+        "fpts": 146.0,
+        "gp": 68
+      },
+      "prev2": {
+        "fpts": 205.0,
+        "gp": 82
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 26.7
+    },
+    "Will Smith": {
+      "name": "Will Smith",
+      "pos": "F",
+      "nhl_team": "SJ",
+      "fantasy_team": "Hash Slinging Slashers",
+      "status": null,
+      "rate_fpg": 2.83,
+      "availability": 1.0,
+      "proj_fpg": 2.83,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 85.0,
+        "gp": 33
+      },
+      "last30": {
+        "fpts": 29.75,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 208.5,
+        "gp": 69
+      },
+      "prev2": {
+        "fpts": 160.0,
+        "gp": 74
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 31.8
+    },
+    "Beckett Sennecke": {
+      "name": "Beckett Sennecke",
+      "pos": "F",
+      "nhl_team": "ANA",
+      "fantasy_team": "Hash Slinging Slashers",
+      "status": null,
+      "rate_fpg": 3.55,
+      "availability": 1.0,
+      "proj_fpg": 3.55,
+      "vor_fpg": 0.26,
+      "season": {
+        "fpts": 119.0,
+        "gp": 27
+      },
+      "last30": {
+        "fpts": 39.0,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 238.5,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 36.1
+    },
+    "Vasily Podkolzin": {
+      "name": "Vasily Podkolzin",
+      "pos": "F",
+      "nhl_team": "EDM",
+      "fantasy_team": "Hash Slinging Slashers",
+      "status": null,
+      "rate_fpg": 3.13,
+      "availability": 1.0,
+      "proj_fpg": 3.13,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 128.0,
+        "gp": 32
+      },
+      "last30": {
+        "fpts": 58.0,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 218.75,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 164.75,
+        "gp": 82
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 31.8
+    },
+    "Brady Tkachuk": {
+      "name": "Brady Tkachuk",
+      "pos": "F",
+      "nhl_team": "FLA",
+      "fantasy_team": "Hash Slinging Slashers",
+      "status": null,
+      "rate_fpg": 4.23,
+      "availability": 1.0,
+      "proj_fpg": 4.23,
+      "vor_fpg": 0.94,
+      "season": {
+        "fpts": 136.0,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 47.25,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 261.25,
+        "gp": 60
+      },
+      "prev2": {
+        "fpts": 307.5,
+        "gp": 72
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 45.8
+    },
+    "Roman Josi": {
+      "name": "Roman Josi",
+      "pos": "D",
+      "nhl_team": "NSH",
+      "fantasy_team": "Hash Slinging Slashers",
+      "status": null,
+      "rate_fpg": 3.66,
+      "availability": 1.0,
+      "proj_fpg": 3.66,
+      "vor_fpg": 1.19,
+      "season": {
+        "fpts": 126.0,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 48.75,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 240.25,
+        "gp": 68
+      },
+      "prev2": {
+        "fpts": 190.5,
+        "gp": 53
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 33.9
+    },
+    "Neal Pionk": {
+      "name": "Neal Pionk",
+      "pos": "D",
+      "nhl_team": "WPG",
+      "fantasy_team": "Hash Slinging Slashers",
+      "status": null,
+      "rate_fpg": 2.79,
+      "availability": 1.0,
+      "proj_fpg": 2.79,
+      "vor_fpg": 0.32,
+      "season": {
+        "fpts": 93.0,
+        "gp": 32
+      },
+      "last30": {
+        "fpts": 35.0,
+        "gp": 15
+      },
+      "prev1": {
+        "fpts": 118.5,
+        "gp": 51
+      },
+      "prev2": {
+        "fpts": 207.75,
+        "gp": 69
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 25.8
+    },
+    "Mattias Ekholm": {
+      "name": "Mattias Ekholm",
+      "pos": "D",
+      "nhl_team": "EDM",
+      "fantasy_team": "Hash Slinging Slashers",
+      "status": null,
+      "rate_fpg": 2.58,
+      "availability": 1.0,
+      "proj_fpg": 2.58,
+      "vor_fpg": 0.11,
+      "season": {
+        "fpts": 70.25,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 35.0,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 202.0,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 174.25,
+        "gp": 65
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 26.2
+    },
+    "Brock Faber": {
+      "name": "Brock Faber",
+      "pos": "D",
+      "nhl_team": "MIN",
+      "fantasy_team": "Hash Slinging Slashers",
+      "status": null,
+      "rate_fpg": 2.84,
+      "availability": 1.0,
+      "proj_fpg": 2.84,
+      "vor_fpg": 0.37,
+      "season": {
+        "fpts": 26.75,
+        "gp": 11
+      },
+      "last30": {
+        "fpts": 26.75,
+        "gp": 11
+      },
+      "prev1": {
+        "fpts": 252.0,
+        "gp": 80
+      },
+      "prev2": {
+        "fpts": 173.0,
+        "gp": 78
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 27.9
+    },
+    "Charlie McAvoy": {
+      "name": "Charlie McAvoy",
+      "pos": "D",
+      "nhl_team": "BOS",
+      "fantasy_team": "Hash Slinging Slashers",
+      "status": null,
+      "rate_fpg": 3.23,
+      "availability": 1.0,
+      "proj_fpg": 3.23,
+      "vor_fpg": 0.76,
+      "season": {
+        "fpts": 62.0,
+        "gp": 22
+      },
+      "last30": {
+        "fpts": 26.5,
+        "gp": 11
+      },
+      "prev1": {
+        "fpts": 258.0,
+        "gp": 69
+      },
+      "prev2": {
+        "fpts": 146.25,
+        "gp": 50
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 29.3
+    },
+    "Ivan Demidov": {
+      "name": "Ivan Demidov",
+      "pos": "F",
+      "nhl_team": "MTL",
+      "fantasy_team": "Hash Slinging Slashers",
+      "status": "DTD",
+      "rate_fpg": 2.84,
+      "availability": 0.9,
+      "proj_fpg": 2.56,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 10.25,
+        "gp": 5
+      },
+      "last30": {
+        "fpts": 3.5,
+        "gp": 3
+      },
+      "prev1": {
+        "fpts": 210.25,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 6.75,
+        "gp": 2
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 27.7
+    },
+    "Nathan MacKinnon": {
+      "name": "Nathan MacKinnon",
+      "pos": "F",
+      "nhl_team": "COL",
+      "fantasy_team": "Hash Slinging Slashers",
+      "status": "IR",
+      "rate_fpg": 4.99,
+      "availability": 0.5,
+      "proj_fpg": 2.5,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 99.0,
+        "gp": 20
+      },
+      "last30": {
+        "fpts": 1.25,
+        "gp": 2
+      },
+      "prev1": {
+        "fpts": 452.0,
+        "gp": 80
+      },
+      "prev2": {
+        "fpts": 408.5,
+        "gp": 79
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 56.6
+    },
+    "Zach Hyman": {
+      "name": "Zach Hyman",
+      "pos": "F",
+      "nhl_team": "EDM",
+      "fantasy_team": "Hash Slinging Slashers",
+      "status": "IR",
+      "rate_fpg": 3.16,
+      "availability": 0.5,
+      "proj_fpg": 1.58,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 27.75,
+        "gp": 14
+      },
+      "last30": {
+        "fpts": 17.0,
+        "gp": 7
+      },
+      "prev1": {
+        "fpts": 211.25,
+        "gp": 58
+      },
+      "prev2": {
+        "fpts": 206.75,
+        "gp": 73
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 32.1
+    },
+    "Nikolaj Ehlers": {
+      "name": "Nikolaj Ehlers",
+      "pos": "F",
+      "nhl_team": "CAR",
+      "fantasy_team": "Hash Slinging Slashers",
+      "status": "O",
+      "rate_fpg": 3.34,
+      "availability": 0.6,
+      "proj_fpg": 2.0,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 74.0,
+        "gp": 23
+      },
+      "last30": {
+        "fpts": 21.25,
+        "gp": 4
+      },
+      "prev1": {
+        "fpts": 259.5,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 236.0,
+        "gp": 69
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 32.8
+    },
+    "Nikke Kokko": {
+      "name": "Nikke Kokko",
+      "pos": "G",
+      "nhl_team": "SEA",
+      "fantasy_team": "Hash Slinging Slashers",
+      "status": null,
+      "rate_fpg": 5.4,
+      "availability": 0.08064516129032258,
+      "proj_fpg": 0.44,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 14.5,
+        "gp": 2
+      },
+      "last30": {
+        "fpts": 14.5,
+        "gp": 2
+      },
+      "prev1": {
+        "fpts": 12.9,
+        "gp": 3
+      },
+      "prev2": {
+        "fpts": -0.8,
+        "gp": 1
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 4.4
+    },
+    "Carter Hart": {
+      "name": "Carter Hart",
+      "pos": "G",
+      "nhl_team": "VGK",
+      "fantasy_team": "Hash Slinging Slashers",
+      "status": null,
+      "rate_fpg": 4.89,
+      "availability": 0.5474452554744526,
+      "proj_fpg": 2.68,
+      "vor_fpg": 0.3,
+      "season": {
+        "fpts": 79.3,
+        "gp": 17
+      },
+      "last30": {
+        "fpts": 29.5,
+        "gp": 7
+      },
+      "prev1": {
+        "fpts": 85.8,
+        "gp": 18
+      },
+      "prev2": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 25.2
+    },
+    "Jake Oettinger": {
+      "name": "Jake Oettinger",
+      "pos": "G",
+      "nhl_team": "DAL",
+      "fantasy_team": "Hash Slinging Slashers",
+      "status": null,
+      "rate_fpg": 5.72,
+      "availability": 0.796875,
+      "proj_fpg": 4.56,
+      "vor_fpg": 2.17,
+      "season": {
+        "fpts": 134.8,
+        "gp": 23
+      },
+      "last30": {
+        "fpts": 61.5,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 302.2,
+        "gp": 54
+      },
+      "prev2": {
+        "fpts": 352.2,
+        "gp": 58
+      },
+      "playoff_games": 9,
+      "playoff_pts_alone": 40.1
+    },
+    "Mackenzie Blackwood": {
+      "name": "Mackenzie Blackwood",
+      "pos": "G",
+      "nhl_team": "COL",
+      "fantasy_team": "Hash Slinging Slashers",
+      "status": "O",
+      "rate_fpg": 5.7,
+      "availability": 0.3909090909090909,
+      "proj_fpg": 2.23,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 121.2,
+        "gp": 20
+      },
+      "last30": {
+        "fpts": 42.8,
+        "gp": 6
+      },
+      "prev1": {
+        "fpts": 207.9,
+        "gp": 39
+      },
+      "prev2": {
+        "fpts": 333.6,
+        "gp": 56
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 42.1
+    },
+    "Artemi Panarin": {
+      "name": "Artemi Panarin",
+      "pos": "F",
+      "nhl_team": "LA",
+      "fantasy_team": "Colin's Sk8er Bois",
+      "status": null,
+      "rate_fpg": 3.77,
+      "availability": 1.0,
+      "proj_fpg": 3.77,
+      "vor_fpg": 0.48,
+      "season": {
+        "fpts": 95.75,
+        "gp": 23
+      },
+      "last30": {
+        "fpts": 32.0,
+        "gp": 8
+      },
+      "prev1": {
+        "fpts": 278.25,
+        "gp": 78
+      },
+      "prev2": {
+        "fpts": 302.75,
+        "gp": 80
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 38.6
+    },
+    "Brandon Hagel": {
+      "name": "Brandon Hagel",
+      "pos": "F",
+      "nhl_team": "TB",
+      "fantasy_team": "Colin's Sk8er Bois",
+      "status": "IR",
+      "rate_fpg": 4.05,
+      "availability": 0.5,
+      "proj_fpg": 2.02,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 98.25,
+        "gp": 22
+      },
+      "last30": {
+        "fpts": 30.0,
+        "gp": 6
+      },
+      "prev1": {
+        "fpts": 280.5,
+        "gp": 71
+      },
+      "prev2": {
+        "fpts": 334.25,
+        "gp": 82
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 40.5
+    },
+    "Alex Tuch": {
+      "name": "Alex Tuch",
+      "pos": "F",
+      "nhl_team": "WSH",
+      "fantasy_team": "Colin's Sk8er Bois",
+      "status": null,
+      "rate_fpg": 3.84,
+      "availability": 1.0,
+      "proj_fpg": 3.84,
+      "vor_fpg": 0.54,
+      "season": {
+        "fpts": 113.25,
+        "gp": 28
+      },
+      "last30": {
+        "fpts": 50.25,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 296.25,
+        "gp": 79
+      },
+      "prev2": {
+        "fpts": 317.75,
+        "gp": 82
+      },
+      "playoff_games": 12,
+      "playoff_pts_alone": 45.8
+    },
+    "Alexis Lafrenière": {
+      "name": "Alexis Lafrenière",
+      "pos": "F",
+      "nhl_team": "NYR",
+      "fantasy_team": "Colin's Sk8er Bois",
+      "status": null,
+      "rate_fpg": 3.08,
+      "availability": 1.0,
+      "proj_fpg": 3.08,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 104.25,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 36.0,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 235.5,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 193.5,
+        "gp": 82
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 29.9
+    },
+    "J.T. Miller": {
+      "name": "J.T. Miller",
+      "pos": "F",
+      "nhl_team": "NYR",
+      "fantasy_team": "Colin's Sk8er Bois",
+      "status": null,
+      "rate_fpg": 3.49,
+      "availability": 1.0,
+      "proj_fpg": 3.49,
+      "vor_fpg": 0.2,
+      "season": {
+        "fpts": 99.0,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 48.25,
+        "gp": 12
+      },
+      "prev1": {
+        "fpts": 222.75,
+        "gp": 68
+      },
+      "prev2": {
+        "fpts": 281.75,
+        "gp": 72
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 33.8
+    },
+    "Dylan Holloway": {
+      "name": "Dylan Holloway",
+      "pos": "F",
+      "nhl_team": "STL",
+      "fantasy_team": "Colin's Sk8er Bois",
+      "status": null,
+      "rate_fpg": 3.67,
+      "availability": 1.0,
+      "proj_fpg": 3.67,
+      "vor_fpg": 0.38,
+      "season": {
+        "fpts": 106.25,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 53.75,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 224.25,
+        "gp": 59
+      },
+      "prev2": {
+        "fpts": 276.25,
+        "gp": 77
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 42.1
+    },
+    "Moritz Seider": {
+      "name": "Moritz Seider",
+      "pos": "D",
+      "nhl_team": "DET",
+      "fantasy_team": "Colin's Sk8er Bois",
+      "status": null,
+      "rate_fpg": 3.53,
+      "availability": 1.0,
+      "proj_fpg": 3.53,
+      "vor_fpg": 1.07,
+      "season": {
+        "fpts": 97.75,
+        "gp": 29
+      },
+      "last30": {
+        "fpts": 34.25,
+        "gp": 11
+      },
+      "prev1": {
+        "fpts": 315.25,
+        "gp": 82
+      },
+      "prev2": {
+        "fpts": 298.0,
+        "gp": 82
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 35.9
+    },
+    "K'Andre Miller": {
+      "name": "K'Andre Miller",
+      "pos": "D",
+      "nhl_team": "CAR",
+      "fantasy_team": "Colin's Sk8er Bois",
+      "status": null,
+      "rate_fpg": 2.47,
+      "availability": 1.0,
+      "proj_fpg": 2.47,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 56.25,
+        "gp": 28
+      },
+      "last30": {
+        "fpts": 21.5,
+        "gp": 9
+      },
+      "prev1": {
+        "fpts": 184.0,
+        "gp": 72
+      },
+      "prev2": {
+        "fpts": 171.75,
+        "gp": 74
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 24.2
+    },
+    "Noah Dobson": {
+      "name": "Noah Dobson",
+      "pos": "D",
+      "nhl_team": "MTL",
+      "fantasy_team": "Colin's Sk8er Bois",
+      "status": null,
+      "rate_fpg": 2.87,
+      "availability": 1.0,
+      "proj_fpg": 2.87,
+      "vor_fpg": 0.4,
+      "season": {
+        "fpts": 67.75,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 25.5,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 261.0,
+        "gp": 80
+      },
+      "prev2": {
+        "fpts": 222.25,
+        "gp": 71
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 28.0
+    },
+    "Rasmus Dahlin": {
+      "name": "Rasmus Dahlin",
+      "pos": "D",
+      "nhl_team": "BUF",
+      "fantasy_team": "Colin's Sk8er Bois",
+      "status": null,
+      "rate_fpg": 3.58,
+      "availability": 1.0,
+      "proj_fpg": 3.58,
+      "vor_fpg": 1.11,
+      "season": {
+        "fpts": 95.0,
+        "gp": 27
+      },
+      "last30": {
+        "fpts": 46.0,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 285.75,
+        "gp": 77
+      },
+      "prev2": {
+        "fpts": 291.75,
+        "gp": 73
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 36.5
+    },
+    "Sam Reinhart": {
+      "name": "Sam Reinhart",
+      "pos": "F",
+      "nhl_team": "FLA",
+      "fantasy_team": "Colin's Sk8er Bois",
+      "status": null,
+      "rate_fpg": 3.91,
+      "availability": 1.0,
+      "proj_fpg": 3.91,
+      "vor_fpg": 0.62,
+      "season": {
+        "fpts": 112.75,
+        "gp": 30
+      },
+      "last30": {
+        "fpts": 40.75,
+        "gp": 13
+      },
+      "prev1": {
+        "fpts": 255.25,
+        "gp": 64
+      },
+      "prev2": {
+        "fpts": 345.5,
+        "gp": 79
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 42.3
+    },
+    "Simon Nemec": {
+      "name": "Simon Nemec",
+      "pos": "D",
+      "nhl_team": "CGY",
+      "fantasy_team": "Colin's Sk8er Bois",
+      "status": null,
+      "rate_fpg": 2.36,
+      "availability": 1.0,
+      "proj_fpg": 2.36,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 70.5,
+        "gp": 31
+      },
+      "last30": {
+        "fpts": 38.75,
+        "gp": 14
+      },
+      "prev1": {
+        "fpts": 149.0,
+        "gp": 68
+      },
+      "prev2": {
+        "fpts": 31.5,
+        "gp": 27
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 22.6
+    },
+    "Nikita Kucherov": {
+      "name": "Nikita Kucherov",
+      "pos": "F",
+      "nhl_team": "TB",
+      "fantasy_team": "Colin's Sk8er Bois",
+      "status": "DTD",
+      "rate_fpg": 4.71,
+      "availability": 0.9,
+      "proj_fpg": 4.24,
+      "vor_fpg": 0.95,
+      "season": {
+        "fpts": 109.25,
+        "gp": 26
+      },
+      "last30": {
+        "fpts": 39.0,
+        "gp": 10
+      },
+      "prev1": {
+        "fpts": 413.75,
+        "gp": 76
+      },
+      "prev2": {
+        "fpts": 399.0,
+        "gp": 78
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 47.1
+    },
+    "Devin Cooley": {
+      "name": "Devin Cooley",
+      "pos": "G",
+      "nhl_team": "CGY",
+      "fantasy_team": "Colin's Sk8er Bois",
+      "status": null,
+      "rate_fpg": 5.22,
+      "availability": 0.45652173913043476,
+      "proj_fpg": 2.38,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 72.2,
+        "gp": 14
+      },
+      "last30": {
+        "fpts": 30.2,
+        "gp": 7
+      },
+      "prev1": {
+        "fpts": 164.0,
+        "gp": 31
+      },
+      "prev2": {
+        "fpts": 0.0,
+        "gp": 0
+      },
+      "playoff_games": 10,
+      "playoff_pts_alone": 22.8
+    },
+    "Joel Hofer": {
+      "name": "Joel Hofer",
+      "pos": "G",
+      "nhl_team": "STL",
+      "fantasy_team": "Colin's Sk8er Bois",
+      "status": null,
+      "rate_fpg": 6.09,
+      "availability": 0.6992481203007519,
+      "proj_fpg": 4.26,
+      "vor_fpg": 1.87,
+      "season": {
+        "fpts": 143.6,
+        "gp": 21
+      },
+      "last30": {
+        "fpts": 66.8,
+        "gp": 9
+      },
+      "prev1": {
+        "fpts": 279.8,
+        "gp": 46
+      },
+      "prev2": {
+        "fpts": 160.9,
+        "gp": 31
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 48.9
+    },
+    "Sergei Bobrovsky": {
+      "name": "Sergei Bobrovsky",
+      "pos": "G",
+      "nhl_team": "TOR",
+      "fantasy_team": "Colin's Sk8er Bois",
+      "status": null,
+      "rate_fpg": 4.64,
+      "availability": 0.49635036496350365,
+      "proj_fpg": 2.3,
+      "vor_fpg": 0.0,
+      "season": {
+        "fpts": 63.9,
+        "gp": 16
+      },
+      "last30": {
+        "fpts": 11.3,
+        "gp": 4
+      },
+      "prev1": {
+        "fpts": 217.8,
+        "gp": 52
+      },
+      "prev2": {
+        "fpts": 306.1,
+        "gp": 54
+      },
+      "playoff_games": 11,
+      "playoff_pts_alone": 24.6
+    }
+  }
+}

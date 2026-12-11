@@ -1,0 +1,261 @@
+{
+  "league_key": "477.l.28370",
+  "team_key": "477.l.28370.t.11",
+  "team_name": "Hash Slinging Slashers",
+  "players": [
+    {
+      "name": "Roman Kantserov",
+      "team": "CHI",
+      "team_full_name": "Chicago Blackhawks",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 77,
+      "fpts": 93.5
+    },
+    {
+      "name": "Cole Perfetti",
+      "team": "WPG",
+      "team_full_name": "Winnipeg Jets",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 41,
+      "fpts": 108.75
+    },
+    {
+      "name": "Will Smith",
+      "team": "SJ",
+      "team_full_name": "San Jose Sharks",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 96,
+      "fpts": 85.0
+    },
+    {
+      "name": "Beckett Sennecke",
+      "team": "ANA",
+      "team_full_name": "Anaheim Ducks",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 27,
+      "fpts": 119.0
+    },
+    {
+      "name": "Vasily Podkolzin",
+      "team": "EDM",
+      "team_full_name": "Edmonton Oilers",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 17,
+      "fpts": 128.0
+    },
+    {
+      "name": "Brady Tkachuk",
+      "team": "FLA",
+      "team_full_name": "Florida Panthers",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 13,
+      "fpts": 136.0
+    },
+    {
+      "name": "Roman Josi",
+      "team": "NSH",
+      "team_full_name": "Nashville Predators",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 2,
+      "fpts": 126.0
+    },
+    {
+      "name": "Neal Pionk",
+      "team": "WPG",
+      "team_full_name": "Winnipeg Jets",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 22,
+      "fpts": 93.0
+    },
+    {
+      "name": "Mattias Ekholm",
+      "team": "EDM",
+      "team_full_name": "Edmonton Oilers",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 51,
+      "fpts": 70.25
+    },
+    {
+      "name": "Brock Faber",
+      "team": "MIN",
+      "team_full_name": "Minnesota Wild",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 182,
+      "fpts": 26.75
+    },
+    {
+      "name": "Charlie McAvoy",
+      "team": "BOS",
+      "team_full_name": "Boston Bruins",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 69,
+      "fpts": 62.0
+    },
+    {
+      "name": "Ivan Demidov",
+      "team": "MTL",
+      "team_full_name": "Montreal Canadiens",
+      "position": "F",
+      "eligible_positions": [
+        "F",
+        "IR+"
+      ],
+      "selected_position": "BN",
+      "status": "DTD",
+      "pos_rank": 443,
+      "fpts": 10.25
+    },
+    {
+      "name": "Nathan MacKinnon",
+      "team": "COL",
+      "team_full_name": "Colorado Avalanche",
+      "position": "F",
+      "eligible_positions": [
+        "F",
+        "IR",
+        "IR+"
+      ],
+      "selected_position": "IR",
+      "status": "IR",
+      "pos_rank": 62,
+      "fpts": 99.0
+    },
+    {
+      "name": "Zach Hyman",
+      "team": "EDM",
+      "team_full_name": "Edmonton Oilers",
+      "position": "F",
+      "eligible_positions": [
+        "F",
+        "IR",
+        "IR+"
+      ],
+      "selected_position": "IR+",
+      "status": "IR",
+      "pos_rank": 371,
+      "fpts": 27.75
+    },
+    {
+      "name": "Nikolaj Ehlers",
+      "team": "CAR",
+      "team_full_name": "Carolina Hurricanes",
+      "position": "F",
+      "eligible_positions": [
+        "F",
+        "IR+"
+      ],
+      "selected_position": "IR+",
+      "status": "DTD",
+      "pos_rank": 144,
+      "fpts": 74.0
+    },
+    {
+      "name": "Nikke Kokko",
+      "team": "SEA",
+      "team_full_name": "Seattle Kraken",
+      "position": "G",
+      "eligible_positions": [
+        "G"
+      ],
+      "selected_position": "G",
+      "status": null,
+      "pos_rank": 67,
+      "fpts": 14.5
+    },
+    {
+      "name": "Carter Hart",
+      "team": "VGK",
+      "team_full_name": "Vegas Golden Knights",
+      "position": "G",
+      "eligible_positions": [
+        "G"
+      ],
+      "selected_position": "G",
+      "status": null,
+      "pos_rank": 26,
+      "fpts": 79.3
+    },
+    {
+      "name": "Jake Oettinger",
+      "team": "DAL",
+      "team_full_name": "Dallas Stars",
+      "position": "G",
+      "eligible_positions": [
+        "G"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 5,
+      "fpts": 134.8
+    },
+    {
+      "name": "Mackenzie Blackwood",
+      "team": "COL",
+      "team_full_name": "Colorado Avalanche",
+      "position": "G",
+      "eligible_positions": [
+        "G",
+        "IR+"
+      ],
+      "selected_position": "BN",
+      "status": "O",
+      "pos_rank": 7,
+      "fpts": 121.2
+    }
+  ]
+}

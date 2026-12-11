@@ -1,0 +1,230 @@
+{
+  "league_key": "477.l.28370",
+  "team_key": "477.l.28370.t.10",
+  "team_name": "Squirtle Squad",
+  "players": [
+    {
+      "name": "Drake Batherson",
+      "team": "OTT",
+      "team_full_name": "Ottawa Senators",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 58,
+      "fpts": 99.75
+    },
+    {
+      "name": "Ryan O'Reilly",
+      "team": "NSH",
+      "team_full_name": "Nashville Predators",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 43,
+      "fpts": 107.25
+    },
+    {
+      "name": "Kirill Kaprizov",
+      "team": "MIN",
+      "team_full_name": "Minnesota Wild",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 3,
+      "fpts": 167.0
+    },
+    {
+      "name": "Shane Pinto",
+      "team": "OTT",
+      "team_full_name": "Ottawa Senators",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 61,
+      "fpts": 99.5
+    },
+    {
+      "name": "Nick Suzuki",
+      "team": "MTL",
+      "team_full_name": "Montreal Canadiens",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 66,
+      "fpts": 98.25
+    },
+    {
+      "name": "Dylan Larkin",
+      "team": "MTL",
+      "team_full_name": "Montreal Canadiens",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 315,
+      "fpts": 41.0
+    },
+    {
+      "name": "Thomas Chabot",
+      "team": "OTT",
+      "team_full_name": "Ottawa Senators",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 46,
+      "fpts": 71.25
+    },
+    {
+      "name": "Erik Karlsson",
+      "team": "PIT",
+      "team_full_name": "Pittsburgh Penguins",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 25,
+      "fpts": 88.5
+    },
+    {
+      "name": "Vince Dunn",
+      "team": "SEA",
+      "team_full_name": "Seattle Kraken",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 44,
+      "fpts": 72.0
+    },
+    {
+      "name": "Travis Sanheim",
+      "team": "PHI",
+      "team_full_name": "Philadelphia Flyers",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 37,
+      "fpts": 76.75
+    },
+    {
+      "name": "Miro Heiskanen",
+      "team": "DAL",
+      "team_full_name": "Dallas Stars",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 38,
+      "fpts": 76.5
+    },
+    {
+      "name": "Matvei Michkov",
+      "team": "PHI",
+      "team_full_name": "Philadelphia Flyers",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 92,
+      "fpts": 85.75
+    },
+    {
+      "name": "Adrian Kempe",
+      "team": "LA",
+      "team_full_name": "Los Angeles Kings",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 109,
+      "fpts": 82.0
+    },
+    {
+      "name": "Jesper Bratt",
+      "team": "NJ",
+      "team_full_name": "New Jersey Devils",
+      "position": "F",
+      "eligible_positions": [
+        "F",
+        "IR",
+        "IR+"
+      ],
+      "selected_position": "IR+",
+      "status": "IR",
+      "pos_rank": 111,
+      "fpts": 81.25
+    },
+    {
+      "name": "Stuart Skinner",
+      "team": "WPG",
+      "team_full_name": "Winnipeg Jets",
+      "position": "G",
+      "eligible_positions": [
+        "G"
+      ],
+      "selected_position": "G",
+      "status": null,
+      "pos_rank": 14,
+      "fpts": 100.6
+    },
+    {
+      "name": "Jesper Wallstedt",
+      "team": "MIN",
+      "team_full_name": "Minnesota Wild",
+      "position": "G",
+      "eligible_positions": [
+        "G"
+      ],
+      "selected_position": "G",
+      "status": null,
+      "pos_rank": 1,
+      "fpts": 161.3
+    },
+    {
+      "name": "Leevi Meriläinen",
+      "team": "VAN",
+      "team_full_name": "Vancouver Canucks",
+      "position": "G",
+      "eligible_positions": [
+        "G"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 22,
+      "fpts": 87.2
+    }
+  ]
+}

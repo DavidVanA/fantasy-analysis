@@ -1,0 +1,244 @@
+{
+  "league_key": "477.l.28370",
+  "team_key": "477.l.28370.t.4",
+  "team_name": "David's Dazzling Team",
+  "players": [
+    {
+      "name": "Artturi Lehkonen",
+      "team": "COL",
+      "team_full_name": "Colorado Avalanche",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 21,
+      "fpts": 122.75
+    },
+    {
+      "name": "Morgan Geekie",
+      "team": "BOS",
+      "team_full_name": "Boston Bruins",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 73,
+      "fpts": 95.25
+    },
+    {
+      "name": "Ryan Nugent-Hopkins",
+      "team": "EDM",
+      "team_full_name": "Edmonton Oilers",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 254,
+      "fpts": 51.5
+    },
+    {
+      "name": "Mitch Marner",
+      "team": "VGK",
+      "team_full_name": "Vegas Golden Knights",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 32,
+      "fpts": 114.75
+    },
+    {
+      "name": "Brad Marchand",
+      "team": "FLA",
+      "team_full_name": "Florida Panthers",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 395,
+      "fpts": 22.5
+    },
+    {
+      "name": "Jack Quinn",
+      "team": "BUF",
+      "team_full_name": "Buffalo Sabres",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 30,
+      "fpts": 116.0
+    },
+    {
+      "name": "Brandon Montour",
+      "team": "SEA",
+      "team_full_name": "Seattle Kraken",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 14,
+      "fpts": 101.25
+    },
+    {
+      "name": "Shayne Gostisbehere",
+      "team": "CAR",
+      "team_full_name": "Carolina Hurricanes",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 29,
+      "fpts": 85.25
+    },
+    {
+      "name": "Alexander Nikishin",
+      "team": "CAR",
+      "team_full_name": "Carolina Hurricanes",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 174,
+      "fpts": 29.5
+    },
+    {
+      "name": "Quinn Hughes",
+      "team": "MIN",
+      "team_full_name": "Minnesota Wild",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 3,
+      "fpts": 116.75
+    },
+    {
+      "name": "Nico Hischier",
+      "team": "NJ",
+      "team_full_name": "New Jersey Devils",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 29,
+      "fpts": 118.25
+    },
+    {
+      "name": "Wyatt Johnston",
+      "team": "DAL",
+      "team_full_name": "Dallas Stars",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 37,
+      "fpts": 111.0
+    },
+    {
+      "name": "Mikko Rantanen",
+      "team": "DAL",
+      "team_full_name": "Dallas Stars",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 19,
+      "fpts": 126.75
+    },
+    {
+      "name": "Mikhail Sergachev",
+      "team": "UTA",
+      "team_full_name": "Utah Mammoth",
+      "position": "D",
+      "eligible_positions": [
+        "D",
+        "IR",
+        "IR+"
+      ],
+      "selected_position": "IR+",
+      "status": "IR",
+      "pos_rank": 8,
+      "fpts": 112.0
+    },
+    {
+      "name": "Andrei Svechnikov",
+      "team": "CAR",
+      "team_full_name": "Carolina Hurricanes",
+      "position": "F",
+      "eligible_positions": [
+        "F",
+        "IR+"
+      ],
+      "selected_position": "IR+",
+      "status": "DTD",
+      "pos_rank": 47,
+      "fpts": 105.25
+    },
+    {
+      "name": "Juuse Saros",
+      "team": "NSH",
+      "team_full_name": "Nashville Predators",
+      "position": "G",
+      "eligible_positions": [
+        "G"
+      ],
+      "selected_position": "G",
+      "status": null,
+      "pos_rank": 4,
+      "fpts": 138.6
+    },
+    {
+      "name": "Devon Levi",
+      "team": "EDM",
+      "team_full_name": "Edmonton Oilers",
+      "position": "G",
+      "eligible_positions": [
+        "G"
+      ],
+      "selected_position": "G",
+      "status": null,
+      "pos_rank": 11,
+      "fpts": 108.5
+    },
+    {
+      "name": "Karel Vejmelka",
+      "team": "UTA",
+      "team_full_name": "Utah Mammoth",
+      "position": "G",
+      "eligible_positions": [
+        "G"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 19,
+      "fpts": 90.4
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "league_key": "477.l.28370",
+  "team_key": "477.l.28370.t.9",
+  "team_name": "Matthews’ Hairline",
+  "players": [
+    {
+      "name": "Connor McDavid",
+      "team": "EDM",
+      "team_full_name": "Edmonton Oilers",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 1,
+      "fpts": 212.0
+    },
+    {
+      "name": "Tomas Hertl",
+      "team": "VGK",
+      "team_full_name": "Vegas Golden Knights",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 31,
+      "fpts": 115.0
+    },
+    {
+      "name": "Steven Stamkos",
+      "team": "NSH",
+      "team_full_name": "Nashville Predators",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 23,
+      "fpts": 121.75
+    },
+    {
+      "name": "Will Cuylle",
+      "team": "NYR",
+      "team_full_name": "New York Rangers",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 54,
+      "fpts": 101.25
+    },
+    {
+      "name": "Mikael Granlund",
+      "team": "ANA",
+      "team_full_name": "Anaheim Ducks",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 21,
+      "fpts": 122.75
+    },
+    {
+      "name": "Jack Eichel",
+      "team": "VGK",
+      "team_full_name": "Vegas Golden Knights",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "F",
+      "status": null,
+      "pos_rank": 11,
+      "fpts": 139.25
+    },
+    {
+      "name": "Darren Raddysh",
+      "team": "TOR",
+      "team_full_name": "Toronto Maple Leafs",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 17,
+      "fpts": 96.25
+    },
+    {
+      "name": "Jacob Trouba",
+      "team": "SJ",
+      "team_full_name": "San Jose Sharks",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 43,
+      "fpts": 72.75
+    },
+    {
+      "name": "Kris Letang",
+      "team": "PIT",
+      "team_full_name": "Pittsburgh Penguins",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 42,
+      "fpts": 74.5
+    },
+    {
+      "name": "Matthew Schaefer",
+      "team": "NYI",
+      "team_full_name": "New York Islanders",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "D",
+      "status": null,
+      "pos_rank": 7,
+      "fpts": 113.5
+    },
+    {
+      "name": "Pavel Zacha",
+      "team": "BOS",
+      "team_full_name": "Boston Bruins",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 142,
+      "fpts": 74.5
+    },
+    {
+      "name": "Alex Laferriere",
+      "team": "LA",
+      "team_full_name": "Los Angeles Kings",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 39,
+      "fpts": 109.5
+    },
+    {
+      "name": "Justin Faulk",
+      "team": "DET",
+      "team_full_name": "Detroit Red Wings",
+      "position": "D",
+      "eligible_positions": [
+        "D"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 63,
+      "fpts": 65.0
+    },
+    {
+      "name": "Viktor Arvidsson",
+      "team": "DET",
+      "team_full_name": "Detroit Red Wings",
+      "position": "F",
+      "eligible_positions": [
+        "F"
+      ],
+      "selected_position": "BN",
+      "status": null,
+      "pos_rank": 96,
+      "fpts": 85.0
+    },
+    {
+      "name": "Jake DeBrusk",
+      "team": "VAN",
+      "team_full_name": "Vancouver Canucks",
+      "position": "F",
+      "eligible_positions": [
+        "F",
+        "IR+"
+      ],
+      "selected_position": "IR+",
+      "status": "DTD",
+      "pos_rank": 117,
+      "fpts": 79.5
+    },
+    {
+      "name": "Yaroslav Askarov",
+      "team": "SJ",
+      "team_full_name": "San Jose Sharks",
+      "position": "G",
+      "eligible_positions": [
+        "G"
+      ],
+      "selected_position": "G",
+      "status": null,
+      "pos_rank": 13,
+      "fpts": 105.5
+    },
+    {
+      "name": "Darcy Kuemper",
+      "team": "LA",
+      "team_full_name": "Los Angeles Kings",
+      "position": "G",
+      "eligible_positions": [
+        "G"
+      ],
+      "selected_position": "G",
+      "status": null,
+      "pos_rank": 21,
+      "fpts": 88.1
+    },
+    {
+      "name": "Philipp Grubauer",
+      "team": "SEA",
+      "team_full_name": "Seattle Kraken",
+      "position": "G",
+      "eligible_positions": [
+        "G",
+        "IR",
+        "IR+"
+      ],
+      "selected_position": "IR+",
+      "status": "IR",
+      "pos_rank": 35,
+      "fpts": 66.4
+    }
+  ]
+}

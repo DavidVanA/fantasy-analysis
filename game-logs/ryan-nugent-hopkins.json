@@ -1,0 +1,324 @@
+{
+  "name": "Ryan Nugent-Hopkins",
+  "team": "EDM",
+  "position": "F",
+  "player_key": "477.p.5362",
+  "through": "2026-12-07",
+  "games_played": 18,
+  "season_fpts": 51.5,
+  "fpts_per_game": 2.86,
+  "season_totals": {
+    "G": 4,
+    "A": 9,
+    "PPG": 3,
+    "PPA": 5,
+    "SHG": 0,
+    "SHA": 0,
+    "GWG": 1,
+    "SOG": 35,
+    "HIT": 5,
+    "BLK": 11
+  },
+  "scoring": {
+    "G": 3.0,
+    "A": 2.0,
+    "PPG": 1.0,
+    "PPA": 0.5,
+    "SHG": 2.0,
+    "SHA": 1.0,
+    "GWG": 0.5,
+    "SOG": 0.25,
+    "HIT": 0.25,
+    "BLK": 0.5
+  },
+  "games": [
+    {
+      "date": "2026-10-22",
+      "fpts": 8.0,
+      "stats": {
+        "G": 1,
+        "A": 1,
+        "PPG": 1,
+        "PPA": 1,
+        "SHG": 0,
+        "SHA": 0,
+        "GWG": 0,
+        "SOG": 4,
+        "HIT": 0,
+        "BLK": 1
+      }
+    },
+    {
+      "date": "2026-10-24",
+      "fpts": 0.75,
+      "stats": {
+        "G": 0,
+        "A": 0,
+        "PPG": 0,
+        "PPA": 0,
+        "SHG": 0,
+        "SHA": 0,
+        "GWG": 0,
+        "SOG": 1,
+        "HIT": 2,
+        "BLK": 0
+      }
+    },
+    {
+      "date": "2026-10-26",
+      "fpts": 3.25,
+      "stats": {
+        "G": 0,
+        "A": 1,
+        "PPG": 0,
+        "PPA": 0,
+        "SHG": 0,
+        "SHA": 0,
+        "GWG": 0,
+        "SOG": 5,
+        "HIT": 0,
+        "BLK": 0
+      }
+    },
+    {
+      "date": "2026-10-28",
+      "fpts": 6.0,
+      "stats": {
+        "G": 0,
+        "A": 2,
+        "PPG": 0,
+        "PPA": 1,
+        "SHG": 0,
+        "SHA": 0,
+        "GWG": 0,
+        "SOG": 2,
+        "HIT": 0,
+        "BLK": 2
+      }
+    },
+    {
+      "date": "2026-10-31",
+      "fpts": 8.25,
+      "stats": {
+        "G": 2,
+        "A": 0,
+        "PPG": 1,
+        "PPA": 0,
+        "SHG": 0,
+        "SHA": 0,
+        "GWG": 1,
+        "SOG": 3,
+        "HIT": 0,
+        "BLK": 0
+      }
+    },
+    {
+      "date": "2026-11-01",
+      "fpts": 0.0,
+      "stats": {
+        "G": 0,
+        "A": 0,
+        "PPG": 0,
+        "PPA": 0,
+        "SHG": 0,
+        "SHA": 0,
+        "GWG": 0,
+        "SOG": 0,
+        "HIT": 0,
+        "BLK": 0
+      }
+    },
+    {
+      "date": "2026-11-03",
+      "fpts": 6.25,
+      "stats": {
+        "G": 1,
+        "A": 1,
+        "PPG": 1,
+        "PPA": 0,
+        "SHG": 0,
+        "SHA": 0,
+        "GWG": 0,
+        "SOG": 1,
+        "HIT": 0,
+        "BLK": 0
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "fpts": 5.5,
+      "stats": {
+        "G": 0,
+        "A": 2,
+        "PPG": 0,
+        "PPA": 2,
+        "SHG": 0,
+        "SHA": 0,
+        "GWG": 0,
+        "SOG": 1,
+        "HIT": 1,
+        "BLK": 0
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "fpts": 0.0,
+      "stats": {
+        "G": 0,
+        "A": 0,
+        "PPG": 0,
+        "PPA": 0,
+        "SHG": 0,
+        "SHA": 0,
+        "GWG": 0,
+        "SOG": 0,
+        "HIT": 0,
+        "BLK": 0
+      }
+    },
+    {
+      "date": "2026-11-09",
+      "fpts": 0.25,
+      "stats": {
+        "G": 0,
+        "A": 0,
+        "PPG": 0,
+        "PPA": 0,
+        "SHG": 0,
+        "SHA": 0,
+        "GWG": 0,
+        "SOG": 1,
+        "HIT": 0,
+        "BLK": 0
+      }
+    },
+    {
+      "date": "2026-11-11",
+      "fpts": 0.25,
+      "stats": {
+        "G": 0,
+        "A": 0,
+        "PPG": 0,
+        "PPA": 0,
+        "SHG": 0,
+        "SHA": 0,
+        "GWG": 0,
+        "SOG": 1,
+        "HIT": 0,
+        "BLK": 0
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "fpts": 1.75,
+      "stats": {
+        "G": 0,
+        "A": 0,
+        "PPG": 0,
+        "PPA": 0,
+        "SHG": 0,
+        "SHA": 0,
+        "GWG": 0,
+        "SOG": 1,
+        "HIT": 0,
+        "BLK": 3
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "fpts": 1.0,
+      "stats": {
+        "G": 0,
+        "A": 0,
+        "PPG": 0,
+        "PPA": 0,
+        "SHG": 0,
+        "SHA": 0,
+        "GWG": 0,
+        "SOG": 1,
+        "HIT": 1,
+        "BLK": 1
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "fpts": 3.75,
+      "stats": {
+        "G": 0,
+        "A": 1,
+        "PPG": 0,
+        "PPA": 1,
+        "SHG": 0,
+        "SHA": 0,
+        "GWG": 0,
+        "SOG": 1,
+        "HIT": 0,
+        "BLK": 2
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "fpts": 0.5,
+      "stats": {
+        "G": 0,
+        "A": 0,
+        "PPG": 0,
+        "PPA": 0,
+        "SHG": 0,
+        "SHA": 0,
+        "GWG": 0,
+        "SOG": 2,
+        "HIT": 0,
+        "BLK": 0
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "fpts": 3.25,
+      "stats": {
+        "G": 0,
+        "A": 1,
+        "PPG": 0,
+        "PPA": 0,
+        "SHG": 0,
+        "SHA": 0,
+        "GWG": 0,
+        "SOG": 3,
+        "HIT": 0,
+        "BLK": 1
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "fpts": 1.5,
+      "stats": {
+        "G": 0,
+        "A": 0,
+        "PPG": 0,
+        "PPA": 0,
+        "SHG": 0,
+        "SHA": 0,
+        "GWG": 0,
+        "SOG": 4,
+        "HIT": 0,
+        "BLK": 1
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "fpts": 1.25,
+      "stats": {
+        "G": 0,
+        "A": 0,
+        "PPG": 0,
+        "PPA": 0,
+        "SHG": 0,
+        "SHA": 0,
+        "GWG": 0,
+        "SOG": 4,
+        "HIT": 1,
+        "BLK": 0
+      }
+    }
+  ]
+}
